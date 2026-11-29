@@ -228,3 +228,31 @@ footer a:hover { color: var(--accent); }
 }
 
 .langs .flag { font-size: 13px; line-height: 1; }
+
+/* --- Gruender im Kontaktbereich --- */
+
+.founder {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 8px 0 18px;
+}
+
+.founder img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--line);
+  background: var(--panel);
+}
+
+.founder p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.founder strong { color: var(--ink-strong); }
