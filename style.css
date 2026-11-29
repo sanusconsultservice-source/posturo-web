@@ -193,3 +193,38 @@ footer a:hover { color: var(--accent); }
   h1 { font-size: 27px; }
   .lead { font-size: 17px; }
 }
+
+/* --- Sprachwahl --- */
+/* Flagge plus Kuerzel: Windows zeigt Flaggen-Emoji nur als Buchstaben, das Kuerzel bleibt
+   deshalb immer lesbar. Steht ueber dem Logo, damit die Navigation darunter frei bleibt. */
+
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 14px;
+}
+
+.langs a {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  text-decoration: none;
+  background: transparent;
+}
+
+.langs a:hover { color: var(--accent); border-color: var(--accent); }
+
+.langs a[aria-current="true"] {
+  color: var(--ink-strong);
+  border-color: var(--accent);
+}
+
+.langs .flag { font-size: 13px; line-height: 1; }
