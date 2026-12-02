@@ -20,12 +20,8 @@ const table = (name) => {
 const L = table('LEGAL_CONTENT');
 const T = table('TRANSLATIONS');
 
-const LANGS = {
-  de: ['🇩🇪', 'Deutsch'], en: ['🇬🇧', 'English'], es: ['🇪🇸', 'Español'], ru: ['🇷🇺', 'Русский'],
-  pt: ['🇧🇷', 'Português'], pl: ['🇵🇱', 'Polski'], fr: ['🇫🇷', 'Français'], zh: ['🇨🇳', '中文'],
-  ja: ['🇯🇵', '日本語'], it: ['🇮🇹', 'Italiano'], tr: ['🇹🇷', 'Türkçe'], ko: ['🇰🇷', '한국어'],
-  hi: ['🇮🇳', 'हिन्दी'], ar: ['🇸🇦', 'العربية'],
-};
+const { LANGS: LANG_LIST, startseite, sprachwahl } = require('./sprachen');
+const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, name]]));
 
 // Eigene Zeilen der Webseite. Alles andere (Überschriften, Texte) kommt aus der App.
 const S = {
@@ -45,8 +41,7 @@ const S = {
   ar: { lead: 'النصوص القانونية لتطبيق Posturo، مطابقة للنسخة الموجودة في التطبيق.', lang: 'اللغة', web: 'تسري على هذا الموقع أيضًا سياسة خصوصية الموقع (باللغة الألمانية).', home: 'الرئيسية', stand: 'تاريخ النسخة' },
 };
 
-// Webseiten-Sprachen mit eigener Startseite; die übrigen führen auf die englische.
-const SITE = { de: '../index.html', en: '../en/index.html', es: '../es/index.html', ru: '../ru/index.html', pt: '../pt/index.html', pl: '../pl/index.html' };
+// Jede Sprache hat ihre eigene Startseite (scripts/startseiten-bauen.js).
 
 const ORDER = ['impressum', 'datenschutz', 'agb', 'haftung', 'lizenzen', 'kontakt'];
 const STAND = new Date(Date.UTC(2026, 11, 2));
@@ -78,10 +73,9 @@ for (const code of Object.keys(LANGS)) {
   const rtl = code === 'ar';
   const loc = code === 'ar' ? 'ar-u-nu-latn' : t.dateLocale;
   const stand = new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(STAND);
-  const home = SITE[code] || SITE.en;
-  const langs = Object.entries(LANGS)
-    .map(([c, [flag, label]]) => `<a href="${c}.html" lang="${c}" hreflang="${c}" title="${label}"${c === code ? ' aria-current="true"' : ''}><span class="flag">${flag}</span>${c.toUpperCase()}</a>`)
-    .join('');
+  const home = startseite(code, 1);
+  const langs = sprachwahl(code, (c) => `${c}.html`)
+    .replace('<div class="langs">', '').replace(/<\/div>$/, '');
   const alternates = Object.keys(LANGS).map((c) => `<link rel="alternate" hreflang="${c}" href="${c}.html">`).join('\n');
   const toc = ORDER.map((p) => `<a href="#${p}">${esc(pageTitle(t, p))}</a>`).join('\n      ');
   const body = ORDER.map((p) => {
