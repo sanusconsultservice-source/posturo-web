@@ -256,3 +256,26 @@ footer a:hover { color: var(--accent); }
 }
 
 .founder strong { color: var(--ink-strong); }
+
+/* --- Rechtstexte (recht/<sprache>.html, erzeugt aus der App) --- */
+
+h3 {
+  font-size: 16px;
+  line-height: 1.35;
+  color: var(--ink-strong);
+  margin: 22px 0 6px;
+  font-weight: 700;
+}
+
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: -14px 0 8px;
+  font-size: 15px;
+}
+
+/* Arabisch: Listen und Einzug spiegeln, der Rest folgt von selbst aus dir="rtl". */
+[dir="rtl"] ul { padding-left: 0; padding-right: 20px; }
+/* Hinweiskasten im Arabischen: Der Balken gehoert an die Seite, an der der Text beginnt. */
+[dir="rtl"] .note { border-left: 0; border-right: 3px solid var(--accent); }
