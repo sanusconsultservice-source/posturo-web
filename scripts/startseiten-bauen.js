@@ -49,7 +49,12 @@ for (const [code] of LANGS) {
       .replace(/\{dePrivacy\}/g, '<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>');
   // Im Arabischen Adresse, Telefon und Nummern als LTR-Insel, sonst ordnet der Browser um.
   const ltr = (s) => (rtl ? `<bdi dir="ltr">${s}</bdi>` : s);
-  const faq = x.faq.map(([q, a]) => `  <p><strong>${esc(q)}</strong><br>\n  ${fill(esc(a))}</p>`).join('\n\n');
+  // Fragen als eigene Ueberschriften (h3) in einem abgesetzten Abschnitt: Vorher standen sie als
+  // fette Zeile ueber der Antwort im selben Absatz, direkt unter dem Kontakt, und lasen sich wie
+  // ein durchgehender Textblock.
+  const faq = x.faq
+    .map(([q, a]) => `    <div class="faq-item">\n      <h3>${esc(q)}</h3>\n      <p>${fill(esc(a))}</p>\n    </div>`)
+    .join('\n');
   const alternates = LANGS.map(([c]) => `<link rel="alternate" hreflang="${c}" href="${startseite(c, 1)}">`).join('\n');
 
   const html = `<!DOCTYPE html>
@@ -102,16 +107,21 @@ ${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.m
 
   <h2 id="support">${esc(x.navSupport)}</h2>
 
-  <div class="founder">
-    <img src="../img/jan-lukas-maushagen.jpg" alt="Jan-Lukas Maushagen" width="72" height="72" loading="lazy">
-    <p><strong>Jan-Lukas Maushagen</strong><br>${esc(x.founderRole)} · Sanus Consult</p>
+  <div class="contact-card">
+    <img src="../img/jan-lukas-maushagen.jpg" alt="Jan-Lukas Maushagen" width="112" height="140" loading="lazy">
+    <div>
+      <p class="contact-name">Jan-Lukas Maushagen</p>
+      <p class="contact-role">${esc(x.founderRole)} · Sanus Consult</p>
+      <p>${esc(x.contactIntro)}</p>
+      <p class="contact-line">${esc(x.emailLabel)}: ${ltr('<a href="mailto:sanusconsultservice@gmail.com">sanusconsultservice@gmail.com</a>')}</p>
+    </div>
   </div>
+  <p class="contact-note">${esc(x.reply)}</p>
 
-  <p>${esc(x.contactIntro)}<br>
-  ${esc(x.emailLabel)}: ${ltr('<a href="mailto:sanusconsultservice@gmail.com">sanusconsultservice@gmail.com</a>')}</p>
-  <p>${esc(x.reply)}</p>
-
+  <section class="faq" aria-labelledby="faq">
+    <h2 id="faq">${esc(x.faqTitle)}</h2>
 ${faq}
+  </section>
 
   <h2 id="privacy">${esc(x.navPrivacy)}</h2>
 
