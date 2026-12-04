@@ -108,7 +108,7 @@ ${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.m
   <h2 id="support">${esc(x.navSupport)}</h2>
 
   <div class="contact-card">
-    <img src="../img/jan-lukas-maushagen.jpg" alt="Jan-Lukas Maushagen" width="112" height="112" loading="lazy">
+    <img src="../img/jan-lukas-maushagen.jpg" alt="Jan-Lukas Maushagen" width="112" height="140" loading="lazy">
     <div>
       <p class="contact-name">Jan-Lukas Maushagen</p>
       <p class="contact-role">${esc(x.founderRole)} · Sanus Consult</p>

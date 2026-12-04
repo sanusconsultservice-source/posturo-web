@@ -231,8 +231,8 @@ footer a:hover { color: var(--accent); }
 
 /* --- Kontakt: wer den Support macht --- */
 /* Eine Karte mit Foto, Name, Rolle und Erreichbarkeit, deutlich abgesetzt von den Fragen
-   darunter. Das Foto als abgerundetes Rechteck statt Kreis: Der Kreis schnitt Schultern und
-   Kragen ab und liess nur das Gesicht stehen. object-position oben, damit bei einem
+   darunter. Das Foto im Hochformat 4:5 mit Kopf und Oberkoerper, als abgerundetes Rechteck: Ein Kreis
+   schnitt die Schultern ab und liess nur das Gesicht stehen. object-position oben, damit bei einem
    hoeheren Bild der Kopf nie angeschnitten wird. */
 
 .contact-card {
@@ -249,7 +249,7 @@ footer a:hover { color: var(--accent); }
 
 .contact-card img {
   width: 112px;
-  height: 112px;
+  height: 140px;
   flex-shrink: 0;
   border-radius: 14px;
   object-fit: cover;
@@ -292,7 +292,7 @@ footer a:hover { color: var(--accent); }
 
 @media (max-width: 480px) {
   .contact-card { flex-direction: column; gap: 14px; }
-  .contact-card img { width: 120px; height: 120px; }
+  .contact-card img { width: 128px; height: 160px; }
 }
 
 /* --- Haeufige Fragen --- */
