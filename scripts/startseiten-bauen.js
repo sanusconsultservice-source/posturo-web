@@ -10,7 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
-const { LANGS, startseite, sprachwahl } = require('./sprachen');
+const { LANGS, startseite, sprachwahl, kopf, bilderleiste, storeLink, profile } = require('./sprachen');
 const TEXTE = require('./startseiten-texte');
 
 const [, , appPath] = process.argv;
@@ -22,6 +22,10 @@ const T = vm.runInNewContext('(' + src.slice(src.indexOf('{', start), src.indexO
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const quote = (code, s) =>
   ({ de: `„${s}“`, fr: `« ${s} »`, ru: `«${s}»`, pl: `„${s}”`, zh: `“${s}”`, ja: `「${s}」`, ko: `‘${s}’`, ar: `«${s}»` })[code] || `“${s}”`;
+
+// Trenner fuer Aufzaehlungen: Chinesisch und Japanisch mit dem Aufzaehlungskomma, Arabisch mit
+// dem arabischen Komma.
+const listSep = (code) => ({ zh: '、', ja: '、', ar: '، ' })[code] || ', ';
 
 const ROOT = path.resolve(__dirname, '..');
 for (const [code] of LANGS) {
@@ -35,6 +39,11 @@ for (const [code] of LANGS) {
       .replace(/\{settings\}/g, quote(code, esc(t.settingsTitle)))
       .replace(/\{backup\}/g, quote(code, esc(t.settingsBackup)))
       .replace(/\{restore\}/g, quote(code, esc(t.unlockRestore)))
+      .replace(/\{legal\}/g, quote(code, esc(t.settingsLegal)))
+      .replace(/\{licenses\}/g, quote(code, esc(t.legalLizenzen)))
+      // Sprachnamen in ihrer eigenen Schrift und Sprache, je als Insel (sonst ordnet der
+      // Browser im Arabischen die lateinischen Namen samt Kommas um).
+      .replace(/\{langs\}/g, LANGS.map(([c, , name]) => `<bdi lang="${c}">${name}</bdi>`).join(listSep(code)))
       .replace(/\{appPrivacy\}/g, `<a href="../recht/${code}.html#datenschutz">${esc(t.legalDatenschutzTitle)}</a>`)
       .replace(/\{appImprint\}/g, `<a href="../recht/${code}.html#impressum">${esc(t.legalImpressum)}</a>`)
       .replace(/\{dePrivacy\}/g, '<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>');
@@ -51,6 +60,7 @@ for (const [code] of LANGS) {
 <title>Posturo – ${esc(t.appTagline)}</title>
 <meta name="description" content="${esc(x.metaDesc)}">
 ${alternates}
+${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.metaDesc, pfad: `${code}/` })}
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -72,6 +82,9 @@ ${alternates}
 
   <h1>${esc(x.h1)}</h1>
   <p class="lead">${esc(x.lead)}</p>
+
+  ${storeLink(code)}
+  ${bilderleiste(code, 1, t)}
 
   <p>${esc(x.p1)}</p>
 
@@ -140,6 +153,7 @@ ${faq}
     <a href="#privacy">${esc(x.navPrivacy)}</a>
     <a href="#imprint">${esc(x.navImprint)}</a>
     <a href="../recht/${code}.html">${esc(t.settingsLegal)}</a>
+    ${profile()}
   </div>
 </footer>
 
@@ -147,6 +161,6 @@ ${faq}
 </html>
 `;
   fs.mkdirSync(path.join(ROOT, code), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, code, 'index.html'), html);
+  fs.writeFileSync(path.join(ROOT, code, 'index.html'), html.replace(/\n  \n/g, '\n'));
 }
 console.log('geschrieben:', LANGS.length - 1, 'Startseiten');

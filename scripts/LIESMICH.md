@@ -1,0 +1,39 @@
+# Skripte der Webseite
+
+Alle Skripte laufen aus dem Ordner der Webseite. Die App liegt daneben als `../posturo`
+(Branch `sprachen`); Texte, Rechtstexte und Bilder kommen von dort.
+
+| Skript | erzeugt | Quelle |
+|---|---|---|
+| `startseiten-bauen.js` | `<sprache>/index.html` (13 Sprachen neben Deutsch) | `startseiten-texte.js` + Beschriftungen der App |
+| `rechtstexte-bauen.js` | `recht/<sprache>.html` | `LEGAL_CONTENT` der App |
+| `gemeinsam-einsetzen.js` | Bausteine in `index.html`, `support.html`, `datenschutz.html` | `sprachen.js` |
+| `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder (`store-bilder`) und `resources/icon.png` der App |
+
+Gemeinsame Bausteine (Symbole, Vorschau beim Teilen, Bilderleiste, Store-Link, Profil-Links)
+stehen einmal in `sprachen.js`.
+
+## Alles neu bauen
+
+```
+node scripts/startseiten-bauen.js ../posturo/src/SkoliosePrototyp.tsx
+node scripts/rechtstexte-bauen.js ../posturo/src/SkoliosePrototyp.tsx recht
+node scripts/gemeinsam-einsetzen.js ../posturo/src/SkoliosePrototyp.tsx
+```
+
+Bilder nur, wenn sich die Store-Bilder oder das App-Symbol geändert haben:
+
+```
+python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/resources/icon.png
+```
+
+## Am Tag der Apple-Freigabe
+
+1. In `sprachen.js` `APP_STORE_LIVE = true` setzen.
+2. Die drei Befehle unter „Alles neu bauen“ ausführen. Danach steht auf allen 14 Startseiten
+   unter dem Einleitungssatz der Link „Posturo im App Store“ (in der jeweiligen Sprache).
+
+## Ein neues Profil (z. B. YouTube)
+
+In `sprachen.js` unter `PROFILE` ergänzen **und** in der Datenschutzerklärung (Teil 4 in
+`datenschutz.html`, Absatz „Social media“ in `startseiten-texte.js`) nennen, dann neu bauen.
