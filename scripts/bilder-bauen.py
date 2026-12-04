@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Bilder der Webseite aus den Store-Bildern und dem App-Symbol der App erzeugen.
+
+Aufruf (aus dem Ordner der Webseite; die App liegt daneben, Branch "store-bilder" ausgecheckt
+oder die Bilder sonstwie nach ../posturo/store/bildschirmfotos gelegt):
+    python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/resources/icon.png
+
+Erzeugt:
+  img/screens/<sprache>-<1..5>.jpg   Bildschirme fuer die Bilderleiste der Startseiten, 400 px breit
+  img/og/<sprache>.jpg               Vorschaubild beim Teilen (Facebook, WhatsApp ...), 1200 x 630
+  favicon.ico, img/icon-32.png, img/apple-touch-icon.png, img/icon-192.png
+
+Warum klein gerechnet: Die Store-Bilder sind 1320 x 2868 px und gut 200 KB gross. In der
+Bilderleiste stehen sie 180 px breit; 400 px reichen auch fuer Retina, und 70 Bilder bleiben
+so zusammen bei rund 3 MB statt 15 MB. JPEG statt WebP, weil iOS 13 noch kein WebP kann.
+
+Das Vorschaubild traegt keinen uebersetzten Text: nur das Logo-Wort und drei Bildschirme der
+jeweiligen Sprache. Uebersetzter Text in einem Bild wuerde bei Arabisch, Hindi und den
+CJK-Sprachen eigene Schriften und Satzregeln brauchen und bei jeder Umformulierung veralten.
+"""
+import os
+import sys
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+LANGS = ['de', 'en', 'es', 'ru', 'pt', 'pl', 'fr', 'zh', 'ja', 'it', 'tr', 'ko', 'hi', 'ar']
+GRUEN = (15, 61, 51)  # Hintergrund des App-Symbols
+
+src_dir, icon_path = sys.argv[1], sys.argv[2]
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+font_path = os.path.join(os.path.dirname(icon_path), '..', 'src', 'fonts', 'fraunces-latin-600-normal.woff2')
+os.makedirs(os.path.join(root, 'img', 'screens'), exist_ok=True)
+os.makedirs(os.path.join(root, 'img', 'og'), exist_ok=True)
+
+
+def rund(im, radius):
+    maske = Image.new('L', im.size, 0)
+    ImageDraw.Draw(maske).rounded_rectangle([0, 0, im.size[0] - 1, im.size[1] - 1], radius, fill=255)
+    im = im.convert('RGBA')
+    im.putalpha(maske)
+    return im
+
+
+for code in LANGS:
+    bilder = [Image.open(os.path.join(src_dir, f'{code}-iphone-{i}.jpg')).convert('RGB') for i in range(1, 6)]
+
+    # Bilderleiste
+    for i, im in enumerate(bilder, 1):
+        w = 400
+        h = round(im.size[1] * w / im.size[0])
+        im.resize((w, h), Image.LANCZOS).save(
+            os.path.join(root, 'img', 'screens', f'{code}-{i}.jpg'), quality=78, optimize=True, progressive=True)
+
+    # Vorschaubild: links Symbol und Wortmarke, rechts Skelett, Muskulatur und vorn der Steckbrief
+    # (er ist das, wofuer bezahlt wird; siehe Aufgabe zur Store-Beschreibung vom 03.12.).
+    og = Image.new('RGB', (1200, 630), GRUEN)
+    d = ImageDraw.Draw(og)
+    sym = Image.open(icon_path).convert('RGB').resize((150, 150), Image.LANCZOS)
+    og.paste(rund(sym, 34), (70, 170), rund(sym, 34))
+    schrift = ImageFont.truetype(font_path, 76)
+    d.text((70, 350), 'POSTURO', font=schrift, fill=(240, 246, 244))
+    d.line([(74, 452), (300, 452)], fill=(95, 191, 174), width=4)
+    for n, (idx, x, y) in enumerate([(1, 560, 70), (3, 730, 110), (5, 900, 150)]):
+        b = bilder[idx - 1]
+        w = 250
+        h = round(b.size[1] * w / b.size[0])
+        b = rund(b.resize((w, h), Image.LANCZOS), 26)
+        schatten = Image.new('RGBA', (w + 60, h + 60), (0, 0, 0, 0))
+        ImageDraw.Draw(schatten).rounded_rectangle([30, 36, w + 30, h + 36], 26, fill=(0, 0, 0, 120))
+        schatten = schatten.filter(ImageFilter.GaussianBlur(14))
+        og.paste(schatten, (x - 30, y - 30), schatten)
+        og.paste(b, (x, y), b)
+    og.save(os.path.join(root, 'img', 'og', f'{code}.jpg'), quality=82, optimize=True, progressive=True)
+
+# Symbole
+icon = Image.open(icon_path).convert('RGB')
+icon.save(os.path.join(root, 'favicon.ico'), sizes=[(16, 16), (32, 32), (48, 48)])
+icon.resize((32, 32), Image.LANCZOS).save(os.path.join(root, 'img', 'icon-32.png'), optimize=True)
+icon.resize((180, 180), Image.LANCZOS).save(os.path.join(root, 'img', 'apple-touch-icon.png'), optimize=True)
+icon.resize((192, 192), Image.LANCZOS).save(os.path.join(root, 'img', 'icon-192.png'), optimize=True)
+print('Bilder geschrieben:', len(LANGS), 'Sprachen')

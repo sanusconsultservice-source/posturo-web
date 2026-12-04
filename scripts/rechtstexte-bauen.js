@@ -20,7 +20,7 @@ const table = (name) => {
 const L = table('LEGAL_CONTENT');
 const T = table('TRANSLATIONS');
 
-const { LANGS: LANG_LIST, startseite, sprachwahl } = require('./sprachen');
+const { LANGS: LANG_LIST, startseite, sprachwahl, kopf, profile } = require('./sprachen');
 const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, name]]));
 
 // Eigene Zeilen der Webseite. Alles andere (Überschriften, Texte) kommt aus der App.
@@ -93,6 +93,7 @@ for (const code of Object.keys(LANGS)) {
 <title>${esc(t.settingsLegal)} – Posturo</title>
 <meta name="description" content="${esc(s.lead)}">
 ${alternates}
+${kopf({ code, tiefe: 1, titel: `${t.settingsLegal} – Posturo`, beschreibung: s.lead, pfad: `recht/${code}.html` })}
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -130,6 +131,7 @@ ${body}
     <span dir="ltr">© 2026 Sanus Consult</span>
     <a href="${home}">${esc(s.home)}</a>
     <a href="#impressum">${esc(t.legalImpressum)}</a>
+    ${profile()}
   </div>
 </footer>
 
