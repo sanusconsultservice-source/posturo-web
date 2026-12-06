@@ -25,12 +25,25 @@ const startseite = (code, tiefe) => {
   return code === 'de' ? `${hoch}index.html` : `${hoch}${code}/index.html`;
 };
 
-// Sprachwahl als eine Zeile, wie sie im Kopf jeder Seite steht. `ziel(code)` liefert den Link.
-const sprachwahl = (aktiv, ziel) =>
-  `<div class="langs">${LANGS.map(
-    ([c, flag, name]) =>
-      `<a href="${ziel(c)}" lang="${c}" hreflang="${c}" title="${name}"${c === aktiv ? ' aria-current="true"' : ''}><span class="flag">${flag}</span>${c.toUpperCase()}</a>`
-  ).join('')}</div>`;
+// Sprachwahl im Kopf jeder Seite: ein kleiner Umschalter mit der aktuellen Sprache, der beim
+// Antippen die Liste aller vierzehn öffnet. Vorher standen alle vierzehn als Knöpfe über dem
+// Namen - am Rechner zwei Zeilen, am Handy drei, und das Erste, was man sah, war eine
+// Flaggenwand statt Posturo. <details> statt Skript: funktioniert ohne JavaScript und ist mit
+// Tastatur und Bildschirmleser bedienbar. `ziel(code)` liefert den Link, `label` den
+// Bildschirmleser-Namen ("Sprache" in der Seitensprache).
+const sprachwahl = (aktiv, ziel, label = 'Language') => {
+  const [, flag] = LANGS.find(([c]) => c === aktiv) || LANGS[0];
+  const links = LANGS.map(
+    ([c, f, name]) =>
+      `<a href="${ziel(c)}" lang="${c}" hreflang="${c}"${c === aktiv ? ' aria-current="true"' : ''}><span class="flag">${f}</span>${name}</a>`
+  ).join('');
+  return `<details class="langs"><summary aria-label="${label}"><span class="flag">${flag}</span>${aktiv.toUpperCase()}</summary><div class="lang-menu">${links}</div></details>`;
+};
+
+// Name mit App-Symbol. Vorher nur „POSTURO“ als Schriftzug - das Symbol, das man vom
+// Homescreen kennt, macht aus einer Textzeile eine Marke.
+const marke = (href, tiefe, tagline) =>
+  `<a class="brand" href="${href}"><img src="${'../'.repeat(tiefe)}img/icon-192.png" alt="" width="40" height="40"><span class="brand-text">POSTURO<span>${tagline}</span></span></a>`;
 
 // --- Gemeinsame Bausteine aller Seiten -------------------------------------------------------
 // Die erzeugten Seiten holen sie aus den Bau-Skripten; die drei deutschen Seiten, die von Hand
@@ -125,5 +138,5 @@ const profile = () =>
   `<span class="profiles">${PROFILE.map(([name, url]) => `<a href="${url}" rel="noopener">${name}</a>`).join('')}</span>`;
 
 module.exports = {
-  LANGS, startseite, sprachwahl, SITE, APP_STORE_LIVE, kopf, bilderleiste, storeLink, profile,
+  LANGS, startseite, sprachwahl, marke, SITE, APP_STORE_LIVE, kopf, bilderleiste, storeLink, profile,
 };

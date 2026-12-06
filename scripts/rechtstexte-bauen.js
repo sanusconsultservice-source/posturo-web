@@ -20,7 +20,7 @@ const table = (name) => {
 const L = table('LEGAL_CONTENT');
 const T = table('TRANSLATIONS');
 
-const { LANGS: LANG_LIST, startseite, sprachwahl, kopf, profile } = require('./sprachen');
+const { LANGS: LANG_LIST, startseite, sprachwahl, marke, kopf, profile } = require('./sprachen');
 const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, name]]));
 
 // Eigene Zeilen der Webseite. Alles andere (Überschriften, Texte) kommt aus der App.
@@ -74,8 +74,7 @@ for (const code of Object.keys(LANGS)) {
   const loc = code === 'ar' ? 'ar-u-nu-latn' : t.dateLocale;
   const stand = new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(STAND);
   const home = startseite(code, 1);
-  const langs = sprachwahl(code, (c) => `${c}.html`)
-    .replace('<div class="langs">', '').replace(/<\/div>$/, '');
+  const langs = sprachwahl(code, (c) => `${c}.html`, esc(s.lang));
   const alternates = Object.keys(LANGS).map((c) => `<link rel="alternate" hreflang="${c}" href="${c}.html">`).join('\n');
   const toc = ORDER.map((p) => `<a href="#${p}">${esc(pageTitle(t, p))}</a>`).join('\n      ');
   const body = ORDER.map((p) => {
@@ -101,8 +100,10 @@ ${kopf({ code, tiefe: 1, titel: `${t.settingsLegal} – Posturo`, beschreibung: 
 
 <header>
   <div class="head-inner">
-    <nav class="langs" aria-label="${esc(s.lang)}">${langs}</nav>
-    <a class="brand" href="${home}">POSTURO<span>${esc(t.appTagline)}</span></a>
+    <div class="head-top">
+      ${marke(home, 1, esc(t.appTagline))}
+      ${langs}
+    </div>
     <nav>
       <a href="${home}">${esc(s.home)}</a>
       <a href="#datenschutz">${esc(t.legalDatenschutz)}</a>
