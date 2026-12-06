@@ -1,5 +1,6 @@
 // Erzeugt die Startseiten <sprache>/index.html fuer die dreizehn Sprachen neben Deutsch.
-// Die deutsche Startseite (index.html) wird von Hand gepflegt; sie traegt das volle Impressum.
+// Die deutsche Startseite (index.html) wird von Hand gepflegt; das deutsche Impressum steht
+// seit 06.12.2026 auf eigener Seite (impressum.html).
 //
 // Aufruf (aus dem Ordner der Webseite):
 //   node scripts/startseiten-bauen.js ../posturo/src/SkoliosePrototyp.tsx
@@ -10,8 +11,9 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
-const { LANGS, startseite, sprachwahl, kopf, bilderleiste, storeLink, profile } = require('./sprachen');
+const { LANGS, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
 const TEXTE = require('./startseiten-texte');
+const AUFBAU = require('./startseiten-aufbau');
 
 const [, , appPath] = process.argv;
 const src = fs.readFileSync(appPath, 'utf8');
@@ -30,7 +32,9 @@ const listSep = (code) => ({ zh: '、', ja: '、', ar: '، ' })[code] || ', ';
 const ROOT = path.resolve(__dirname, '..');
 for (const [code] of LANGS) {
   if (code === 'de') continue;
-  const x = TEXTE[code];
+  // Neuer Aufbau (06.12.): Texte aus startseiten-aufbau.js gehen vor; die bisherigen Absätze p1-p5
+  // sind dort durch die Funktionskacheln ersetzt.
+  const x = { ...TEXTE[code], ...AUFBAU.T[code] };
   const t = T[code];
   if (!x || !t) throw new Error('Sprache unvollstaendig: ' + code);
   const rtl = code === 'ar';
@@ -41,6 +45,8 @@ for (const [code] of LANGS) {
       .replace(/\{restore\}/g, quote(code, esc(t.unlockRestore)))
       .replace(/\{legal\}/g, quote(code, esc(t.settingsLegal)))
       .replace(/\{licenses\}/g, quote(code, esc(t.legalLizenzen)))
+      .replace(/\{entries\}/g, quote(code, esc(t.menuVerlauf)))
+      .replace(/\{sheet\}/g, quote(code, esc(t.steckbriefPageTitle)))
       // Sprachnamen in ihrer eigenen Schrift und Sprache, je als Insel (sonst ordnet der
       // Browser im Arabischen die lateinischen Namen samt Kommas um).
       .replace(/\{langs\}/g, LANGS.map(([c, , name]) => `<bdi lang="${c}">${name}</bdi>`).join(listSep(code)))
@@ -49,12 +55,9 @@ for (const [code] of LANGS) {
       .replace(/\{dePrivacy\}/g, '<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>');
   // Im Arabischen Adresse, Telefon und Nummern als LTR-Insel, sonst ordnet der Browser um.
   const ltr = (s) => (rtl ? `<bdi dir="ltr">${s}</bdi>` : s);
-  // Fragen als eigene Ueberschriften (h3) in einem abgesetzten Abschnitt: Vorher standen sie als
-  // fette Zeile ueber der Antwort im selben Absatz, direkt unter dem Kontakt, und lasen sich wie
-  // ein durchgehender Textblock.
-  const faq = x.faq
-    .map(([q, a]) => `    <div class="faq-item">\n      <h3>${esc(q)}</h3>\n      <p>${fill(esc(a))}</p>\n    </div>`)
-    .join('\n');
+  // Fragen nach Themen gruppiert und aufklappbar (startseiten-aufbau.js): Bei vierzehn Fragen
+  // war die Liste eine lange Textwand, und die wichtigste Frage (Preis) fehlte ganz.
+  const faq = AUFBAU.fragen(x, TEXTE[code].faq, esc, fill);
   const alternates = LANGS.map(([c]) => `<link rel="alternate" hreflang="${c}" href="${startseite(c, 1)}">`).join('\n');
 
   const html = `<!DOCTYPE html>
@@ -73,8 +76,10 @@ ${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.m
 
 <header>
   <div class="head-inner">
-    ${sprachwahl(code, (c) => startseite(c, 1))}
-    <a class="brand" href="index.html">POSTURO<span>${esc(t.appTagline)}</span></a>
+    <div class="head-top">
+      ${marke('index.html', 1, esc(t.appTagline))}
+      ${sprachwahl(code, (c) => startseite(c, 1), esc(x.langLabel || 'Language'))}
+    </div>
     <nav>
       <a href="#support">${esc(x.navSupport)}</a>
       <a href="#privacy">${esc(x.navPrivacy)}</a>
@@ -85,21 +90,15 @@ ${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.m
 
 <main class="wrap">
 
-  <h1>${esc(x.h1)}</h1>
-  <p class="lead">${esc(x.lead)}</p>
+  <section class="hero">
+    <h1>${esc(x.h1)}</h1>
+    <p class="lead">${esc(x.lead)}</p>
+    ${APP_STORE_LIVE ? storeLink(code) : `<p class="avail">${esc(x.avail)}</p>`}
+  </section>
 
-  ${storeLink(code)}
   ${bilderleiste(code, 1, t)}
 
-  <p>${esc(x.p1)}</p>
-
-  <p>${esc(x.p2)}</p>
-
-  <p>${esc(x.p3)}</p>
-
-  <p>${esc(x.p4)}</p>
-
-  <p>${esc(x.p5)}</p>
+  ${AUFBAU.kacheln(x, esc)}
 
   <div class="note">
     <strong>${esc(x.noteStrong)}</strong> ${esc(x.note)}
@@ -112,6 +111,7 @@ ${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.m
     <div>
       <p class="contact-name">Jan-Lukas Maushagen</p>
       <p class="contact-role">${esc(x.founderRole)} · Sanus Consult</p>
+      <blockquote class="founder-quote">${esc(x.founderQuote)}</blockquote>
       <p>${esc(x.contactIntro)}</p>
       <p class="contact-line">${esc(x.emailLabel)}: ${ltr('<a href="mailto:sanusconsultservice@gmail.com">sanusconsultservice@gmail.com</a>')}</p>
     </div>

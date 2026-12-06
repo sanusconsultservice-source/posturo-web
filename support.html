@@ -28,13 +28,17 @@
 
 <header>
   <div class="head-inner">
-    <div class="langs"><a href="index.html" lang="de" hreflang="de" title="Deutsch" aria-current="true"><span class="flag">🇩🇪</span>DE</a><a href="en/index.html" lang="en" hreflang="en" title="English"><span class="flag">🇬🇧</span>EN</a><a href="es/index.html" lang="es" hreflang="es" title="Español"><span class="flag">🇪🇸</span>ES</a><a href="ru/index.html" lang="ru" hreflang="ru" title="Русский"><span class="flag">🇷🇺</span>RU</a><a href="pt/index.html" lang="pt" hreflang="pt" title="Português"><span class="flag">🇧🇷</span>PT</a><a href="pl/index.html" lang="pl" hreflang="pl" title="Polski"><span class="flag">🇵🇱</span>PL</a><a href="fr/index.html" lang="fr" hreflang="fr" title="Français"><span class="flag">🇫🇷</span>FR</a><a href="zh/index.html" lang="zh" hreflang="zh" title="中文"><span class="flag">🇨🇳</span>ZH</a><a href="ja/index.html" lang="ja" hreflang="ja" title="日本語"><span class="flag">🇯🇵</span>JA</a><a href="it/index.html" lang="it" hreflang="it" title="Italiano"><span class="flag">🇮🇹</span>IT</a><a href="tr/index.html" lang="tr" hreflang="tr" title="Türkçe"><span class="flag">🇹🇷</span>TR</a><a href="ko/index.html" lang="ko" hreflang="ko" title="한국어"><span class="flag">🇰🇷</span>KO</a><a href="hi/index.html" lang="hi" hreflang="hi" title="हिन्दी"><span class="flag">🇮🇳</span>HI</a><a href="ar/index.html" lang="ar" hreflang="ar" title="العربية"><span class="flag">🇸🇦</span>AR</a></div>
-    <a class="brand" href="index.html">POSTURO<span>Körperhaltung in Balance</span></a>
+    <div class="head-top">
+      <!-- gemeinsam:kopfzeile -->
+      <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="40" height="40"><span class="brand-text">POSTURO<span>Körperhaltung in Balance</span></span></a>
+      <details class="langs"><summary aria-label="Sprache"><span class="flag">🇩🇪</span>DE</summary><div class="lang-menu"><a href="index.html" lang="de" hreflang="de" aria-current="true"><span class="flag">🇩🇪</span>Deutsch</a><a href="en/index.html" lang="en" hreflang="en"><span class="flag">🇬🇧</span>English</a><a href="es/index.html" lang="es" hreflang="es"><span class="flag">🇪🇸</span>Español</a><a href="ru/index.html" lang="ru" hreflang="ru"><span class="flag">🇷🇺</span>Русский</a><a href="pt/index.html" lang="pt" hreflang="pt"><span class="flag">🇧🇷</span>Português</a><a href="pl/index.html" lang="pl" hreflang="pl"><span class="flag">🇵🇱</span>Polski</a><a href="fr/index.html" lang="fr" hreflang="fr"><span class="flag">🇫🇷</span>Français</a><a href="zh/index.html" lang="zh" hreflang="zh"><span class="flag">🇨🇳</span>中文</a><a href="ja/index.html" lang="ja" hreflang="ja"><span class="flag">🇯🇵</span>日本語</a><a href="it/index.html" lang="it" hreflang="it"><span class="flag">🇮🇹</span>Italiano</a><a href="tr/index.html" lang="tr" hreflang="tr"><span class="flag">🇹🇷</span>Türkçe</a><a href="ko/index.html" lang="ko" hreflang="ko"><span class="flag">🇰🇷</span>한국어</a><a href="hi/index.html" lang="hi" hreflang="hi"><span class="flag">🇮🇳</span>हिन्दी</a><a href="ar/index.html" lang="ar" hreflang="ar"><span class="flag">🇸🇦</span>العربية</a></div></details>
+      <!-- /gemeinsam:kopfzeile -->
+    </div>
     <nav>
       <a href="index.html">Start</a>
       <a href="support.html" aria-current="page">Support</a>
       <a href="datenschutz.html">Datenschutz</a>
-      <a href="index.html#impressum">Impressum</a>
+      <a href="impressum.html">Impressum</a>
     </nav>
   </div>
 </header>
@@ -50,6 +54,9 @@
     <div>
       <p class="contact-name">Jan-Lukas Maushagen</p>
       <p class="contact-role">Gründer · Sanus Consult</p>
+      <!-- gemeinsam:gruender -->
+      <blockquote class="founder-quote">Ich möchte Fachwissen über Körperhaltung in den Alltag bringen: verständlich machen, wo Einschränkungen liegen und welche Möglichkeiten es gibt, sie anzugehen – gemeinsam mit Ärztin, Arzt oder Physiotherapie.</blockquote>
+      <!-- /gemeinsam:gruender -->
       <p class="contact-line">E-Mail: <a href="mailto:sanusconsultservice@gmail.com">sanusconsultservice@gmail.com</a><br>
       Telefon: <a href="tel:+4964713201023">06471 3201023</a></p>
       <address class="adr contact-adr">Sanus Consult · Schützenstraße 36 · 56068 Koblenz · Deutschland</address>
@@ -59,42 +66,73 @@
 
   <section class="faq" aria-labelledby="faq">
     <h2 id="faq">Häufige Fragen</h2>
-    <div class="faq-item">
-      <h3>Wo werden meine Eingaben gespeichert?</h3>
+    <!-- gemeinsam:fragen -->
+    <h3 class="faq-group">Kauf und Preis</h3>
+    <details class="faq-item">
+      <summary>Was kostet Posturo?</summary>
+      <p>Der Download ist kostenlos. Ohne Kauf kannst du das 3D-Modell, alle Fehlhaltungen, die Wirbelsäule im Detail und je Bereich die ersten Übungen nutzen. Die Vollversion ist ein einmaliger Kauf ohne Abo. Sie schaltet eigene Einträge, den Vergleich, den Steckbrief als PDF, alle und eigene Übungen, den Übungsplan und mehrere Personen frei. Den Preis zeigt dir der App Store in deiner Währung.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Ich habe die Vollversion auf einem anderen Gerät gekauft. Wie bekomme ich sie zurück?</summary>
+      <p>Öffne „Einstellungen“ (Zahnrad) und tippe auf „Kauf wiederherstellen“. Der Kauf ist an die Apple-ID gebunden, mit der du gekauft hast, auf Android an dein Google-Konto.</p>
+    </details>
+    <h3 class="faq-group">Daten und Sicherung</h3>
+    <details class="faq-item">
+      <summary>Wo werden meine Eingaben gespeichert?</summary>
       <p>Ausschließlich auf deinem Gerät. Es gibt kein Konto, keinen Server und keine Synchronisierung. Niemand außer dir hat Zugriff auf diese Angaben – auch wir nicht.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Was passiert mit meinen Daten, wenn ich die App lösche?</h3>
-      <p>Sie sind dann unwiderruflich weg. Wenn du die Einträge behalten möchtest, exportiere vorher eine Sicherung: „Einstellungen“ (Zahnrad) › „Sicherung“.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Kann ich meine Daten auf ein neues Gerät übertragen?</h3>
+    </details>
+    <details class="faq-item">
+      <summary>Gehen meine Daten bei einem Update verloren?</summary>
+      <p>Nein. Ein Update aus dem App Store ersetzt nur die App selbst; Einträge, Personen, Übungen und die Vollversion bleiben erhalten. Ändert sich mit einem Update die Art der Speicherung, übernimmt die App deine Daten beim ersten Start von selbst.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Was passiert mit meinen Daten, wenn ich die App lösche?</summary>
+      <p>Sie werden mit der App vom Gerät entfernt. Zurückholen kannst du sie nur aus einer Sicherungsdatei („Einstellungen“ › „Sicherung“) oder aus einem Backup des ganzen Geräts, etwa über iCloud. Lege deshalb vor dem Löschen eine Sicherung an.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Kann ich meine Daten auf ein neues Gerät übertragen?</summary>
       <p>Ja. Exportiere auf dem alten Gerät eine Sicherungsdatei („Einstellungen“ › „Sicherung“) und importiere sie auf dem neuen. Die Datei enthält gesundheitsbezogene Angaben – bewahre sie an einem Ort auf, auf den nur du Zugriff hast.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Warum zeigt das Diagramm keinen Trend und keine Prognose?</h3>
+    </details>
+    <h3 class="faq-group">Einträge und Steckbrief</h3>
+    <details class="faq-item">
+      <summary>Kann ich Werte aus meinem Befund eintragen?</summary>
+      <p>Ja. Am Skelett stellst du ein, was dir bekannt ist – etwa den Cobb-Winkel einer Skoliose, die Winkel von Brustkyphose und Lendenlordose, einen Beckenschiefstand oder eine Beinlängendifferenz, auf Wunsch mit der Angabe, ob sie anatomisch oder funktionell ist. Gespeichert wird das als Eintrag mit Datum. Die App misst und bewertet nichts.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Wie gebe ich meine Angaben an Physiotherapie oder Arztpraxis weiter?</summary>
+      <p>Unter „Meine Einträge“ öffnest du einen Eintrag und erstellst daraus den „Steckbrief“ als PDF, den du teilen oder ausdrucken kannst. Er enthält nur, was du selbst eingetragen hast – er ist kein Befund, sondern eine Grundlage für das Gespräch.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Warum zeigt das Diagramm keinen Trend und keine Prognose?</summary>
       <p>Das ist Absicht. Das Diagramm zeigt nur die Werte, die du selbst gespeichert hast, in ihrem zeitlichen Abstand – in einer Farbe, ohne Trendlinie, ohne Vorhersage und ohne Einfärbung nach „besser“ oder „schlechter“. Posturo zeigt, was du gespeichert hast; es bewertet und deutet nichts.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Ich habe die Vollversion auf einem anderen Gerät gekauft. Wie bekomme ich sie zurück?</h3>
-      <p>Öffne „Einstellungen“ (Zahnrad) und tippe auf „Kauf wiederherstellen“. Der Kauf ist an deine Apple-ID gebunden.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Ersetzt die App einen Arztbesuch?</h3>
+    </details>
+    <h3 class="faq-group">Gesundheit und Inhalte</h3>
+    <details class="faq-item">
+      <summary>Ersetzt die App einen Arztbesuch?</summary>
       <p>Nein. Posturo ist eine Lern- und Visualisierungs-App, kein Medizinprodukt. Sie misst nichts, stellt keine Diagnose und ersetzt keine Untersuchung, Beratung oder Therapie durch qualifiziertes Fachpersonal. Bei Beschwerden wende dich bitte an eine Ärztin, einen Arzt oder eine andere qualifizierte Fachperson.</p>
-    </div>
-    <div class="faq-item">
-      <h3>Woher stammen die Inhalte?</h3>
+    </details>
+    <details class="faq-item">
+      <summary>Kann ich die App für mein Kind nutzen?</summary>
+      <p>Ja. In einer App lassen sich mehrere Personen anlegen, jede mit eigenen Einträgen. Die Verantwortung für die Nutzung liegt bei den Eltern. Übungen sollten Kinder und Jugendliche nur nach Rücksprache mit Arztpraxis oder Physiotherapie machen.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Woher stammen die Inhalte?</summary>
       <p>Die Beschreibungen der Fehlhaltungen wurden auf Basis öffentlich zugänglicher Fachquellen zusammengestellt, darunter das MSD Manual, das Patientenportal orthinform der Deutschen Gesellschaft für Orthopädie und Unfallchirurgie, Universitätskliniken sowie das Gesundheitsportal der AOK. Die vollständige Quellenliste findest du in der App unter „Einstellungen“ › „Rechtliches“ › „Lizenzen“.</p>
-    </div>
-    <div class="faq-item">
-      <h3>In welchen Sprachen gibt es die App?</h3>
+    </details>
+    <h3 class="faq-group">Geräte und Sprachen</h3>
+    <details class="faq-item">
+      <summary>Auf welchen Geräten läuft Posturo?</summary>
+      <p>Auf iPhone und iPad ab iOS 13. Eine Android-Version ist in Vorbereitung. Die App braucht keine Internetverbindung; nur Kauf und Wiederherstellung laufen über den Store.</p>
+    </details>
+    <details class="faq-item">
+      <summary>In welchen Sprachen gibt es die App?</summary>
       <p>In 14 Sprachen: Deutsch, Englisch, Spanisch, Russisch, Portugiesisch, Polnisch, Französisch, Chinesisch, Japanisch, Italienisch, Türkisch, Koreanisch, Hindi und Arabisch. Umstellen lässt sie sich jederzeit über das Zahnrad.</p>
-    </div>
+    </details>
+    <!-- /gemeinsam:fragen -->
   </section>
 
   <div class="note">
-    <strong>Im Notfall</strong> gilt: Bei akuten Beschwerden, starken Schmerzen oder gesundheitlichen Notfällen unverzüglich ärztliche oder notärztliche Hilfe in Anspruch nehmen. In Deutschland, Österreich und der Schweiz ist der Notruf die 112. Die App ist für solche Situationen nicht geeignet.
+    <strong>Im Notfall</strong> gilt: Bei akuten Beschwerden, starken Schmerzen oder gesundheitlichen Notfällen unverzüglich ärztliche oder notärztliche Hilfe in Anspruch nehmen. Die Notrufnummer ist in der EU und der Schweiz die 112. Die App ist für solche Situationen nicht geeignet.
   </div>
 
   <p class="stand">Stand: Dezember 2026</p>
@@ -106,7 +144,7 @@
     <span>© 2026 Sanus Consult</span>
     <a href="index.html">Start</a>
     <a href="datenschutz.html">Datenschutz</a>
-    <a href="index.html#impressum">Impressum</a>
+    <a href="impressum.html">Impressum</a>
     <a href="recht/de.html">Rechtstexte der App</a>
     <!-- gemeinsam:profile -->
     <span class="profiles"><a href="https://www.instagram.com/posturoapp/" rel="noopener">Instagram</a><a href="https://www.facebook.com/posturoapp/" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@posturoapp" rel="noopener">TikTok</a></span>

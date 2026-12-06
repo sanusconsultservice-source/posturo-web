@@ -1,17 +1,26 @@
 # Skripte der Webseite
 
 Alle Skripte laufen aus dem Ordner der Webseite. Die App liegt daneben als `../posturo`
-(Branch `sprachen`); Texte, Rechtstexte und Bilder kommen von dort.
+(Branch `main`); Texte, Rechtstexte und Bilder kommen von dort.
 
 | Skript | erzeugt | Quelle |
 |---|---|---|
-| `startseiten-bauen.js` | `<sprache>/index.html` (13 Sprachen neben Deutsch) | `startseiten-texte.js` + Beschriftungen der App |
+| `startseiten-bauen.js` | `<sprache>/index.html` (13 Sprachen neben Deutsch) | `startseiten-texte.js`, `startseiten-aufbau.js` + Beschriftungen der App |
 | `rechtstexte-bauen.js` | `recht/<sprache>.html` | `LEGAL_CONTENT` der App |
-| `gemeinsam-einsetzen.js` | Bausteine in `index.html`, `support.html`, `datenschutz.html` | `sprachen.js` |
+| `gemeinsam-einsetzen.js` | Bausteine in `index.html`, `support.html`, `datenschutz.html`, `impressum.html` | `sprachen.js`, `startseiten-aufbau.js` |
 | `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder (`store-bilder`) und `resources/icon.png` der App |
 
-Gemeinsame Bausteine (Symbole, Vorschau beim Teilen, Bilderleiste, Store-Link, Profil-Links)
-stehen einmal in `sprachen.js`.
+Gemeinsame Bausteine (Symbole, Vorschau beim Teilen, Kopfzeile mit Sprachwahl, Bilderleiste,
+Store-Link, Profil-Links) stehen einmal in `sprachen.js`.
+
+Funktionskacheln, Satz des Gründers und die Häufigen Fragen stehen für **alle 14 Sprachen**
+(Deutsch eingeschlossen) in `startseiten-aufbau.js`. Eine neue Frage kommt dort in jede Sprache
+und in `FAQ_GRUPPEN`; die deutsche Seite `support.html` bekommt sie über
+`gemeinsam-einsetzen.js` (Markierung `gemeinsam:fragen`), nicht von Hand.
+
+Die Texte dürfen nichts bewerten oder versprechen, was die App nicht hält (keine Diagnose,
+keine Messung, keine Heilwirkung) - dieselbe Grenze wie in der App (CLAUDE.md,
+Medizinprodukt-Abgrenzung).
 
 ## Alles neu bauen
 
