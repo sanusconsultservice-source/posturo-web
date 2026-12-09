@@ -29,7 +29,7 @@ const S = {
   en: { lead: 'The legal texts of the Posturo app, identical to the version inside the app.', lang: 'Language', web: 'This website is additionally covered by the website privacy policy (in German).', home: 'Home', stand: 'Last updated' },
   es: { lead: 'Los textos legales de la app Posturo, idénticos a la versión de la app.', lang: 'Idioma', web: 'Para este sitio web rige además la política de privacidad del sitio (en alemán).', home: 'Inicio', stand: 'Versión' },
   ru: { lead: 'Правовые тексты приложения Posturo — в той же редакции, что и в приложении.', lang: 'Язык', web: 'Для этого сайта дополнительно действует политика конфиденциальности сайта (на немецком).', home: 'Главная', stand: 'Редакция' },
-  pt: { lead: 'Os textos legais da app Posturo, idênticos à versão da app.', lang: 'Idioma', web: 'Para este site aplica-se ainda a política de privacidade do site (em alemão).', home: 'Início', stand: 'Versão' },
+  pt: { lead: 'Os textos legais do app Posturo, idênticos à versão do app.', lang: 'Idioma', web: 'Para este site, também se aplica a política de privacidade do site (em alemão).', home: 'Início', stand: 'Versão' },
   pl: { lead: 'Teksty prawne aplikacji Posturo, zgodne z wersją w aplikacji.', lang: 'Język', web: 'Dla tej strony obowiązuje dodatkowo polityka prywatności strony (po niemiecku).', home: 'Strona główna', stand: 'Stan' },
   fr: { lead: 'Les textes juridiques de l’app Posturo, identiques à la version de l’app.', lang: 'Langue', web: 'Ce site est en outre couvert par la politique de confidentialité du site (en allemand).', home: 'Accueil', stand: 'Version du' },
   zh: { lead: 'Posturo 应用的法律文本，与应用内版本一致。', lang: '语言', web: '本网站另适用网站隐私政策（德语）。', home: '首页', stand: '版本日期' },
