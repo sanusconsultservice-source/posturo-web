@@ -56,7 +56,7 @@ const SITE = 'https://sanusconsultservice-source.github.io/posturo-web/';
 // Am Tag der Apple-Freigabe auf true setzen und alle Seiten neu bauen (scripts/LIESMICH.md).
 // Vorher zeigt die Webseite keinen Store-Link: Die App-Seite gibt es erst nach der Freigabe,
 // ein Link darauf liefe bis dahin ins Leere.
-const APP_STORE_LIVE = false;
+const APP_STORE_LIVE = true;
 const APP_STORE_URL = 'https://apps.apple.com/app/id6840151536';
 
 // Eigene Profile. Dieselben drei nennt die Datenschutzerklaerung (Teil 4); wer hier eines
