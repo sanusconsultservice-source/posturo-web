@@ -12,7 +12,7 @@ Erzeugt:
 
 Warum klein gerechnet: Die Store-Bilder sind 1320 x 2868 px und gut 200 KB gross. In der
 Bilderleiste stehen sie 180 px breit; 400 px reichen auch fuer Retina, und 70 Bilder bleiben
-so zusammen bei rund 3 MB statt 15 MB. JPEG statt WebP, weil iOS 13 noch kein WebP kann.
+so zusammen bei rund 3 MB statt 15 MB. JPEG statt WebP: Die Seite soll auch auf Geraeten vor iOS 14 laufen, die kein WebP koennen (die App selbst braucht seit 09.12. iOS 15).
 
 Das Vorschaubild traegt keinen uebersetzten Text: nur das Logo-Wort und drei Bildschirme der
 jeweiligen Sprache. Uebersetzter Text in einem Bild wuerde bei Arabisch, Hindi und den
