@@ -26,7 +26,7 @@ module.exports = {
     contactIntro: "We welcome your feedback on the app – bug reports as well as wishes and suggestions.", emailLabel: 'Email', phoneLabel: 'Phone',
     reply: "The easiest way to send feedback is directly from the app, under Settings → Feedback. We read every message and take it into account as we develop the app. Unfortunately, we cannot answer individual questions about using the app – you will find answers to frequently asked questions right below. Enquiries about data protection or a purchase will of course be answered. For a bug report, your device model, operating system version and a short description of when the problem occurs are helpful.",
     faq: [
-      ['Where are my entries stored?', 'Only on your device. There is no account, no server and no sync. Nobody but you can access them – not even us.'],
+      ['Where are my entries stored?', 'Only on your device. There is no account, no server and no sync. Nobody but you can access them – not even us. If you use your phone’s device backup (iCloud or Google), your entries are part of it, like the data of other apps.'],
       ['What happens to my data if I delete the app?', 'It is gone for good. If you want to keep your entries, export a backup first: {settings} › {backup}.'],
       ['Can I move my data to a new device?', 'Yes. Export a backup file on the old device ({settings} › {backup}) and import it on the new one. The file contains health-related information – keep it somewhere only you can access.'],
       ['Why does the chart show no trend or forecast?', 'That is intentional. The chart only shows the values you saved yourself, spaced by date – in one colour, with no trend line, no forecast and no colouring as “better” or “worse”. Posturo shows what you saved; it does not assess or interpret anything.'],
@@ -61,7 +61,7 @@ module.exports = {
     contactIntro: "Nos alegra recibir tus comentarios sobre la app: avisos de errores, deseos y sugerencias.", emailLabel: 'Correo', phoneLabel: 'Teléfono',
     reply: "Lo más sencillo es enviarnos tus comentarios desde la propia app, en Ajustes → Comentarios. Leemos cada mensaje y lo tenemos en cuenta para seguir mejorando la app. Lamentablemente no podemos responder de forma individual a preguntas sobre el uso; encontrarás las respuestas a las preguntas frecuentes justo debajo. Por supuesto, respondemos a las consultas sobre protección de datos o sobre una compra. Para informar de un error, ayudan el modelo del dispositivo, la versión del sistema operativo y una breve descripción de cuándo ocurre.",
     faq: [
-      ['¿Dónde se guardan mis registros?', 'Solo en tu dispositivo. No hay cuenta, ni servidor, ni sincronización. Nadie más que tú puede acceder a ellos, tampoco nosotros.'],
+      ['¿Dónde se guardan mis registros?', 'Solo en tu dispositivo. No hay cuenta, ni servidor, ni sincronización. Nadie más que tú puede acceder a ellos, tampoco nosotros. Si usas la copia de seguridad del móvil (iCloud o Google), tus registros forman parte de ella, como los datos de otras apps.'],
       ['¿Qué pasa con mis datos si borro la app?', 'Se pierden para siempre. Si quieres conservar tus registros, exporta antes una copia: {settings} › {backup}.'],
       ['¿Puedo pasar mis datos a un dispositivo nuevo?', 'Sí. Exporta una copia en el dispositivo antiguo ({settings} › {backup}) e impórtala en el nuevo. El archivo contiene información relacionada con la salud: guárdalo donde solo tú tengas acceso.'],
       ['¿Por qué el gráfico no muestra tendencia ni pronóstico?', 'Es intencionado. El gráfico solo muestra los valores que tú mismo has guardado, separados según su fecha: en un solo color, sin línea de tendencia, sin pronóstico y sin colores de «mejor» o «peor». Posturo muestra lo que has guardado; no evalúa ni interpreta nada.'],
@@ -96,7 +96,7 @@ module.exports = {
     contactIntro: "Мы рады вашим отзывам о приложении — сообщениям об ошибках, пожеланиям и идеям.", emailLabel: 'Эл. почта', phoneLabel: 'Телефон',
     reply: "Проще всего отправить отзыв прямо из приложения: Настройки → Обратная связь. Мы читаем каждое сообщение и учитываем его при развитии приложения. К сожалению, на отдельные вопросы по использованию мы ответить не можем — ответы на частые вопросы вы найдёте ниже. На обращения по защите данных или по покупке мы, разумеется, отвечаем. В сообщении об ошибке помогут модель устройства, версия операционной системы и краткое описание того, когда возникает проблема.",
     faq: [
-      ['Где хранятся мои записи?', 'Только на вашем устройстве. Нет учётной записи, сервера и синхронизации. Доступа к ним нет ни у кого, кроме вас, — даже у нас.'],
+      ['Где хранятся мои записи?', 'Только на вашем устройстве. Нет учётной записи, сервера и синхронизации. Доступа к ним нет ни у кого, кроме вас, — даже у нас. Если вы пользуетесь резервным копированием телефона (iCloud или Google), ваши записи входят в эту копию, как и данные других приложений.'],
       ['Что будет с данными, если удалить приложение?', 'Они будут удалены безвозвратно. Чтобы сохранить записи, сначала сделайте резервную копию: {settings} › {backup}.'],
       ['Можно ли перенести данные на новое устройство?', 'Да. Экспортируйте файл резервной копии на старом устройстве ({settings} › {backup}) и импортируйте его на новом. Файл содержит сведения о здоровье — храните его там, где доступ есть только у вас.'],
       ['Почему на графике нет тренда и прогноза?', 'Так задумано. График показывает только значения, которые вы сохранили сами, с интервалами по датам, — одним цветом, без линии тренда, без прогноза и без окраски «лучше» или «хуже». Posturo показывает то, что вы сохранили, и ничего не оценивает и не толкует.'],
@@ -131,7 +131,7 @@ module.exports = {
     contactIntro: "Gostamos de receber a tua opinião sobre a app – avisos de erros, desejos e sugestões.", emailLabel: 'E-mail', phoneLabel: 'Telefone',
     reply: "A forma mais simples é enviar a tua opinião diretamente na app, em Definições → Opinião. Lemos todas as mensagens e tomamo-las em conta no desenvolvimento da app. Infelizmente, não conseguimos responder individualmente a dúvidas sobre a utilização – encontras as respostas às perguntas frequentes logo abaixo. Pedidos relacionados com proteção de dados ou com uma compra serão, naturalmente, respondidos. Ao relatar um erro, ajudam o modelo do aparelho, a versão do sistema operativo e uma breve descrição de quando o problema ocorre.",
     faq: [
-      ['Onde ficam guardados os meus registros?', 'Apenas no seu dispositivo. Não há conta, servidor nem sincronização. Ninguém além de você tem acesso – nem nós.'],
+      ['Onde ficam guardados os meus registros?', 'Apenas no seu dispositivo. Não há conta, servidor nem sincronização. Ninguém além de você tem acesso – nem nós. Se você usa o backup do aparelho (iCloud ou Google), seus registros fazem parte dele, como os dados de outros apps.'],
       ['O que acontece com os meus dados se eu apagar o app?', 'Eles se perdem definitivamente. Se quiser manter os registros, exporte antes uma cópia: {settings} › {backup}.'],
       ['Posso passar os meus dados para um novo dispositivo?', 'Sim. Exporte um arquivo de cópia no aparelho antigo ({settings} › {backup}) e importe-o no novo. O arquivo contém informações de saúde – guarde-o num lugar a que só você tenha acesso.'],
       ['Por que o gráfico não mostra tendência nem previsão?', 'É de propósito. O gráfico mostra apenas os valores que você mesmo salvou, espaçados conforme a data – em uma só cor, sem linha de tendência, sem previsão e sem cores de “melhor” ou “pior”. O Posturo mostra o que você salvou; não avalia nem interpreta nada.'],
@@ -166,7 +166,7 @@ module.exports = {
     contactIntro: "Cieszymy się z każdej opinii o aplikacji – zgłoszeń błędów, życzeń i pomysłów.", emailLabel: 'E-mail', phoneLabel: 'Telefon',
     reply: "Najprościej wysłać opinię bezpośrednio z aplikacji: Ustawienia → Opinia. Czytamy każdą wiadomość i bierzemy ją pod uwagę przy rozwoju aplikacji. Niestety nie możemy odpowiadać indywidualnie na pytania dotyczące obsługi – odpowiedzi na najczęstsze pytania znajdziesz poniżej. Sprawy dotyczące ochrony danych lub zakupu oczywiście rozpatrujemy. Przy zgłoszeniu błędu pomocne są model urządzenia, wersja systemu operacyjnego i krótki opis, kiedy problem występuje.",
     faq: [
-      ['Gdzie są zapisywane moje wpisy?', 'Wyłącznie na twoim urządzeniu. Nie ma konta, serwera ani synchronizacji. Nikt poza tobą nie ma do nich dostępu – nawet my.'],
+      ['Gdzie są zapisywane moje wpisy?', 'Wyłącznie na twoim urządzeniu. Nie ma konta, serwera ani synchronizacji. Nikt poza tobą nie ma do nich dostępu – nawet my. Jeśli korzystasz z kopii zapasowej telefonu (iCloud lub Google), twoje wpisy są jej częścią, tak jak dane innych aplikacji.'],
       ['Co się stanie z moimi danymi, gdy usunę aplikację?', 'Znikną bezpowrotnie. Jeśli chcesz zachować wpisy, najpierw wyeksportuj kopię: {settings} › {backup}.'],
       ['Czy mogę przenieść dane na nowe urządzenie?', 'Tak. Wyeksportuj plik kopii na starym urządzeniu ({settings} › {backup}) i zaimportuj go na nowym. Plik zawiera informacje dotyczące zdrowia – przechowuj go tam, gdzie dostęp masz tylko ty.'],
       ['Dlaczego wykres nie pokazuje trendu ani prognozy?', 'Tak ma być. Wykres pokazuje tylko wartości zapisane przez ciebie, rozmieszczone według dat – w jednym kolorze, bez linii trendu, bez prognozy i bez kolorowania na „lepiej” lub „gorzej”. Posturo pokazuje twoje zapisy; niczego nie ocenia ani nie interpretuje.'],
@@ -201,7 +201,7 @@ module.exports = {
     contactIntro: "Votre avis sur l’app nous fait plaisir – signalements de bugs comme souhaits et suggestions.", emailLabel: 'E-mail', phoneLabel: 'Téléphone',
     reply: "Le plus simple est d’envoyer votre avis directement depuis l’app, dans Réglages → Votre avis. Nous lisons chaque message et en tenons compte pour faire évoluer l’app. Nous ne pouvons malheureusement pas répondre individuellement aux questions d’utilisation – vous trouverez les réponses aux questions fréquentes juste en dessous. Les demandes concernant la protection des données ou un achat reçoivent bien entendu une réponse. Pour signaler un bug, le modèle de l’appareil, la version du système d’exploitation et une brève description du moment où le problème survient sont utiles.",
     faq: [
-      ['Où sont enregistrées mes entrées ?', 'Uniquement sur votre appareil. Pas de compte, pas de serveur, pas de synchronisation. Personne d’autre que vous n’y a accès, pas même nous.'],
+      ['Où sont enregistrées mes entrées ?', 'Uniquement sur votre appareil. Pas de compte, pas de serveur, pas de synchronisation. Personne d’autre que vous n’y a accès, pas même nous. Si vous utilisez la sauvegarde de votre téléphone (iCloud ou Google), vos entrées en font partie, comme les données des autres applications.'],
       ['Que deviennent mes données si je supprime l’app ?', 'Elles sont définitivement perdues. Pour conserver vos entrées, exportez d’abord une sauvegarde : {settings} › {backup}.'],
       ['Puis-je transférer mes données sur un nouvel appareil ?', 'Oui. Exportez un fichier de sauvegarde sur l’ancien appareil ({settings} › {backup}) et importez-le sur le nouveau. Le fichier contient des informations de santé : conservez-le à un endroit auquel vous seul avez accès.'],
       ['Pourquoi le graphique n’affiche-t-il ni tendance ni prévision ?', 'C’est voulu. Le graphique affiche uniquement les valeurs que vous avez enregistrées vous-même, espacées selon leur date – d’une seule couleur, sans ligne de tendance, sans prévision et sans couleur « mieux » ou « moins bien ». Posturo montre ce que vous avez enregistré ; il n’évalue et n’interprète rien.'],
@@ -236,7 +236,7 @@ module.exports = {
     contactIntro: "欢迎你对应用提出反馈——无论是错误报告，还是愿望和建议。", emailLabel: '电子邮件', phoneLabel: '电话',
     reply: "最简单的方式是直接在应用中发送反馈：设置 → 意见反馈。我们会阅读每一条反馈，并在后续开发中加以考虑。很抱歉，我们无法逐一回答有关使用方面的问题——常见问题的解答就在下方。有关数据保护或购买的事宜，我们当然会回复。报告错误时，请注明设备型号、操作系统版本，并简要说明问题出现的情况。",
     faq: [
-      ['我的记录保存在哪里？', '只保存在你的设备上。没有账户、没有服务器，也不会同步。除你之外，任何人都无法访问，包括我们。'],
+      ['我的记录保存在哪里？', '只保存在你的设备上。没有账户、没有服务器，也不会同步。除你之外，任何人都无法访问，包括我们。如果你使用手机的设备备份（iCloud 或 Google），你的记录会和其他应用的数据一样包含在其中。'],
       ['删除应用后，我的数据会怎样？', '数据将被永久删除。如需保留记录，请先导出备份：{settings} › {backup}。'],
       ['可以把数据转移到新设备吗？', '可以。在旧设备上导出备份文件（{settings} › {backup}），再在新设备上导入。该文件包含与健康相关的信息，请保存在只有你能访问的地方。'],
       ['为什么图表不显示趋势和预测？', '这是有意为之。图表只显示你自己保存的数值，并按日期间隔排列——只用一种颜色，没有趋势线，没有预测，也不按“更好”或“更差”着色。Posturo 只展示你保存的内容，不做任何评估或解读。'],
@@ -271,7 +271,7 @@ module.exports = {
     contactIntro: "アプリへのご意見をお待ちしています。不具合のご報告も、ご要望やご提案も歓迎です。", emailLabel: 'メール', phoneLabel: '電話',
     reply: "ご意見は、アプリの「設定 → フィードバック」から直接お送りいただくのがいちばん簡単です。いただいたメッセージはすべて拝読し、今後の開発の参考にいたします。恐れ入りますが、使い方に関する個別のご質問にはお答えしておりません。よくある質問への回答はこのすぐ下にございます。データ保護やご購入に関するお問い合わせには、もちろん対応いたします。不具合のご報告には、端末の機種、OS のバージョン、問題が起きる状況を簡単にお書き添えください。",
     faq: [
-      ['記録はどこに保存されますか？', 'お使いの端末内だけです。アカウントもサーバーも同期もありません。あなた以外は誰もアクセスできません。私たちも同様です。'],
+      ['記録はどこに保存されますか？', 'お使いの端末内だけです。アカウントもサーバーも同期もありません。あなた以外は誰もアクセスできません。私たちも同様です。端末のバックアップ（iCloud または Google）を使っている場合は、ほかのアプリのデータと同じく、記録もそのバックアップに含まれます。'],
       ['アプリを削除するとデータはどうなりますか？', '完全に消去されます。記録を残したい場合は、先にバックアップを書き出してください：{settings} › {backup}。'],
       ['新しい端末にデータを移せますか？', 'はい。古い端末でバックアップファイルを書き出し（{settings} › {backup}）、新しい端末で読み込んでください。ファイルには健康に関する情報が含まれるため、ご自身だけがアクセスできる場所に保管してください。'],
       ['グラフに傾向や予測が表示されないのはなぜですか？', '意図的にそうしています。グラフには、ご自身で保存した値だけが日付の間隔どおりに表示されます。色は一色のみで、傾向線や予測はなく、「良い」「悪い」による色分けもありません。Posturo は保存した内容を表示するだけで、評価や解釈は一切行いません。'],
@@ -306,7 +306,7 @@ module.exports = {
     contactIntro: "Siamo felici di ricevere il tuo feedback sull’app – segnalazioni di errori, desideri e suggerimenti.", emailLabel: 'E-mail', phoneLabel: 'Telefono',
     reply: "Il modo più semplice è inviarci il feedback direttamente dall’app, in Impostazioni → Feedback. Leggiamo ogni messaggio e ne teniamo conto nello sviluppo dell’app. Purtroppo non possiamo rispondere singolarmente a domande sull’utilizzo: le risposte alle domande frequenti si trovano qui sotto. Alle richieste relative alla protezione dei dati o a un acquisto rispondiamo naturalmente. Per segnalare un errore sono utili il modello del dispositivo, la versione del sistema operativo e una breve descrizione di quando si verifica il problema.",
     faq: [
-      ['Dove vengono salvate le mie registrazioni?', 'Solo sul tuo dispositivo. Non c’è account, server o sincronizzazione. Nessuno tranne te può accedervi, nemmeno noi.'],
+      ['Dove vengono salvate le mie registrazioni?', 'Solo sul tuo dispositivo. Non c’è account, server o sincronizzazione. Nessuno tranne te può accedervi, nemmeno noi. Se usi il backup del telefono (iCloud o Google), le tue registrazioni ne fanno parte, come i dati delle altre app.'],
       ['Cosa succede ai miei dati se elimino l’app?', 'Vanno persi definitivamente. Se vuoi conservare le registrazioni, esporta prima un backup: {settings} › {backup}.'],
       ['Posso trasferire i miei dati su un nuovo dispositivo?', 'Sì. Esporta un file di backup sul vecchio dispositivo ({settings} › {backup}) e importalo sul nuovo. Il file contiene informazioni sulla salute: conservalo in un luogo a cui solo tu hai accesso.'],
       ['Perché il grafico non mostra tendenze né previsioni?', 'È voluto. Il grafico mostra solo i valori che hai salvato tu, distanziati secondo la data: in un solo colore, senza linea di tendenza, senza previsioni e senza colori “meglio” o “peggio”. Posturo mostra ciò che hai salvato; non valuta né interpreta nulla.'],
@@ -341,7 +341,7 @@ module.exports = {
     contactIntro: "Uygulama hakkındaki geri bildirimlerinizi memnuniyetle bekliyoruz – hata bildirimleri, istekler ve öneriler.", emailLabel: 'E-posta', phoneLabel: 'Telefon',
     reply: "Geri bildiriminizi en kolay şekilde doğrudan uygulamadan gönderebilirsiniz: Ayarlar → Geri bildirim. Her mesajı okuyor ve uygulamanın geliştirilmesinde dikkate alıyoruz. Ne yazık ki kullanımla ilgili soruları tek tek yanıtlayamıyoruz – sık sorulan soruların yanıtlarını hemen aşağıda bulabilirsiniz. Veri koruma veya bir satın alma ile ilgili taleplere elbette yanıt veriyoruz. Hata bildirirken cihaz modeli, işletim sistemi sürümü ve sorunun ne zaman ortaya çıktığına dair kısa bir açıklama yardımcı olur.",
     faq: [
-      ['Kayıtlarım nerede saklanıyor?', 'Yalnızca cihazınızda. Hesap, sunucu veya eşitleme yoktur. Sizden başka kimse, biz bile, bunlara erişemez.'],
+      ['Kayıtlarım nerede saklanıyor?', 'Yalnızca cihazınızda. Hesap, sunucu veya eşitleme yoktur. Sizden başka kimse, biz bile, bunlara erişemez. Telefonunuzun cihaz yedeklemesini (iCloud veya Google) kullanıyorsanız, kayıtlarınız diğer uygulamaların verileri gibi bu yedeğe dahil olur.'],
       ['Uygulamayı silersem verilerime ne olur?', 'Kalıcı olarak silinir. Kayıtlarınızı saklamak istiyorsanız önce bir yedek dışa aktarın: {settings} › {backup}.'],
       ['Verilerimi yeni bir cihaza taşıyabilir miyim?', 'Evet. Eski cihazda bir yedek dosyası dışa aktarın ({settings} › {backup}) ve yeni cihazda içe aktarın. Dosya sağlıkla ilgili bilgiler içerir; yalnızca sizin erişebildiğiniz bir yerde saklayın.'],
       ['Grafik neden eğilim ve tahmin göstermiyor?', 'Bu bilinçli bir tercih. Grafik yalnızca kendi kaydettiğiniz değerleri tarih aralıklarına göre gösterir; tek renktir, eğilim çizgisi, tahmin veya “daha iyi” ya da “daha kötü” şeklinde renklendirme yoktur. Posturo kaydettiklerinizi gösterir; hiçbir şeyi değerlendirmez veya yorumlamaz.'],
@@ -376,7 +376,7 @@ module.exports = {
     contactIntro: "앱에 대한 의견을 기다립니다. 오류 제보도, 바라는 점과 제안도 환영합니다.", emailLabel: '이메일', phoneLabel: '전화',
     reply: "의견은 앱의 ‘설정 → 피드백’에서 바로 보내 주시는 것이 가장 간편합니다. 보내 주신 메시지는 모두 읽고 앱 개발에 반영합니다. 죄송하지만 사용 방법에 관한 개별 질문에는 답변드리지 못합니다. 자주 묻는 질문의 답변은 바로 아래에 있습니다. 개인정보 보호나 구매에 관한 문의에는 물론 답변드립니다. 오류를 알려 주실 때는 기기 모델, 운영체제 버전, 문제가 언제 생기는지 간단히 적어 주시면 도움이 됩니다.",
     faq: [
-      ['기록은 어디에 저장되나요?', '사용 중인 기기에만 저장됩니다. 계정, 서버, 동기화가 없습니다. 본인 외에는 누구도, 저희도 접근할 수 없습니다.'],
+      ['기록은 어디에 저장되나요?', '사용 중인 기기에만 저장됩니다. 계정, 서버, 동기화가 없습니다. 본인 외에는 누구도, 저희도 접근할 수 없습니다. 휴대폰의 기기 백업(iCloud 또는 Google)을 사용한다면 다른 앱의 데이터처럼 기록도 그 백업에 포함됩니다.'],
       ['앱을 삭제하면 데이터는 어떻게 되나요?', '영구적으로 삭제됩니다. 기록을 남기려면 먼저 백업을 내보내세요: {settings} › {backup}.'],
       ['새 기기로 데이터를 옮길 수 있나요?', '네. 이전 기기에서 백업 파일을 내보낸 뒤({settings} › {backup}) 새 기기에서 가져오세요. 파일에는 건강 관련 정보가 들어 있으니 본인만 접근할 수 있는 곳에 보관하세요.'],
       ['그래프에 추세나 예측이 표시되지 않는 이유는 무엇인가요?', '의도된 것입니다. 그래프에는 직접 저장한 값만 날짜 간격에 맞춰 표시됩니다. 한 가지 색만 쓰고, 추세선이나 예측이 없으며, ‘더 좋음’이나 ‘더 나쁨’에 따른 색 구분도 없습니다. Posturo는 저장한 내용을 보여 줄 뿐, 어떤 평가나 해석도 하지 않습니다.'],
@@ -411,7 +411,7 @@ module.exports = {
     contactIntro: "ऐप के बारे में आपकी प्रतिक्रिया का हमें इंतज़ार है – गड़बड़ी की सूचना भी और इच्छाएँ व सुझाव भी।", emailLabel: 'ईमेल', phoneLabel: 'फ़ोन',
     reply: "प्रतिक्रिया भेजने का सबसे आसान तरीका सीधे ऐप से है: सेटिंग्स → प्रतिक्रिया। हम हर संदेश पढ़ते हैं और ऐप को आगे विकसित करते समय उसका ध्यान रखते हैं। खेद है कि हम उपयोग से जुड़े प्रश्नों का अलग-अलग उत्तर नहीं दे सकते – अक्सर पूछे जाने वाले प्रश्नों के उत्तर ठीक नीचे दिए गए हैं। डेटा सुरक्षा या किसी खरीद से जुड़े अनुरोधों का उत्तर हम अवश्य देते हैं। गड़बड़ी बताते समय डिवाइस मॉडल, ऑपरेटिंग सिस्टम का संस्करण और समस्या कब होती है, इसका संक्षिप्त विवरण मददगार होता है।",
     faq: [
-      ['मेरी प्रविष्टियाँ कहाँ सहेजी जाती हैं?', 'केवल आपके डिवाइस पर। कोई खाता, सर्वर या सिंक नहीं है। आपके अलावा कोई उन्हें नहीं देख सकता – हम भी नहीं।'],
+      ['मेरी प्रविष्टियाँ कहाँ सहेजी जाती हैं?', 'केवल आपके डिवाइस पर। कोई खाता, सर्वर या सिंक नहीं है। आपके अलावा कोई उन्हें नहीं देख सकता – हम भी नहीं। यदि आप फ़ोन का डिवाइस बैकअप (iCloud या Google) उपयोग करते हैं, तो दूसरे ऐप्स के डेटा की तरह आपकी प्रविष्टियाँ भी उसमें शामिल होती हैं।'],
       ['ऐप हटाने पर मेरे डेटा का क्या होगा?', 'वह हमेशा के लिए मिट जाएगा। प्रविष्टियाँ रखनी हों तो पहले बैकअप निर्यात करें: {settings} › {backup}।'],
       ['क्या मैं अपना डेटा नए डिवाइस पर ले जा सकता हूँ?', 'हाँ। पुराने डिवाइस पर बैकअप फ़ाइल निर्यात करें ({settings} › {backup}) और नए पर आयात करें। फ़ाइल में स्वास्थ्य संबंधी जानकारी होती है – उसे ऐसी जगह रखें जहाँ केवल आपकी पहुँच हो।'],
       ['चार्ट कोई रुझान या पूर्वानुमान क्यों नहीं दिखाता?', 'ऐसा जानबूझकर है। चार्ट केवल वही मान दिखाता है जो आपने स्वयं सहेजे हैं, तारीखों के अंतर के अनुसार – एक ही रंग में, बिना रुझान रेखा, बिना पूर्वानुमान और बिना “बेहतर” या “बदतर” के अनुसार रंग के। Posturo वही दिखाता है जो आपने सहेजा है; वह किसी चीज़ का आकलन या व्याख्या नहीं करता।'],
@@ -446,7 +446,7 @@ module.exports = {
     contactIntro: "يسعدنا تلقي ملاحظاتك حول التطبيق – سواء كانت بلاغات عن أخطاء أو رغبات واقتراحات.", emailLabel: 'البريد الإلكتروني', phoneLabel: 'الهاتف',
     reply: "أسهل طريقة لإرسال ملاحظاتك هي من داخل التطبيق مباشرةً: الإعدادات ← الملاحظات. نقرأ كل رسالة ونأخذها في الاعتبار عند تطوير التطبيق. يؤسفنا أننا لا نستطيع الرد بشكل فردي على الأسئلة المتعلقة بالاستخدام – تجد إجابات الأسئلة الشائعة أدناه مباشرةً. أما الطلبات المتعلقة بحماية البيانات أو بعملية شراء فنرد عليها بالطبع. عند الإبلاغ عن خطأ، يفيد ذكر طراز الجهاز وإصدار نظام التشغيل ووصف موجز لمتى تحدث المشكلة.",
     faq: [
-      ['أين تُحفظ إدخالاتي؟', 'على جهازك فقط. لا يوجد حساب ولا خادم ولا مزامنة. لا يستطيع أحد غيرك الوصول إليها، ولا نحن أيضًا.'],
+      ['أين تُحفظ إدخالاتي؟', 'على جهازك فقط. لا يوجد حساب ولا خادم ولا مزامنة. لا يستطيع أحد غيرك الوصول إليها، ولا نحن أيضًا. وإذا كنت تستخدم النسخ الاحتياطي للهاتف (iCloud أو Google)، فإن إدخالاتك تكون جزءًا منه مثل بيانات التطبيقات الأخرى.'],
       ['ماذا يحدث لبياناتي إذا حذفت التطبيق؟', 'تُحذف نهائيًا. إذا أردت الاحتفاظ بإدخالاتك، فصدّر نسخة احتياطية أولًا: {settings} › {backup}.'],
       ['هل يمكنني نقل بياناتي إلى جهاز جديد؟', 'نعم. صدّر ملف نسخة احتياطية على الجهاز القديم ({settings} › {backup}) واستورده على الجهاز الجديد. يحتوي الملف على معلومات صحية، فاحفظه في مكان لا يصل إليه سواك.'],
       ['لماذا لا يعرض الرسم البياني اتجاهًا أو توقعًا؟', 'هذا مقصود. يعرض الرسم البياني فقط القيم التي حفظتها بنفسك، موزعة حسب تواريخها – بلون واحد، دون خط اتجاه ودون توقع ودون تلوين بحسب «أفضل» أو «أسوأ». يعرض Posturo ما حفظته فقط، ولا يقيّم أو يفسّر أي شيء.'],

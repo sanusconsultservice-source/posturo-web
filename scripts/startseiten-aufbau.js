@@ -363,7 +363,7 @@ const T = {
 // startseiten-texte.js (dort stehen „Arztbesuch“ und „Kauf wiederherstellen“ andersherum als
 // früher auf der deutschen Seite). Antworten 1 und 5 ersetzt fragen() durch deleteA/restoreA.
 const DE_FAQ = [
-  ['Wo werden meine Eingaben gespeichert?', 'Ausschließlich auf deinem Gerät. Es gibt kein Konto, keinen Server und keine Synchronisierung. Niemand außer dir hat Zugriff auf diese Angaben – auch wir nicht.'],
+  ['Wo werden meine Eingaben gespeichert?', 'Nur auf deinem Gerät. Es gibt kein Konto, keinen Server und keine Synchronisierung. Niemand außer dir hat Zugriff auf diese Angaben – auch wir nicht. Nutzt du die Gerätesicherung deines Handys (iCloud oder Google), sind deine Einträge wie die Daten anderer Apps darin enthalten.'],
   ['Was passiert mit meinen Daten, wenn ich die App lösche?', ''],
   ['Kann ich meine Daten auf ein neues Gerät übertragen?', 'Ja. Exportiere auf dem alten Gerät eine Sicherungsdatei ({settings} › {backup}) und importiere sie auf dem neuen. Die Datei enthält gesundheitsbezogene Angaben – bewahre sie an einem Ort auf, auf den nur du Zugriff hast.'],
   ['Warum zeigt das Diagramm keinen Trend und keine Prognose?', 'Das ist Absicht. Das Diagramm zeigt nur die Werte, die du selbst gespeichert hast, in ihrem zeitlichen Abstand – in einer Farbe, ohne Trendlinie, ohne Vorhersage und ohne Einfärbung nach „besser“ oder „schlechter“. Posturo zeigt, was du gespeichert hast; es bewertet und deutet nichts.'],
