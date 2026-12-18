@@ -274,6 +274,12 @@ footer a:hover { color: var(--accent); }
 .lang-menu a:hover { background: var(--panel); color: var(--accent); }
 .lang-menu a[aria-current="true"] { background: var(--panel); color: var(--ink-strong); font-weight: 600; }
 .langs .flag { font-size: 15px; line-height: 1; }
+/* Seit 18.12.2026 29 Sprachen: Am Handy darf die Liste nicht über den Rand ragen („Bahasa
+   Indonesia“ ist der längste Name, er bricht dann um); auf breiten Bildschirmen drei Spalten
+   statt einer langen Liste. */
+.lang-menu { width: min(340px, calc(100vw - 32px)); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lang-menu a { min-width: 0; }
+@media (min-width: 700px) { .lang-menu { width: 500px; grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* --- Kontakt: wer den Support macht --- */
 /* Eine Karte mit Foto, Name, Rolle und Erreichbarkeit, deutlich abgesetzt von den Fragen
