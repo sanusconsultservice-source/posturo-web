@@ -1,4 +1,4 @@
-// Erzeugt die Startseiten <sprache>/index.html fuer die dreizehn Sprachen neben Deutsch.
+// Erzeugt die Startseiten <sprache>/index.html fuer alle Sprachen neben Deutsch (seit 18.12.: 28).
 // Die deutsche Startseite (index.html) wird von Hand gepflegt; das deutsche Impressum steht
 // seit 06.12.2026 auf eigener Seite (impressum.html).
 //
@@ -11,7 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
-const { LANGS, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
+const { LANGS, RTL, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
 const TEXTE = require('./startseiten-texte');
 const AUFBAU = require('./startseiten-aufbau');
 
@@ -23,11 +23,13 @@ const T = vm.runInNewContext('(' + src.slice(src.indexOf('{', start), src.indexO
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const quote = (code, s) =>
-  ({ de: `„${s}“`, fr: `« ${s} »`, ru: `«${s}»`, pl: `„${s}”`, zh: `“${s}”`, ja: `「${s}」`, ko: `‘${s}’`, ar: `«${s}»` })[code] || `“${s}”`;
+  ({ de: `„${s}“`, fr: `« ${s} »`, ru: `«${s}»`, pl: `„${s}”`, zh: `“${s}”`, ja: `「${s}」`, ko: `‘${s}’`, ar: `«${s}»`,
+    uk: `«${s}»`, nl: `‘${s}’`, sv: `”${s}”`, ro: `„${s}”`, el: `«${s}»`, da: `»${s}«`, nb: `«${s}»`, fi: `”${s}”`,
+    cs: `„${s}“`, hu: `„${s}”`, hr: `„${s}“`, fa: `«${s}»`, sq: `„${s}“` })[code] || `“${s}”`;
 
 // Trenner fuer Aufzaehlungen: Chinesisch und Japanisch mit dem Aufzaehlungskomma, Arabisch mit
-// dem arabischen Komma.
-const listSep = (code) => ({ zh: '、', ja: '、', ar: '، ' })[code] || ', ';
+// dem arabischen Komma (auch Persisch).
+const listSep = (code) => ({ zh: '、', ja: '、', ar: '، ', fa: '، ' })[code] || ', ';
 
 const ROOT = path.resolve(__dirname, '..');
 for (const [code] of LANGS) {
@@ -37,7 +39,7 @@ for (const [code] of LANGS) {
   const x = { ...TEXTE[code], ...AUFBAU.T[code] };
   const t = T[code];
   if (!x || !t) throw new Error('Sprache unvollstaendig: ' + code);
-  const rtl = code === 'ar';
+  const rtl = RTL.includes(code);
   const fill = (s) =>
     s
       .replace(/\{settings\}/g, quote(code, esc(t.settingsTitle)))
@@ -53,7 +55,7 @@ for (const [code] of LANGS) {
       .replace(/\{appPrivacy\}/g, `<a href="../recht/${code}.html#datenschutz">${esc(t.legalDatenschutzTitle)}</a>`)
       .replace(/\{appImprint\}/g, `<a href="../recht/${code}.html#impressum">${esc(t.legalImpressum)}</a>`)
       .replace(/\{dePrivacy\}/g, '<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>');
-  // Im Arabischen Adresse, Telefon und Nummern als LTR-Insel, sonst ordnet der Browser um.
+  // Im Arabischen und Persischen Adresse, Telefon und Nummern als LTR-Insel, sonst ordnet der Browser um.
   const ltr = (s) => (rtl ? `<bdi dir="ltr">${s}</bdi>` : s);
   // Fragen nach Themen gruppiert und aufklappbar (startseiten-aufbau.js): Bei vierzehn Fragen
   // war die Liste eine lange Textwand, und die wichtigste Frage (Preis) fehlte ganz.

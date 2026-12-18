@@ -5,8 +5,13 @@ Aufruf (aus dem Ordner der Webseite; die App liegt daneben, Branch "store-bilder
 oder die Bilder sonstwie nach ../posturo/store/bildschirmfotos gelegt):
     python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/resources/icon.png
 
+Quelle seit 18.12.2026 die Store-Bilder 1.6 (<sprache>-iphone-<1..10>.jpg, 27 Sprachen). Persisch
+und Albanisch haben keinen App-Store-Eintrag und darum keine Store-Bilder: Sie bekommen die
+englischen (ERSATZ).
+
 Erzeugt:
-  img/screens/<sprache>-<1..5>.jpg   Bildschirme fuer die Bilderleiste der Startseiten, 400 px breit
+  img/screens/<sprache>-<nr>.jpg     Bildschirme fuer die Bilderleiste der Startseiten, 400 px breit
+                                     (nr = Nummer des Store-Bildes, siehe BILDER in sprachen.js)
   img/og/<sprache>.jpg               Vorschaubild beim Teilen (Facebook, WhatsApp ...), 1200 x 630
   favicon.ico, img/icon-32.png, img/apple-touch-icon.png, img/icon-192.png
 
@@ -23,7 +28,12 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-LANGS = ['de', 'en', 'es', 'ru', 'pt', 'pl', 'fr', 'zh', 'ja', 'it', 'tr', 'ko', 'hi', 'ar']
+LANGS = ['de', 'en', 'es', 'ru', 'pt', 'pl', 'fr', 'zh', 'ja', 'it', 'tr', 'ko', 'hi', 'ar',
+         'uk', 'nl', 'sv', 'ro', 'el', 'da', 'nb', 'fi', 'cs', 'hu', 'hr', 'id', 'fa', 'vi', 'sq']
+ERSATZ = {'fa': 'en', 'sq': 'en'}
+# Store-Bilder der Bilderleiste (wie BILDER in sprachen.js) und die drei des Vorschaubilds.
+LEISTE = [7, 1, 2, 5, 8]
+VORSCHAU = [1, 2, 7]
 GRUEN = (15, 61, 51)  # Hintergrund des App-Symbols
 
 src_dir, icon_path = sys.argv[1], sys.argv[2]
@@ -42,16 +52,17 @@ def rund(im, radius):
 
 
 for code in LANGS:
-    bilder = [Image.open(os.path.join(src_dir, f'{code}-iphone-{i}.jpg')).convert('RGB') for i in range(1, 6)]
+    quelle = ERSATZ.get(code, code)
+    bilder = {i: Image.open(os.path.join(src_dir, f'{quelle}-iphone-{i}.jpg')).convert('RGB') for i in LEISTE}
 
     # Bilderleiste
-    for i, im in enumerate(bilder, 1):
+    for i, im in bilder.items():
         w = 400
         h = round(im.size[1] * w / im.size[0])
         im.resize((w, h), Image.LANCZOS).save(
             os.path.join(root, 'img', 'screens', f'{code}-{i}.jpg'), quality=78, optimize=True, progressive=True)
 
-    # Vorschaubild: links Symbol und Wortmarke, rechts Skelett, Muskulatur und vorn der Steckbrief
+    # Vorschaubild: links Symbol und Wortmarke, rechts Skelett, Muskulatur und vorn der Bericht
     # (er ist das, wofuer bezahlt wird; siehe Aufgabe zur Store-Beschreibung vom 03.12.).
     og = Image.new('RGB', (1200, 630), GRUEN)
     d = ImageDraw.Draw(og)
@@ -60,8 +71,8 @@ for code in LANGS:
     schrift = ImageFont.truetype(font_path, 76)
     d.text((70, 350), 'POSTURO', font=schrift, fill=(240, 246, 244))
     d.line([(74, 452), (300, 452)], fill=(95, 191, 174), width=4)
-    for n, (idx, x, y) in enumerate([(1, 560, 70), (3, 730, 110), (5, 900, 150)]):
-        b = bilder[idx - 1]
+    for n, (idx, x, y) in enumerate(zip(VORSCHAU, [560, 730, 900], [70, 110, 150])):
+        b = bilder[idx]
         w = 250
         h = round(b.size[1] * w / b.size[0])
         b = rund(b.resize((w, h), Image.LANCZOS), 26)
