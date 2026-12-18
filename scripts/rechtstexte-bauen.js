@@ -20,7 +20,7 @@ const table = (name) => {
 const L = table('LEGAL_CONTENT');
 const T = table('TRANSLATIONS');
 
-const { LANGS: LANG_LIST, startseite, sprachwahl, marke, kopf, profile } = require('./sprachen');
+const { LANGS: LANG_LIST, RTL, startseite, sprachwahl, marke, kopf, profile } = require('./sprachen');
 const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, name]]));
 
 // Eigene Zeilen der Webseite. Alles andere (Überschriften, Texte) kommt aus der App.
@@ -39,6 +39,21 @@ const S = {
   ko: { lead: 'Posturo 앱의 법적 고지로, 앱 안의 내용과 같습니다.', lang: '언어', web: '이 웹사이트에는 별도로 웹사이트 개인정보 처리방침(독일어)이 적용됩니다.', home: '홈', stand: '기준일' },
   hi: { lead: 'Posturo ऐप के कानूनी पाठ, ऐप में दिए गए संस्करण के समान।', lang: 'भाषा', web: 'इस वेबसाइट पर अतिरिक्त रूप से वेबसाइट की गोपनीयता नीति (जर्मन में) लागू होती है।', home: 'मुखपृष्ठ', stand: 'संस्करण' },
   ar: { lead: 'النصوص القانونية لتطبيق Posturo، مطابقة للنسخة الموجودة في التطبيق.', lang: 'اللغة', web: 'تسري على هذا الموقع أيضًا سياسة خصوصية الموقع (باللغة الألمانية).', home: 'الرئيسية', stand: 'تاريخ النسخة' },
+  uk: { lead: "Правові тексти застосунку Posturo — у тій самій редакції, що й у застосунку.", lang: "Мова", web: "Для цього сайту додатково діє політика конфіденційності сайту (німецькою).", home: "Головна", stand: "Редакція" },
+  nl: { lead: "De juridische teksten van de app Posturo, gelijk aan de versie in de app.", lang: "Taal", web: "Voor deze website geldt daarnaast de privacyverklaring van de website (in het Duits).", home: "Start", stand: "Versie" },
+  sv: { lead: "Juridiska texter för appen Posturo, desamma som i appen.", lang: "Språk", web: "För den här webbplatsen gäller dessutom webbplatsens integritetspolicy (på tyska).", home: "Start", stand: "Version" },
+  ro: { lead: "Textele juridice ale aplicației Posturo, identice cu versiunea din aplicație.", lang: "Limbă", web: "Pentru acest site se aplică în plus politica de confidențialitate a site-ului (în germană).", home: "Acasă", stand: "Versiune" },
+  el: { lead: "Τα νομικά κείμενα της εφαρμογής Posturo, ίδια με την έκδοση μέσα στην εφαρμογή.", lang: "Γλώσσα", web: "Για αυτόν τον ιστότοπο ισχύει επιπλέον η πολιτική απορρήτου του ιστότοπου (στα γερμανικά).", home: "Αρχική", stand: "Έκδοση" },
+  da: { lead: "Juridiske tekster for appen Posturo, identiske med udgaven i appen.", lang: "Sprog", web: "For dette websted gælder desuden webstedets privatlivspolitik (på tysk).", home: "Forside", stand: "Version" },
+  nb: { lead: "Juridiske tekster for appen Posturo, like med versjonen i appen.", lang: "Språk", web: "For dette nettstedet gjelder i tillegg nettstedets personvernerklæring (på tysk).", home: "Forside", stand: "Versjon" },
+  fi: { lead: "Posturo-sovelluksen oikeudelliset tekstit, samat kuin sovelluksessa.", lang: "Kieli", web: "Tähän verkkosivustoon sovelletaan lisäksi sivuston tietosuojaselostetta (saksaksi).", home: "Etusivu", stand: "Versio" },
+  cs: { lead: "Právní texty aplikace Posturo, shodné se zněním v aplikaci.", lang: "Jazyk", web: "Pro tento web navíc platí zásady ochrany osobních údajů webu (v němčině).", home: "Úvod", stand: "Stav k" },
+  hu: { lead: "A Posturo alkalmazás jogi szövegei, az alkalmazásban szereplő változattal azonosan.", lang: "Nyelv", web: "Erre a weboldalra emellett a weboldal adatvédelmi tájékoztatója is vonatkozik (németül).", home: "Kezdőlap", stand: "Állapot" },
+  hr: { lead: "Pravni tekstovi aplikacije Posturo, jednaki verziji u aplikaciji.", lang: "Jezik", web: "Za ovu web-stranicu dodatno vrijede pravila o privatnosti web-stranice (na njemačkom).", home: "Početna", stand: "Stanje" },
+  id: { lead: "Teks hukum aplikasi Posturo, sama dengan versi di dalam aplikasi.", lang: "Bahasa", web: "Untuk situs web ini juga berlaku kebijakan privasi situs (dalam bahasa Jerman).", home: "Beranda", stand: "Versi" },
+  fa: { lead: "متن‌های حقوقی اپ Posturo، یکسان با نسخهٔ داخل اپ.", lang: "زبان", web: "برای این وب‌سایت، سیاست حریم خصوصی وب‌سایت (به آلمانی) نیز اعمال می‌شود.", home: "صفحهٔ اصلی", stand: "نسخه" },
+  vi: { lead: "Các văn bản pháp lý của ứng dụng Posturo, giống với phiên bản trong ứng dụng.", lang: "Ngôn ngữ", web: "Trang web này còn áp dụng thêm chính sách quyền riêng tư của trang web (bằng tiếng Đức).", home: "Trang chủ", stand: "Phiên bản" },
+  sq: { lead: "Tekstet ligjore të aplikacionit Posturo, të njëjta me versionin në aplikacion.", lang: "Gjuha", web: "Për këtë faqe interneti vlen gjithashtu politika e privatësisë së faqes (në gjermanisht).", home: "Kreu", stand: "Versioni" },
 };
 
 // Jede Sprache hat ihre eigene Startseite (scripts/startseiten-bauen.js).
@@ -70,7 +85,7 @@ fs.mkdirSync(outDir, { recursive: true });
 for (const code of Object.keys(LANGS)) {
   const t = T[code], s = S[code], legal = L[code];
   if (!t || !s || !legal) throw new Error('Sprache unvollständig: ' + code);
-  const rtl = code === 'ar';
+  const rtl = RTL.includes(code);
   const loc = code === 'ar' ? 'ar-u-nu-latn' : t.dateLocale;
   const stand = new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(STAND);
   const home = startseite(code, 1);

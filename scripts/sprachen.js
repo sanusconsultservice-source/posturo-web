@@ -1,4 +1,6 @@
-// Die vierzehn Sprachen der App, in derselben Reihenfolge wie LANGUAGES in der App.
+// Die 29 Sprachen der App, in derselben Reihenfolge wie LANGUAGES in der App (Deutsch vorn).
+// Seit 18.12.2026 alle 29 (vorher 14); Persisch und Albanisch haben keinen Store-Eintrag und
+// darum keine eigenen Store-Bilder - ihre Bilderleiste zeigt die englischen (bilder-bauen.py).
 // Eine Liste fuer alle Seiten: Startseiten, Rechtstexte und die Sprachwahl im Kopf.
 // Deutsch liegt im Wurzelordner (index.html), alle anderen in einem eigenen Ordner.
 const LANGS = [
@@ -16,7 +18,25 @@ const LANGS = [
   ['ko', '🇰🇷', '한국어'],
   ['hi', '🇮🇳', 'हिन्दी'],
   ['ar', '🇸🇦', 'العربية'],
+  ['uk', '🇺🇦', 'Українська'],
+  ['nl', '🇳🇱', 'Nederlands'],
+  ['sv', '🇸🇪', 'Svenska'],
+  ['ro', '🇷🇴', 'Română'],
+  ['el', '🇬🇷', 'Ελληνικά'],
+  ['da', '🇩🇰', 'Dansk'],
+  ['nb', '🇳🇴', 'Norsk'],
+  ['fi', '🇫🇮', 'Suomi'],
+  ['cs', '🇨🇿', 'Čeština'],
+  ['hu', '🇭🇺', 'Magyar'],
+  ['hr', '🇭🇷', 'Hrvatski'],
+  ['id', '🇮🇩', 'Bahasa Indonesia'],
+  ['fa', '🇮🇷', 'فارسی'],
+  ['vi', '🇻🇳', 'Tiếng Việt'],
+  ['sq', '🇦🇱', 'Shqip'],
 ];
+
+// Sprachen, die von rechts nach links laufen.
+const RTL = ['ar', 'fa'];
 
 // Pfad der Startseite einer Sprache, von einer Seite aus gesehen, die `tiefe` Ordner unter der
 // Wurzel liegt (0 = Wurzel, 1 = z. B. en/ oder recht/).
@@ -26,7 +46,7 @@ const startseite = (code, tiefe) => {
 };
 
 // Sprachwahl im Kopf jeder Seite: ein kleiner Umschalter mit der aktuellen Sprache, der beim
-// Antippen die Liste aller vierzehn öffnet. Vorher standen alle vierzehn als Knöpfe über dem
+// Antippen die Liste aller Sprachen öffnet. Vorher standen alle vierzehn als Knöpfe über dem
 // Namen - am Rechner zwei Zeilen, am Handy drei, und das Erste, was man sah, war eine
 // Flaggenwand statt Posturo. <details> statt Skript: funktioniert ohne JavaScript und ist mit
 // Tastatur und Bildschirmleser bedienbar. `ziel(code)` liefert den Link, `label` den
@@ -71,6 +91,8 @@ const PROFILE = [
 const OG_LOCALE = {
   de: 'de_DE', en: 'en_GB', es: 'es_ES', ru: 'ru_RU', pt: 'pt_BR', pl: 'pl_PL', fr: 'fr_FR',
   zh: 'zh_CN', ja: 'ja_JP', it: 'it_IT', tr: 'tr_TR', ko: 'ko_KR', hi: 'hi_IN', ar: 'ar_AR',
+  uk: 'uk_UA', nl: 'nl_NL', sv: 'sv_SE', ro: 'ro_RO', el: 'el_GR', da: 'da_DK', nb: 'nb_NO', fi: 'fi_FI',
+  cs: 'cs_CZ', hu: 'hu_HU', hr: 'hr_HR', id: 'id_ID', fa: 'fa_IR', vi: 'vi_VN', sq: 'sq_AL',
 };
 
 // Text des Store-Links. Bewusst ein Textlink und nicht das Apple-Abzeichen: Das Abzeichen darf
@@ -82,6 +104,11 @@ const STORE_TEXT = {
   fr: 'Posturo sur l’App Store', zh: 'App Store 上的 Posturo', ja: 'App Store の Posturo',
   it: 'Posturo su App Store', tr: 'App Store’da Posturo', ko: 'App Store의 Posturo',
   hi: 'App Store पर Posturo', ar: 'Posturo على App Store',
+  uk: 'Posturo в App Store', nl: 'Posturo in de App Store', sv: 'Posturo i App Store',
+  ro: 'Posturo în App Store', el: 'Το Posturo στο App Store', da: 'Posturo i App Store',
+  nb: 'Posturo i App Store', fi: 'Posturo App Storessa', cs: 'Posturo v App Storu',
+  hu: 'A Posturo az App Store-ban', hr: 'Posturo u App Storeu', id: 'Posturo di App Store',
+  fa: 'Posturo در App Store', vi: 'Posturo trên App Store', sq: 'Posturo në App Store',
 };
 
 const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -109,16 +136,18 @@ const kopf = ({ code, tiefe, titel, beschreibung, pfad }) => {
   ].join('\n');
 };
 
-// Bilderleiste der Startseiten. Reihenfolge: Steckbrief zuerst, weil er das ist, wofuer
-// bezahlt wird (Beschluss vom 03.12., siehe Store-Beschreibung); dann Skelett, Muskulatur,
-// Fehlhaltungen, Uebungen. Die Nummern sind die der Store-Bilder. Die Bildbeschreibungen sind
-// die Seitennamen aus der App, damit sie genau dem entsprechen, was man auf dem Bild liest.
+// Bilderleiste der Startseiten. Seit 18.12.2026 die Store-Bilder von Version 1.6 (vorher 1.5,
+// helle Ansicht und andere Nummern). Reihenfolge: Bericht zuerst, weil er wie früher der
+// Steckbrief das ist, wofuer bezahlt wird (Beschluss vom 03.12.); dann Skelett, Muskulatur,
+// Bewegungen, Uebungen (Kniebeuge). Die Nummern sind die der Store-Bilder 1.6
+// (CLAUDE.md der App, „Store-Bilder und Einreichung 1.6“). Die Bildbeschreibungen sind die
+// Seitennamen aus der App, damit sie genau dem entsprechen, was man auf dem Bild liest.
 const BILDER = [
-  [5, 'steckbriefPageTitle'],
+  [7, 'reportTitle'],
   [1, 'menuSkelettsimulation'],
-  [3, 'menuMuskelsimulation'],
-  [2, 'menuSkelettpositionen'],
-  [4, 'menuUebungen'],
+  [2, 'menuMuskelsimulation'],
+  [5, 'bodyStanceTitle'],
+  [8, 'menuUebungen'],
 ];
 const bilderleiste = (code, tiefe, t) => {
   const hoch = '../'.repeat(tiefe);
@@ -138,5 +167,5 @@ const profile = () =>
   `<span class="profiles">${PROFILE.map(([name, url]) => `<a href="${url}" rel="noopener">${name}</a>`).join('')}</span>`;
 
 module.exports = {
-  LANGS, startseite, sprachwahl, marke, SITE, APP_STORE_LIVE, kopf, bilderleiste, storeLink, profile,
+  LANGS, RTL, BILDER, startseite, sprachwahl, marke, SITE, APP_STORE_LIVE, kopf, bilderleiste, storeLink, profile,
 };

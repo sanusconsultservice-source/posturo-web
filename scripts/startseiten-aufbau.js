@@ -373,6 +373,681 @@ const T = {
     deleteA: 'تُحذف من الجهاز مع التطبيق. لا يمكنك استعادتها إلا من ملف نسخة احتياطية ({settings} › {backup}) أو من نسخة احتياطية للجهاز كله، مثل iCloud. لذلك أنشئ نسخة احتياطية قبل حذف التطبيق.',
     restoreA: 'افتح {settings} (الترس) واضغط على {restore}. الشراء مرتبط بمعرّف Apple الذي اشتريت به، وعلى Android بحساب Google.',
   },
+  uk: {
+    langLabel: "Мова",
+    avail: "Для iPhone та iPad · незабаром в App Store",
+    featTitle: "Що вміє Posturo",
+    feats: [
+      ["3D-модель","Обертайте й наближайте скелет, м’язи та хребет і торкайтеся окремих частин."],
+      ["Зрозуміти порушення постави","Вісім порушень — від сколіозу до О-подібних ніг — з поясненням, можливими причинами й задіяними м’язами."],
+      ["Фіксувати власні значення","Налаштуйте на скелеті значення з вашого медичного висновку й збережіть їх як запис із датою."],
+      ["Зведення у PDF","Ваші дані наочно на одній сторінці — щоб передати фізіотерапевтові чи лікареві."],
+      ["Вправи","Анімація на моделі, а також власні вправи з фізіотерапії та план із нагадуваннями."],
+      ["Дані залишаються у вас","Без облікового запису, без сервера, без відстеження. Усе залишається на вашому пристрої."],
+    ],
+    founderQuote: "Я хочу принести фахові знання про поставу в повсякденне життя: показати зрозуміло, де є обмеження і які є можливості з ними працювати — разом із лікарем чи фізіотерапевтом.",
+    groups: {"kauf":"Покупка й ціна","bedienung":"Керування","daten":"Дані й резервна копія","steckbrief":"Записи й зведення","gesundheit":"Здоров’я та вміст","geraete":"Пристрої та мови"},
+    cost: [
+      "Скільки коштує Posturo?",
+      "Завантаження безкоштовне. Без покупки ви можете користуватися 3D-моделлю, усіма порушеннями постави, детальним хребтом і першими вправами в кожній ділянці. Повна версія — це одноразова покупка без підписки. Вона відкриває власні записи, порівняння, зведення у PDF, усі й власні вправи, план вправ і кількох людей. Вона коштує 9,99 €. У країнах з іншою валютою App Store перераховує ціну й показує її перед покупкою.",
+    ],
+    update: [
+      "Чи втрачу я дані під час оновлення?",
+      "Ні. Оновлення з App Store замінює лише сам застосунок; записи, люди, вправи й повна версія зберігаються. Якщо оновлення змінює спосіб зберігання, застосунок сам переносить ваші дані під час першого запуску.",
+    ],
+    values: [
+      "Чи можу я ввести значення з мого медичного висновку?",
+      "Так. На скелеті ви налаштовуєте те, що вам відомо, — наприклад, кут Кобба при сколіозі, кути грудного кіфозу й поперекового лордозу, перекіс таза чи різницю довжини ніг, за бажання із зазначенням, анатомічна вона чи функціональна. Це зберігається як запис із датою. Застосунок нічого не вимірює й не оцінює.",
+    ],
+    share: [
+      "Як передати мої дані фізіотерапевтові чи лікареві?",
+      "У розділі {entries} відкрийте запис і створіть із нього {sheet} у PDF, яке можна надіслати чи надрукувати. Воно містить лише те, що ви ввели самі, — це не медичний висновок, а основа для розмови.",
+    ],
+    child: [
+      "Чи можна користуватися застосунком для дитини?",
+      "Так. В одному застосунку можна створити кількох людей, кожну з власними записами. Відповідальність за користування несуть батьки. Діти й підлітки мають виконувати вправи лише після консультації з лікарем або фізіотерапевтом.",
+    ],
+    devices: [
+      "На яких пристроях працює Posturo?",
+      "На iPhone та iPad з iOS 15 або новішою. Версія для Android готується. Застосунку не потрібне підключення до інтернету; лише покупка й відновлення відбуваються через магазин.",
+    ],
+    gestures: [
+      "Як керувати 3D-моделлю?",
+      "Проведіть одним пальцем, щоб обертати модель. Двома пальцями наближайте, віддаляйте й зсувайте зображення. Подвійне торкання наближає до місця, повторне — повертає назад. Одне торкання вибирає кістку, м’яз чи іншу частину. Під час першого відкриття застосунок коротко показує ці жести, а згодом — будь-коли через «?» угорі праворуч на зображенні.",
+    ],
+    deleteA: "Вони видаляються з пристрою разом із застосунком. Повернути їх можна лише з файлу резервної копії ({settings} › {backup}) або з резервної копії всього пристрою, наприклад через iCloud. Тому перед видаленням створіть резервну копію.",
+    restoreA: "Відкрийте {settings} (шестірня) і торкніться {restore}. Покупку прив’язано до Apple ID, з якого її зроблено, на Android — до облікового запису Google.",
+  },
+  nl: {
+    langLabel: "Taal",
+    avail: "Voor iPhone en iPad · binnenkort in de App Store",
+    featTitle: "Wat Posturo kan",
+    feats: [
+      ["3D-model","Skelet, spieren en wervelkolom draaien, inzoomen en losse delen aantikken."],
+      ["Houdingsafwijkingen begrijpen","Acht afwijkingen, van scoliose tot O-benen – met uitleg, mogelijke oorzaken en de betrokken spieren."],
+      ["Eigen waarden vastleggen","Waarden uit je onderzoeksverslag op het skelet instellen en als registratie met datum opslaan."],
+      ["Overzicht als pdf","Je gegevens overzichtelijk op één blad – om aan je fysiotherapeut of arts te geven."],
+      ["Oefeningen","Als animatie op het model, plus eigen oefeningen uit je fysiotherapie en een schema met herinneringen."],
+      ["Je gegevens blijven bij jou","Geen account, geen server, geen tracking. Alles blijft op je apparaat."],
+    ],
+    founderQuote: "Ik wil vakkennis over houding naar het dagelijks leven brengen: begrijpelijk maken waar beperkingen liggen en welke mogelijkheden er zijn om ze aan te pakken – samen met je arts of fysiotherapeut.",
+    groups: {"kauf":"Aankoop en prijs","bedienung":"Bediening","daten":"Gegevens en reservekopie","steckbrief":"Registraties en overzicht","gesundheit":"Gezondheid en inhoud","geraete":"Apparaten en talen"},
+    cost: [
+      "Wat kost Posturo?",
+      "Downloaden is gratis. Zonder aankoop gebruik je het 3D-model, alle houdingsafwijkingen, de wervelkolom in detail en per gebied de eerste oefeningen. De volledige versie is een eenmalige aankoop zonder abonnement. Daarmee ontgrendel je eigen registraties, de vergelijking, het overzicht als pdf, alle en eigen oefeningen, het oefenschema en meerdere personen. Hij kost € 9,99. In landen met een andere valuta rekent de App Store de prijs om en toont hem vóór de aankoop.",
+    ],
+    update: [
+      "Raak ik mijn gegevens kwijt bij een update?",
+      "Nee. Een update uit de App Store vervangt alleen de app zelf; registraties, personen, oefeningen en de volledige versie blijven behouden. Verandert een update de manier van opslaan, dan zet de app je gegevens bij de eerste start zelf over.",
+    ],
+    values: [
+      "Kan ik waarden uit mijn onderzoeksverslag invoeren?",
+      "Ja. Op het skelet stel je in wat je weet – bijvoorbeeld de Cobbhoek van een scoliose, de hoeken van de thoracale kyfose en lumbale lordose, een scheefstand van het bekken of een beenlengteverschil, desgewenst met de vermelding of dat anatomisch of functioneel is. Dat wordt opgeslagen als registratie met datum. De app meet en beoordeelt niets.",
+    ],
+    share: [
+      "Hoe geef ik mijn gegevens door aan mijn fysiotherapeut of arts?",
+      "Open onder {entries} een registratie en maak daaruit het {sheet} als pdf, dat je kunt delen of afdrukken. Het bevat alleen wat je zelf hebt ingevoerd – het is geen medische bevinding, maar een basis voor het gesprek.",
+    ],
+    child: [
+      "Kan ik de app voor mijn kind gebruiken?",
+      "Ja. In één app kun je meerdere personen aanmaken, elk met eigen registraties. De ouders zijn verantwoordelijk voor het gebruik. Kinderen en jongeren doen oefeningen het best pas na overleg met een arts of fysiotherapeut.",
+    ],
+    devices: [
+      "Op welke apparaten werkt Posturo?",
+      "Op iPhone en iPad met iOS 15 of later. Een Android-versie is in voorbereiding. De app heeft geen internetverbinding nodig; alleen aankopen en herstellen gaan via de store.",
+    ],
+    gestures: [
+      "Hoe bedien ik het 3D-model?",
+      "Veeg met één vinger om het model te draaien. Met twee vingers zoom je in of uit en verschuif je het beeld. Dubbeltikken zoomt in op een plek, nog een keer dubbeltikken zoomt weer uit. Eén keer tikken kiest een bot, een spier of een ander deel. De eerste keer toont de app deze gebaren kort, daarna altijd via het ‘?’ rechtsboven in het beeld.",
+    ],
+    deleteA: "Ze worden samen met de app van het apparaat verwijderd. Terughalen kan alleen uit een reservekopie ({settings} › {backup}) of uit een back-up van het hele apparaat, bijvoorbeeld via iCloud. Maak daarom vóór het verwijderen een reservekopie.",
+    restoreA: "Open {settings} (tandwiel) en tik op {restore}. De aankoop is gekoppeld aan de Apple ID waarmee je hebt gekocht, op Android aan je Google-account.",
+  },
+  sv: {
+    langLabel: "Språk",
+    avail: "För iPhone och iPad · snart i App Store",
+    featTitle: "Det här kan Posturo",
+    feats: [
+      ["3D-modell","Vrid och zooma skelett, muskler och ryggrad och tryck på enskilda delar."],
+      ["Förstå hållningsavvikelser","Åtta avvikelser från skolios till hjulbenthet – med förklaring, möjliga orsaker och berörda muskler."],
+      ["Spara egna värden","Ställ in värden från ditt undersökningsutlåtande på skelettet och spara dem som en daterad registrering."],
+      ["Sammanfattning som pdf","Dina uppgifter överskådligt på ett blad – att ge till din fysioterapeut eller läkare."],
+      ["Övningar","Som animation på modellen, plus egna övningar från fysioterapin och ett schema med påminnelser."],
+      ["Dina data stannar hos dig","Inget konto, ingen server, ingen spårning. Allt stannar på din enhet."],
+    ],
+    founderQuote: "Jag vill föra ut fackkunskap om hållning i vardagen: göra det begripligt var begränsningarna finns och vilka möjligheter det finns att ta itu med dem – tillsammans med läkare eller fysioterapeut.",
+    groups: {"kauf":"Köp och pris","bedienung":"Användning","daten":"Data och säkerhetskopia","steckbrief":"Registreringar och sammanfattning","gesundheit":"Hälsa och innehåll","geraete":"Enheter och språk"},
+    cost: [
+      "Vad kostar Posturo?",
+      "Nedladdningen är gratis. Utan köp kan du använda 3D-modellen, alla hållningsavvikelser, ryggraden i detalj och de första övningarna i varje område. Fullversionen är ett engångsköp utan prenumeration. Den låser upp egna registreringar, jämförelsen, sammanfattningen som pdf, alla och egna övningar, övningsschemat och flera personer. Den kostar 9,99 €. I länder med annan valuta räknar App Store om priset och visar det före köpet.",
+    ],
+    update: [
+      "Försvinner mina data vid en uppdatering?",
+      "Nej. En uppdatering från App Store ersätter bara själva appen; registreringar, personer, övningar och fullversionen finns kvar. Om en uppdatering ändrar hur data sparas flyttar appen över dina data själv vid första start.",
+    ],
+    values: [
+      "Kan jag föra in värden från mitt undersökningsutlåtande?",
+      "Ja. På skelettet ställer du in det du vet – till exempel Cobbvinkeln vid skolios, vinklarna för bröstkyfos och ländlordos, ett snett bäcken eller en benlängdsskillnad, om du vill med uppgift om den är anatomisk eller funktionell. Det sparas som en registrering med datum. Appen mäter och bedömer ingenting.",
+    ],
+    share: [
+      "Hur ger jag mina uppgifter till fysioterapeut eller läkare?",
+      "Under {entries} öppnar du en registrering och skapar en {sheet} som pdf, som du kan dela eller skriva ut. Den innehåller bara det du själv har fört in – den är inget utlåtande utan ett underlag för samtalet.",
+    ],
+    child: [
+      "Kan jag använda appen för mitt barn?",
+      "Ja. I en app kan flera personer läggas upp, var och en med egna registreringar. Föräldrarna ansvarar för användningen. Barn och ungdomar bör bara göra övningar efter samråd med läkare eller fysioterapeut.",
+    ],
+    devices: [
+      "Vilka enheter fungerar Posturo på?",
+      "På iPhone och iPad med iOS 15 eller senare. En Android-version är under förberedelse. Appen behöver ingen internetanslutning; bara köp och återställning går via butiken.",
+    ],
+    gestures: [
+      "Hur använder jag 3D-modellen?",
+      "Svep med ett finger för att vrida modellen. Med två fingrar zoomar du in eller ut och flyttar vyn. Dubbeltryck zoomar in nära en punkt, ett nytt dubbeltryck zoomar ut igen. Ett tryck väljer ett ben, en muskel eller en annan del. Första gången visar appen gesterna kort, sedan när som helst via ”?” uppe till höger i bilden.",
+    ],
+    deleteA: "De tas bort från enheten tillsammans med appen. Du kan bara få tillbaka dem från en säkerhetskopia ({settings} › {backup}) eller från en säkerhetskopia av hela enheten, till exempel via iCloud. Gör därför en säkerhetskopia innan du tar bort appen.",
+    restoreA: "Öppna {settings} (kugghjulet) och tryck på {restore}. Köpet är kopplat till det Apple-ID du köpte med, på Android till ditt Google-konto.",
+  },
+  ro: {
+    langLabel: "Limbă",
+    avail: "Pentru iPhone și iPad · în curând în App Store",
+    featTitle: "Ce poate Posturo",
+    feats: [
+      ["Model 3D","Rotești și mărești scheletul, mușchii și coloana și atingi părți individuale."],
+      ["Înțelegi deficiențele posturale","Opt deficiențe, de la scolioză la picioare în O – cu explicație, cauze posibile și mușchii implicați."],
+      ["Îți notezi propriile valori","Setezi pe schelet valorile din raportul medical și le salvezi ca înregistrare cu dată."],
+      ["Fișa ca PDF","Datele tale clar, pe o singură pagină – de dat kinetoterapeutului sau medicului."],
+      ["Exerciții","Animate pe model, plus exerciții proprii de la kinetoterapie și un plan cu mementouri."],
+      ["Datele rămân la tine","Fără cont, fără server, fără urmărire. Totul rămâne pe dispozitivul tău."],
+    ],
+    founderQuote: "Vreau să aduc cunoștințele de specialitate despre postură în viața de zi cu zi: să fac de înțeles unde sunt limitările și ce posibilități există pentru a le aborda – împreună cu medicul sau kinetoterapeutul.",
+    groups: {"kauf":"Achiziție și preț","bedienung":"Utilizare","daten":"Date și copie de siguranță","steckbrief":"Înregistrări și fișă","gesundheit":"Sănătate și conținut","geraete":"Dispozitive și limbi"},
+    cost: [
+      "Cât costă Posturo?",
+      "Descărcarea este gratuită. Fără achiziție poți folosi modelul 3D, toate deficiențele posturale, coloana în detaliu și primele exerciții din fiecare zonă. Versiunea completă este o achiziție unică, fără abonament. Ea deblochează înregistrările proprii, comparația, fișa ca PDF, toate exercițiile și pe cele proprii, planul de exerciții și mai multe persoane. Costă 9,99 €. În țările cu altă monedă, App Store convertește prețul și ți-l arată înainte de cumpărare.",
+    ],
+    update: [
+      "Îmi pierd datele la o actualizare?",
+      "Nu. O actualizare din App Store înlocuiește doar aplicația; înregistrările, persoanele, exercițiile și versiunea completă rămân. Dacă o actualizare schimbă modul de salvare, aplicația îți mută singură datele la prima pornire.",
+    ],
+    values: [
+      "Pot introduce valori din raportul meu medical?",
+      "Da. Pe schelet setezi ce știi – de exemplu unghiul Cobb al unei scolioze, unghiurile cifozei toracice și lordozei lombare, o înclinare a bazinului sau o diferență de lungime a picioarelor, la dorință cu mențiunea dacă este anatomică sau funcțională. Se salvează ca înregistrare cu dată. Aplicația nu măsoară și nu evaluează nimic.",
+    ],
+    share: [
+      "Cum îi dau datele mele kinetoterapeutului sau medicului?",
+      "În {entries} deschizi o înregistrare și creezi din ea {sheet} ca PDF, pe care o poți trimite sau tipări. Conține doar ce ai introdus tu – nu este un diagnostic, ci o bază pentru discuție.",
+    ],
+    child: [
+      "Pot folosi aplicația pentru copilul meu?",
+      "Da. Într-o aplicație se pot crea mai multe persoane, fiecare cu propriile înregistrări. Responsabilitatea pentru utilizare le revine părinților. Copiii și adolescenții ar trebui să facă exerciții doar după ce au vorbit cu un medic sau kinetoterapeut.",
+    ],
+    devices: [
+      "Pe ce dispozitive funcționează Posturo?",
+      "Pe iPhone și iPad cu iOS 15 sau mai nou. O versiune pentru Android este în pregătire. Aplicația nu are nevoie de internet; doar achiziția și restabilirea trec prin magazin.",
+    ],
+    gestures: [
+      "Cum folosesc modelul 3D?",
+      "Glisează cu un deget ca să rotești modelul. Cu două degete mărești, micșorezi și muți imaginea. Atingerea dublă te apropie de un punct, o nouă atingere dublă te readuce. O singură atingere alege un os, un mușchi sau altă parte. La prima deschidere aplicația îți arată pe scurt aceste gesturi, apoi oricând prin „?” din dreapta sus a imaginii.",
+    ],
+    deleteA: "Sunt șterse de pe dispozitiv odată cu aplicația. Le poți recupera doar dintr-o copie de siguranță ({settings} › {backup}) sau dintr-o copie a întregului dispozitiv, de exemplu prin iCloud. De aceea, fă o copie de siguranță înainte de ștergere.",
+    restoreA: "Deschide {settings} (rotița) și atinge {restore}. Achiziția este legată de ID-ul Apple cu care ai cumpărat, pe Android de contul tău Google.",
+  },
+  el: {
+    langLabel: "Γλώσσα",
+    avail: "Για iPhone και iPad · σύντομα στο App Store",
+    featTitle: "Τι κάνει το Posturo",
+    feats: [
+      ["Τρισδιάστατο μοντέλο","Περιστρέψτε και μεγεθύνετε τον σκελετό, τους μύες και τη σπονδυλική στήλη και πατήστε μεμονωμένα μέρη."],
+      ["Κατανόηση αποκλίσεων στάσης","Οκτώ αποκλίσεις, από τη σκολίωση ως το ραιβό γόνατο – με εξήγηση, πιθανές αιτίες και τους μύες που εμπλέκονται."],
+      ["Καταγραφή δικών σας τιμών","Ρυθμίστε στον σκελετό τιμές από την ιατρική σας γνωμάτευση και αποθηκεύστε τες ως καταχώριση με ημερομηνία."],
+      ["Σύνοψη σε PDF","Τα στοιχεία σας καθαρά σε μία σελίδα – για να τα δώσετε στον φυσικοθεραπευτή ή τον γιατρό σας."],
+      ["Ασκήσεις","Με κινούμενη εικόνα στο μοντέλο, μαζί με δικές σας ασκήσεις από τη φυσικοθεραπεία και πρόγραμμα με υπενθυμίσεις."],
+      ["Τα δεδομένα μένουν σε εσάς","Χωρίς λογαριασμό, χωρίς διακομιστή, χωρίς παρακολούθηση. Όλα μένουν στη συσκευή σας."],
+    ],
+    founderQuote: "Θέλω να φέρω την επιστημονική γνώση για τη στάση του σώματος στην καθημερινότητα: να γίνεται κατανοητό πού υπάρχουν περιορισμοί και ποιες δυνατότητες υπάρχουν για να αντιμετωπιστούν – μαζί με τον γιατρό ή τον φυσικοθεραπευτή.",
+    groups: {"kauf":"Αγορά και τιμή","bedienung":"Χειρισμός","daten":"Δεδομένα και αντίγραφο ασφαλείας","steckbrief":"Καταχωρίσεις και σύνοψη","gesundheit":"Υγεία και περιεχόμενο","geraete":"Συσκευές και γλώσσες"},
+    cost: [
+      "Πόσο κοστίζει το Posturo;",
+      "Η λήψη είναι δωρεάν. Χωρίς αγορά μπορείτε να χρησιμοποιείτε το τρισδιάστατο μοντέλο, όλες τις αποκλίσεις στάσης, τη σπονδυλική στήλη αναλυτικά και τις πρώτες ασκήσεις σε κάθε περιοχή. Η πλήρης έκδοση είναι εφάπαξ αγορά χωρίς συνδρομή. Ξεκλειδώνει δικές σας καταχωρίσεις, τη σύγκριση, τη σύνοψη σε PDF, όλες τις ασκήσεις και τις δικές σας, το πρόγραμμα ασκήσεων και πολλά άτομα. Κοστίζει 9,99 €. Σε χώρες με άλλο νόμισμα το App Store μετατρέπει την τιμή και σας τη δείχνει πριν από την αγορά.",
+    ],
+    update: [
+      "Θα χάσω τα δεδομένα μου με μια ενημέρωση;",
+      "Όχι. Μια ενημέρωση από το App Store αντικαθιστά μόνο την ίδια την εφαρμογή· καταχωρίσεις, άτομα, ασκήσεις και η πλήρης έκδοση διατηρούνται. Αν μια ενημέρωση αλλάζει τον τρόπο αποθήκευσης, η εφαρμογή μεταφέρει μόνη της τα δεδομένα σας στο πρώτο άνοιγμα.",
+    ],
+    values: [
+      "Μπορώ να καταχωρίσω τιμές από την ιατρική μου γνωμάτευση;",
+      "Ναι. Στον σκελετό ρυθμίζετε ό,τι γνωρίζετε – για παράδειγμα τη γωνία Cobb μιας σκολίωσης, τις γωνίες θωρακικής κύφωσης και οσφυϊκής λόρδωσης, μια λοξότητα λεκάνης ή μια διαφορά μήκους κάτω άκρων, αν θέλετε με ένδειξη αν είναι ανατομική ή λειτουργική. Αποθηκεύεται ως καταχώριση με ημερομηνία. Η εφαρμογή δεν μετρά και δεν αξιολογεί τίποτα.",
+    ],
+    share: [
+      "Πώς δίνω τα στοιχεία μου στον φυσικοθεραπευτή ή τον γιατρό;",
+      "Στο {entries} ανοίξτε μια καταχώριση και δημιουργήστε από αυτήν τη {sheet} σε PDF, την οποία μπορείτε να μοιραστείτε ή να εκτυπώσετε. Περιέχει μόνο ό,τι καταχωρίσατε εσείς – δεν είναι γνωμάτευση, αλλά βάση για τη συζήτηση.",
+    ],
+    child: [
+      "Μπορώ να χρησιμοποιήσω την εφαρμογή για το παιδί μου;",
+      "Ναι. Σε μία εφαρμογή μπορούν να δημιουργηθούν πολλά άτομα, το καθένα με δικές του καταχωρίσεις. Την ευθύνη για τη χρήση την έχουν οι γονείς. Παιδιά και έφηβοι καλό είναι να κάνουν ασκήσεις μόνο μετά από συνεννόηση με γιατρό ή φυσικοθεραπευτή.",
+    ],
+    devices: [
+      "Σε ποιες συσκευές λειτουργεί το Posturo;",
+      "Σε iPhone και iPad με iOS 15 ή νεότερο. Μια έκδοση για Android βρίσκεται σε προετοιμασία. Η εφαρμογή δεν χρειάζεται σύνδεση στο διαδίκτυο· μόνο η αγορά και η επαναφορά γίνονται μέσω του καταστήματος.",
+    ],
+    gestures: [
+      "Πώς χειρίζομαι το τρισδιάστατο μοντέλο;",
+      "Σύρετε με ένα δάχτυλο για να περιστρέψετε το μοντέλο. Με δύο δάχτυλα μεγεθύνετε, σμικρύνετε και μετακινείτε την εικόνα. Το διπλό πάτημα σάς φέρνει κοντά σε ένα σημείο, ένα δεύτερο διπλό πάτημα σάς επαναφέρει. Ένα πάτημα επιλέγει ένα οστό, έναν μυ ή άλλο μέρος. Την πρώτη φορά η εφαρμογή δείχνει σύντομα αυτές τις κινήσεις και μετά οποτεδήποτε μέσω του «?» πάνω δεξιά στην εικόνα.",
+    ],
+    deleteA: "Διαγράφονται από τη συσκευή μαζί με την εφαρμογή. Μπορείτε να τα επαναφέρετε μόνο από ένα αρχείο αντιγράφου ασφαλείας ({settings} › {backup}) ή από αντίγραφο ολόκληρης της συσκευής, για παράδειγμα μέσω iCloud. Γι’ αυτό δημιουργήστε αντίγραφο ασφαλείας πριν από τη διαγραφή.",
+    restoreA: "Ανοίξτε τις {settings} (γρανάζι) και πατήστε {restore}. Η αγορά είναι συνδεδεμένη με το Apple ID με το οποίο αγοράσατε, στο Android με τον λογαριασμό σας Google.",
+  },
+  da: {
+    langLabel: "Sprog",
+    avail: "Til iPhone og iPad · snart i App Store",
+    featTitle: "Det kan Posturo",
+    feats: [
+      ["3D-model","Drej og zoom skelet, muskler og rygsøjle, og tryk på enkelte dele."],
+      ["Forstå holdningsafvigelser","Otte afvigelser fra skoliose til hjulbenethed – med forklaring, mulige årsager og de involverede muskler."],
+      ["Gem dine egne værdier","Indstil værdier fra din undersøgelsesrapport på skelettet, og gem dem som en dateret registrering."],
+      ["Sammenfatning som pdf","Dine oplysninger overskueligt på ét ark – til at give din fysioterapeut eller læge."],
+      ["Øvelser","Som animation på modellen, plus egne øvelser fra fysioterapien og en plan med påmindelser."],
+      ["Dine data bliver hos dig","Ingen konto, ingen server, ingen sporing. Alt bliver på din enhed."],
+    ],
+    founderQuote: "Jeg vil bringe faglig viden om holdning ind i hverdagen: gøre det forståeligt, hvor begrænsningerne ligger, og hvilke muligheder der er for at tage fat på dem – sammen med læge eller fysioterapeut.",
+    groups: {"kauf":"Køb og pris","bedienung":"Betjening","daten":"Data og sikkerhedskopi","steckbrief":"Registreringer og sammenfatning","gesundheit":"Sundhed og indhold","geraete":"Enheder og sprog"},
+    cost: [
+      "Hvad koster Posturo?",
+      "Download er gratis. Uden køb kan du bruge 3D-modellen, alle holdningsafvigelser, rygsøjlen i detaljer og de første øvelser i hvert område. Den fulde version er et engangskøb uden abonnement. Den låser op for egne registreringer, sammenligningen, sammenfatningen som pdf, alle og egne øvelser, øvelsesplanen og flere personer. Den koster 9,99 €. I lande med anden valuta omregner App Store prisen og viser den før købet.",
+    ],
+    update: [
+      "Mister jeg mine data ved en opdatering?",
+      "Nej. En opdatering fra App Store erstatter kun selve appen; registreringer, personer, øvelser og den fulde version bevares. Ændrer en opdatering måden, data gemmes på, flytter appen selv dine data ved første start.",
+    ],
+    values: [
+      "Kan jeg indtaste værdier fra min undersøgelsesrapport?",
+      "Ja. På skelettet indstiller du det, du kender – fx Cobb-vinklen ved en skoliose, vinklerne for brystkyfose og lændelordose, et skævt bækken eller en benlængdeforskel, hvis du vil med angivelse af, om den er anatomisk eller funktionel. Det gemmes som en registrering med dato. Appen måler og vurderer ikke noget.",
+    ],
+    share: [
+      "Hvordan giver jeg mine oplysninger til fysioterapeut eller læge?",
+      "Under {entries} åbner du en registrering og laver en {sheet} som pdf, som du kan dele eller udskrive. Den indeholder kun det, du selv har indtastet – den er ikke en diagnose, men et grundlag for samtalen.",
+    ],
+    child: [
+      "Kan jeg bruge appen til mit barn?",
+      "Ja. I én app kan der oprettes flere personer, hver med egne registreringer. Forældrene har ansvaret for brugen. Børn og unge bør kun lave øvelser efter aftale med læge eller fysioterapeut.",
+    ],
+    devices: [
+      "Hvilke enheder kører Posturo på?",
+      "På iPhone og iPad med iOS 15 eller nyere. En Android-version er under forberedelse. Appen kræver ingen internetforbindelse; kun køb og gendannelse går via butikken.",
+    ],
+    gestures: [
+      "Hvordan betjener jeg 3D-modellen?",
+      "Stryg med én finger for at dreje modellen. Med to fingre zoomer du ind og ud og flytter udsnittet. Dobbelttryk zoomer tæt ind på et sted, et nyt dobbelttryk zoomer ud igen. Ét tryk vælger en knogle, en muskel eller en anden del. Første gang viser appen kort disse bevægelser, derefter når som helst via »?« øverst til højre i billedet.",
+    ],
+    deleteA: "De slettes fra enheden sammen med appen. Du kan kun få dem tilbage fra en sikkerhedskopi ({settings} › {backup}) eller fra en sikkerhedskopi af hele enheden, fx via iCloud. Lav derfor en sikkerhedskopi, før du sletter appen.",
+    restoreA: "Åbn {settings} (tandhjulet), og tryk på {restore}. Købet er knyttet til det Apple-id, du købte med, på Android til din Google-konto.",
+  },
+  nb: {
+    langLabel: "Språk",
+    avail: "For iPhone og iPad · snart i App Store",
+    featTitle: "Dette kan Posturo",
+    feats: [
+      ["3D-modell","Drei og zoom skjelett, muskler og ryggsøyle, og trykk på enkeltdeler."],
+      ["Forstå holdningsavvik","Åtte avvik fra skoliose til hjulbeinthet – med forklaring, mulige årsaker og musklene som er involvert."],
+      ["Lagre egne verdier","Still inn verdier fra undersøkelsesrapporten din på skjelettet og lagre dem som en datert registrering."],
+      ["Sammendrag som PDF","Opplysningene dine oversiktlig på ett ark – til å gi fysioterapeuten eller legen."],
+      ["Øvelser","Som animasjon på modellen, i tillegg egne øvelser fra fysioterapien og en plan med påminnelser."],
+      ["Dataene blir hos deg","Ingen konto, ingen server, ingen sporing. Alt blir på enheten din."],
+    ],
+    founderQuote: "Jeg vil bringe fagkunnskap om holdning inn i hverdagen: gjøre det forståelig hvor begrensningene ligger og hvilke muligheter det finnes for å ta tak i dem – sammen med lege eller fysioterapeut.",
+    groups: {"kauf":"Kjøp og pris","bedienung":"Bruk","daten":"Data og sikkerhetskopi","steckbrief":"Registreringer og sammendrag","gesundheit":"Helse og innhold","geraete":"Enheter og språk"},
+    cost: [
+      "Hva koster Posturo?",
+      "Nedlastingen er gratis. Uten kjøp kan du bruke 3D-modellen, alle holdningsavvik, ryggsøylen i detalj og de første øvelsene i hvert område. Fullversjonen er et engangskjøp uten abonnement. Den låser opp egne registreringer, sammenligningen, sammendraget som PDF, alle og egne øvelser, øvelsesplanen og flere personer. Den koster 9,99 €. I land med annen valuta regner App Store om prisen og viser den før kjøpet.",
+    ],
+    update: [
+      "Mister jeg dataene mine ved en oppdatering?",
+      "Nei. En oppdatering fra App Store erstatter bare selve appen; registreringer, personer, øvelser og fullversjonen beholdes. Endrer en oppdatering måten data lagres på, flytter appen dataene dine selv ved første oppstart.",
+    ],
+    values: [
+      "Kan jeg legge inn verdier fra undersøkelsesrapporten min?",
+      "Ja. På skjelettet stiller du inn det du vet – for eksempel Cobb-vinkelen ved skoliose, vinklene for brystkyfose og lendelordose, et skjevt bekken eller en beinlengdeforskjell, om ønskelig med opplysning om den er anatomisk eller funksjonell. Det lagres som en registrering med dato. Appen måler og vurderer ingenting.",
+    ],
+    share: [
+      "Hvordan gir jeg opplysningene mine til fysioterapeut eller lege?",
+      "Under {entries} åpner du en registrering og lager et {sheet} som PDF, som du kan dele eller skrive ut. Det inneholder bare det du selv har lagt inn – det er ingen diagnose, men et grunnlag for samtalen.",
+    ],
+    child: [
+      "Kan jeg bruke appen for barnet mitt?",
+      "Ja. I én app kan det opprettes flere personer, hver med egne registreringer. Foreldrene har ansvaret for bruken. Barn og unge bør bare gjøre øvelser etter avtale med lege eller fysioterapeut.",
+    ],
+    devices: [
+      "Hvilke enheter kjører Posturo på?",
+      "På iPhone og iPad med iOS 15 eller nyere. En Android-versjon er under forberedelse. Appen trenger ingen internettforbindelse; bare kjøp og gjenoppretting går via butikken.",
+    ],
+    gestures: [
+      "Hvordan bruker jeg 3D-modellen?",
+      "Sveip med én finger for å dreie modellen. Med to fingre zoomer du inn og ut og flytter utsnittet. Dobbelttrykk zoomer tett inn på et sted, et nytt dobbelttrykk zoomer ut igjen. Ett trykk velger et bein, en muskel eller en annen del. Første gang viser appen disse bevegelsene kort, deretter når som helst via «?» øverst til høyre i bildet.",
+    ],
+    deleteA: "De slettes fra enheten sammen med appen. Du kan bare få dem tilbake fra en sikkerhetskopi ({settings} › {backup}) eller fra en sikkerhetskopi av hele enheten, for eksempel via iCloud. Lag derfor en sikkerhetskopi før du sletter appen.",
+    restoreA: "Åpne {settings} (tannhjulet) og trykk på {restore}. Kjøpet er knyttet til Apple-ID-en du kjøpte med, på Android til Google-kontoen din.",
+  },
+  fi: {
+    langLabel: "Kieli",
+    avail: "iPhonelle ja iPadille · pian App Storessa",
+    featTitle: "Mitä Posturo osaa",
+    feats: [
+      ["3D-malli","Käännä ja zoomaa luurankoa, lihaksia ja selkärankaa ja napauta yksittäisiä osia."],
+      ["Ryhtipoikkeamien ymmärtäminen","Kahdeksan poikkeamaa skolioosista länkisääriin – selitys, mahdolliset syyt ja osalliset lihakset."],
+      ["Omien arvojen tallentaminen","Aseta tutkimuslausuntosi arvot luurankoon ja tallenna ne päivätyksi merkinnäksi."],
+      ["Yhteenveto PDF:nä","Tietosi selkeästi yhdellä sivulla – annettavaksi fysioterapeutille tai lääkärille."],
+      ["Harjoitukset","Animaationa mallissa, lisäksi omat harjoitukset fysioterapiasta ja suunnitelma muistutuksineen."],
+      ["Tietosi pysyvät sinulla","Ei tiliä, ei palvelinta, ei seurantaa. Kaikki pysyy laitteellasi."],
+    ],
+    founderQuote: "Haluan tuoda ryhtiä koskevan asiantuntijatiedon arkeen: tehdä ymmärrettäväksi, missä rajoitukset ovat ja millaisia mahdollisuuksia niihin puuttumiseen on – yhdessä lääkärin tai fysioterapeutin kanssa.",
+    groups: {"kauf":"Osto ja hinta","bedienung":"Käyttö","daten":"Tiedot ja varmuuskopio","steckbrief":"Merkinnät ja yhteenveto","gesundheit":"Terveys ja sisältö","geraete":"Laitteet ja kielet"},
+    cost: [
+      "Mitä Posturo maksaa?",
+      "Lataus on ilmainen. Ilman ostoa voit käyttää 3D-mallia, kaikkia ryhtipoikkeamia, selkärankaa tarkasti ja kunkin alueen ensimmäisiä harjoituksia. Täysversio on kertaosto ilman tilausta. Se avaa omat merkinnät, vertailun, yhteenvedon PDF:nä, kaikki ja omat harjoitukset, harjoitussuunnitelman ja useat henkilöt. Se maksaa 9,99 €. Maissa, joissa on eri valuutta, App Store muuntaa hinnan ja näyttää sen ennen ostoa.",
+    ],
+    update: [
+      "Katoavatko tietoni päivityksessä?",
+      "Eivät. App Storen päivitys korvaa vain itse sovelluksen; merkinnät, henkilöt, harjoitukset ja täysversio säilyvät. Jos päivitys muuttaa tallennustapaa, sovellus siirtää tietosi itse ensimmäisellä käynnistyskerralla.",
+    ],
+    values: [
+      "Voinko syöttää arvoja tutkimuslausunnostani?",
+      "Kyllä. Luurangossa asetat sen, minkä tiedät – esimerkiksi skolioosin Cobbin kulman, rintarangan kyfoosin ja lannerangan lordoosin kulmat, lantion vinouden tai alaraajojen pituuseron, halutessasi tiedolla siitä, onko se anatominen vai toiminnallinen. Se tallennetaan päivätyksi merkinnäksi. Sovellus ei mittaa eikä arvioi mitään.",
+    ],
+    share: [
+      "Miten annan tietoni fysioterapeutille tai lääkärille?",
+      "Avaa kohdassa {entries} merkintä ja luo siitä {sheet} PDF:nä, jonka voit jakaa tai tulostaa. Se sisältää vain sen, mitä olet itse syöttänyt – se ei ole lausunto vaan keskustelun pohja.",
+    ],
+    child: [
+      "Voinko käyttää sovellusta lapselleni?",
+      "Kyllä. Yhteen sovellukseen voi luoda useita henkilöitä, kullekin omat merkinnät. Vastuu käytöstä on vanhemmilla. Lasten ja nuorten kannattaa tehdä harjoituksia vasta lääkärin tai fysioterapeutin kanssa sovittuaan.",
+    ],
+    devices: [
+      "Millä laitteilla Posturo toimii?",
+      "iPhonella ja iPadilla, joissa on iOS 15 tai uudempi. Android-versio on valmisteilla. Sovellus ei tarvitse internetyhteyttä; vain osto ja palautus kulkevat kaupan kautta.",
+    ],
+    gestures: [
+      "Miten käytän 3D-mallia?",
+      "Pyyhkäise yhdellä sormella kääntääksesi mallia. Kahdella sormella lähennät, loitonnat ja siirrät näkymää. Kaksoisnapautus vie lähelle kohtaa, toinen kaksoisnapautus takaisin. Yksi napautus valitsee luun, lihaksen tai muun osan. Ensimmäisellä kerralla sovellus näyttää nämä eleet lyhyesti, sen jälkeen milloin tahansa kuvan oikean yläkulman ”?”-painikkeesta.",
+    ],
+    deleteA: "Ne poistetaan laitteelta sovelluksen mukana. Saat ne takaisin vain varmuuskopiotiedostosta ({settings} › {backup}) tai koko laitteen varmuuskopiosta, esimerkiksi iCloudin kautta. Tee siksi varmuuskopio ennen poistamista.",
+    restoreA: "Avaa {settings} (hammasratas) ja napauta {restore}. Osto on sidottu Apple ID:hen, jolla ostit, Androidilla Google-tiliisi.",
+  },
+  cs: {
+    langLabel: "Jazyk",
+    avail: "Pro iPhone a iPad · brzy v App Storu",
+    featTitle: "Co Posturo umí",
+    feats: [
+      ["3D model","Otáčejte a přibližujte kostru, svaly a páteř a klepejte na jednotlivé části."],
+      ["Porozumět vadám držení těla","Osm vad od skoliózy po nohy do O – s vysvětlením, možnými příčinami a zapojenými svaly."],
+      ["Zaznamenat vlastní hodnoty","Nastavte na kostře hodnoty ze své lékařské zprávy a uložte je jako záznam s datem."],
+      ["Přehled v PDF","Vaše údaje přehledně na jednom listu – pro fyzioterapeuta nebo lékaře."],
+      ["Cviky","Jako animace na modelu, k tomu vlastní cviky z fyzioterapie a plán s připomínkami."],
+      ["Data zůstávají u vás","Žádný účet, žádný server, žádné sledování. Vše zůstává ve vašem zařízení."],
+    ],
+    founderQuote: "Chci přinést odborné znalosti o držení těla do každodenního života: srozumitelně ukázat, kde jsou omezení a jaké jsou možnosti, jak s nimi pracovat – společně s lékařem nebo fyzioterapeutem.",
+    groups: {"kauf":"Nákup a cena","bedienung":"Ovládání","daten":"Data a záloha","steckbrief":"Záznamy a přehled","gesundheit":"Zdraví a obsah","geraete":"Zařízení a jazyky"},
+    cost: [
+      "Kolik Posturo stojí?",
+      "Stažení je zdarma. Bez nákupu můžete používat 3D model, všechny vady držení těla, podrobnou páteř a první cviky v každé oblasti. Plná verze je jednorázový nákup bez předplatného. Odemyká vlastní záznamy, porovnání, přehled v PDF, všechny i vlastní cviky, plán cvičení a více osob. Stojí 9,99 €. V zemích s jinou měnou App Store cenu přepočítá a ukáže vám ji před nákupem.",
+    ],
+    update: [
+      "Přijdu při aktualizaci o data?",
+      "Ne. Aktualizace z App Storu nahrazuje jen samotnou aplikaci; záznamy, osoby, cviky i plná verze zůstávají. Pokud aktualizace změní způsob ukládání, aplikace při prvním spuštění vaše data sama převede.",
+    ],
+    values: [
+      "Mohu zadat hodnoty ze své lékařské zprávy?",
+      "Ano. Na kostře nastavíte, co znáte – například Cobbův úhel u skoliózy, úhly hrudní kyfózy a bederní lordózy, šikmou pánev nebo rozdíl délky dolních končetin, případně s údajem, zda je anatomický, nebo funkční. Uloží se to jako záznam s datem. Aplikace nic neměří ani nehodnotí.",
+    ],
+    share: [
+      "Jak předám své údaje fyzioterapeutovi nebo lékaři?",
+      "V části {entries} otevřete záznam a vytvořte z něj {sheet} v PDF, který můžete sdílet nebo vytisknout. Obsahuje jen to, co jste sami zadali – není to lékařský nález, ale podklad pro rozhovor.",
+    ],
+    child: [
+      "Mohu aplikaci používat pro své dítě?",
+      "Ano. V jedné aplikaci lze vytvořit více osob, každou s vlastními záznamy. Za používání odpovídají rodiče. Děti a dospívající by měli cvičit až po konzultaci s lékařem nebo fyzioterapeutem.",
+    ],
+    devices: [
+      "Na jakých zařízeních Posturo běží?",
+      "Na iPhonu a iPadu se systémem iOS 15 nebo novějším. Verze pro Android se připravuje. Aplikace nepotřebuje připojení k internetu; jen nákup a obnovení probíhají přes obchod.",
+    ],
+    gestures: [
+      "Jak ovládám 3D model?",
+      "Táhnutím jedním prstem model otáčíte. Dvěma prsty přibližujete, oddalujete a posouváte výřez. Dvojité klepnutí přiblíží místo zblízka, další dvojité klepnutí vrátí zpět. Jedno klepnutí vybere kost, sval nebo jinou část. Při prvním otevření vám aplikace tato gesta krátce ukáže, později kdykoli přes „?“ vpravo nahoře v obraze.",
+    ],
+    deleteA: "Smažou se ze zařízení spolu s aplikací. Získat je zpět můžete jen ze souboru zálohy ({settings} › {backup}) nebo ze zálohy celého zařízení, například přes iCloud. Před smazáním si proto vytvořte zálohu.",
+    restoreA: "Otevřete {settings} (ozubené kolo) a klepněte na {restore}. Nákup je vázán na Apple ID, se kterým jste nakupovali, na Androidu na váš účet Google.",
+  },
+  hu: {
+    langLabel: "Nyelv",
+    avail: "iPhone-ra és iPadre · hamarosan az App Store-ban",
+    featTitle: "Mire képes a Posturo",
+    feats: [
+      ["3D-modell","Forgassa és nagyítsa a csontvázat, az izmokat és a gerincet, és koppintson az egyes részekre."],
+      ["A rendellenességek megértése","Nyolc testtartási rendellenesség a gerincferdüléstől az O-lábig – magyarázattal, lehetséges okokkal és az érintett izmokkal."],
+      ["Saját értékek rögzítése","Állítsa be a csontvázon a leleteiből származó értékeket, és mentse dátummal ellátott bejegyzésként."],
+      ["Összefoglaló PDF-ben","Adatai áttekinthetően egy lapon – gyógytornásznak vagy orvosnak átadva."],
+      ["Gyakorlatok","Animációként a modellen, emellett saját gyakorlatok a gyógytornáról és terv emlékeztetőkkel."],
+      ["Az adatai Önnél maradnak","Nincs fiók, nincs szerver, nincs követés. Minden az Ön készülékén marad."],
+    ],
+    founderQuote: "Szeretném a testtartásról szóló szakmai tudást a mindennapokba vinni: érthetővé tenni, hol vannak a korlátok, és milyen lehetőségek vannak a kezelésükre – orvossal vagy gyógytornásszal együtt.",
+    groups: {"kauf":"Vásárlás és ár","bedienung":"Kezelés","daten":"Adatok és biztonsági mentés","steckbrief":"Bejegyzések és összefoglaló","gesundheit":"Egészség és tartalom","geraete":"Készülékek és nyelvek"},
+    cost: [
+      "Mennyibe kerül a Posturo?",
+      "A letöltés ingyenes. Vásárlás nélkül használhatja a 3D-modellt, az összes testtartási rendellenességet, a részletes gerincet és területenként az első gyakorlatokat. A teljes verzió egyszeri vásárlás, előfizetés nélkül. Feloldja a saját bejegyzéseket, az összehasonlítást, az összefoglalót PDF-ben, az összes és a saját gyakorlatokat, a gyakorlattervet és több személy kezelését. Ára 9,99 €. Más pénznemű országokban az App Store átváltja az árat, és vásárlás előtt megmutatja.",
+    ],
+    update: [
+      "Elvesznek az adataim frissítéskor?",
+      "Nem. Az App Store-ból érkező frissítés csak magát az alkalmazást cseréli le; a bejegyzések, személyek, gyakorlatok és a teljes verzió megmaradnak. Ha egy frissítés megváltoztatja a tárolás módját, az alkalmazás az első indításkor magától átviszi az adatait.",
+    ],
+    values: [
+      "Beírhatok értékeket az orvosi leletemből?",
+      "Igen. A csontvázon beállítja, amit tud – például a gerincferdülés Cobb-szögét, a háti kifózis és az ágyéki lordózis szögét, a medence ferdeségét vagy a lábhossz-különbséget, igény szerint azzal együtt, hogy anatómiai vagy funkcionális. Ez dátummal ellátott bejegyzésként mentődik. Az alkalmazás semmit sem mér és nem értékel.",
+    ],
+    share: [
+      "Hogyan adhatom át az adataimat a gyógytornásznak vagy az orvosnak?",
+      "A {entries} menüpontban nyisson meg egy bejegyzést, és készítse el belőle az {sheet} PDF-et, amelyet megoszthat vagy kinyomtathat. Csak azt tartalmazza, amit Ön írt be – nem lelet, hanem a beszélgetés alapja.",
+    ],
+    child: [
+      "Használhatom az alkalmazást a gyermekem számára?",
+      "Igen. Egy alkalmazásban több személy is létrehozható, mindegyik saját bejegyzésekkel. A használatért a szülők felelnek. Gyermekek és fiatalok csak orvossal vagy gyógytornásszal egyeztetve végezzenek gyakorlatokat.",
+    ],
+    devices: [
+      "Milyen készülékeken fut a Posturo?",
+      "iPhone-on és iPaden, iOS 15 vagy újabb rendszerrel. Androidos változat készül. Az alkalmazásnak nincs szüksége internetkapcsolatra; csak a vásárlás és a visszaállítás megy az áruházon keresztül.",
+    ],
+    gestures: [
+      "Hogyan kezelem a 3D-modellt?",
+      "Egy ujjal húzva forgatja a modellt. Két ujjal nagyít, kicsinyít és mozgatja a nézetet. Dupla koppintással közel ugrik egy ponthoz, újabb dupla koppintással vissza. Egy koppintás kiválaszt egy csontot, izmot vagy más részt. Első megnyitáskor az alkalmazás röviden megmutatja ezeket a mozdulatokat, később bármikor a kép jobb felső sarkában lévő „?” gombbal.",
+    ],
+    deleteA: "Az alkalmazással együtt törlődnek a készülékről. Csak egy biztonsági mentésből ({settings} › {backup}) vagy a teljes készülék mentéséből, például iCloudból kaphatja vissza őket. Ezért törlés előtt készítsen biztonsági mentést.",
+    restoreA: "Nyissa meg a {settings} menüt (fogaskerék), és koppintson a {restore} lehetőségre. A vásárlás ahhoz az Apple ID-hez kötődik, amellyel vásárolt, Androidon a Google-fiókjához.",
+  },
+  hr: {
+    langLabel: "Jezik",
+    avail: "Za iPhone i iPad · uskoro u App Storeu",
+    featTitle: "Što Posturo može",
+    feats: [
+      ["3D model","Okrećite i povećavajte kostur, mišiće i kralježnicu te dodirnite pojedine dijelove."],
+      ["Razumjeti poremećaje držanja","Osam poremećaja, od skolioze do O-nogu – s objašnjenjem, mogućim uzrocima i uključenim mišićima."],
+      ["Bilježiti vlastite vrijednosti","Postavite na kosturu vrijednosti iz svog nalaza i spremite ih kao zapis s datumom."],
+      ["Sažetak kao PDF","Vaši podaci pregledno na jednom listu – za fizioterapeuta ili liječnika."],
+      ["Vježbe","Kao animacija na modelu, uz vlastite vježbe iz fizioterapije i plan s podsjetnicima."],
+      ["Podaci ostaju kod vas","Bez računa, bez poslužitelja, bez praćenja. Sve ostaje na vašem uređaju."],
+    ],
+    founderQuote: "Želim stručno znanje o držanju tijela unijeti u svakodnevicu: razumljivo pokazati gdje su ograničenja i koje mogućnosti postoje da se s njima nosi – zajedno s liječnikom ili fizioterapeutom.",
+    groups: {"kauf":"Kupnja i cijena","bedienung":"Upravljanje","daten":"Podaci i sigurnosna kopija","steckbrief":"Zapisi i sažetak","gesundheit":"Zdravlje i sadržaj","geraete":"Uređaji i jezici"},
+    cost: [
+      "Koliko Posturo košta?",
+      "Preuzimanje je besplatno. Bez kupnje možete koristiti 3D model, sve poremećaje držanja, detaljnu kralježnicu i prve vježbe u svakom području. Puna verzija jednokratna je kupnja bez pretplate. Otključava vlastite zapise, usporedbu, sažetak kao PDF, sve i vlastite vježbe, plan vježbi i više osoba. Košta 9,99 €. U zemljama s drugom valutom App Store preračunava cijenu i prikazuje je prije kupnje.",
+    ],
+    update: [
+      "Gubim li podatke pri ažuriranju?",
+      "Ne. Ažuriranje iz App Storea zamjenjuje samo aplikaciju; zapisi, osobe, vježbe i puna verzija ostaju. Ako ažuriranje promijeni način spremanja, aplikacija pri prvom pokretanju sama prenosi vaše podatke.",
+    ],
+    values: [
+      "Mogu li unijeti vrijednosti iz svog nalaza?",
+      "Da. Na kosturu postavljate ono što znate – primjerice Cobbov kut skolioze, kutove torakalne kifoze i lumbalne lordoze, nagnutost zdjelice ili razliku u duljini nogu, po želji s napomenom je li anatomska ili funkcionalna. To se sprema kao zapis s datumom. Aplikacija ništa ne mjeri i ne procjenjuje.",
+    ],
+    share: [
+      "Kako da svoje podatke dam fizioterapeutu ili liječniku?",
+      "Pod {entries} otvorite zapis i iz njega izradite {sheet} kao PDF, koji možete podijeliti ili ispisati. Sadrži samo ono što ste sami unijeli – nije nalaz, nego osnova za razgovor.",
+    ],
+    child: [
+      "Mogu li aplikaciju koristiti za svoje dijete?",
+      "Da. U jednoj aplikaciji može se stvoriti više osoba, svaka s vlastitim zapisima. Za korištenje su odgovorni roditelji. Djeca i mladi trebali bi vježbati tek nakon savjetovanja s liječnikom ili fizioterapeutom.",
+    ],
+    devices: [
+      "Na kojim uređajima radi Posturo?",
+      "Na iPhoneu i iPadu sa sustavom iOS 15 ili novijim. Verzija za Android je u pripremi. Aplikaciji nije potrebna internetska veza; samo kupnja i vraćanje idu preko trgovine.",
+    ],
+    gestures: [
+      "Kako upravljam 3D modelom?",
+      "Povlačenjem jednim prstom okrećete model. S dva prsta povećavate, smanjujete i pomičete prikaz. Dvostruki dodir približava mjesto, ponovni dvostruki dodir vraća natrag. Jedan dodir odabire kost, mišić ili drugi dio. Pri prvom otvaranju aplikacija kratko pokazuje te pokrete, a poslije u bilo kojem trenutku preko „?“ gore desno na slici.",
+    ],
+    deleteA: "Brišu se s uređaja zajedno s aplikacijom. Vratiti ih možete samo iz datoteke sigurnosne kopije ({settings} › {backup}) ili iz sigurnosne kopije cijelog uređaja, primjerice putem iClouda. Zato prije brisanja napravite sigurnosnu kopiju.",
+    restoreA: "Otvorite {settings} (zupčanik) i dodirnite {restore}. Kupnja je vezana uz Apple ID s kojim ste kupili, na Androidu uz vaš Google račun.",
+  },
+  id: {
+    langLabel: "Bahasa",
+    avail: "Untuk iPhone dan iPad · segera hadir di App Store",
+    featTitle: "Yang bisa dilakukan Posturo",
+    feats: [
+      ["Model 3D","Putar dan perbesar kerangka, otot, dan tulang belakang, lalu ketuk bagian tertentu."],
+      ["Memahami gangguan postur","Delapan gangguan dari skoliosis hingga kaki O – dengan penjelasan, kemungkinan penyebab, dan otot yang terlibat."],
+      ["Mencatat nilai sendiri","Atur nilai dari hasil pemeriksaan Anda pada kerangka dan simpan sebagai entri bertanggal."],
+      ["Ringkasan sebagai PDF","Informasi Anda tertata rapi dalam satu halaman – untuk diberikan kepada fisioterapis atau dokter."],
+      ["Latihan","Sebagai animasi pada model, ditambah latihan Anda sendiri dari fisioterapi dan jadwal dengan pengingat."],
+      ["Data tetap pada Anda","Tanpa akun, tanpa server, tanpa pelacakan. Semuanya tetap di perangkat Anda."],
+    ],
+    founderQuote: "Saya ingin membawa pengetahuan ahli tentang postur ke dalam kehidupan sehari-hari: membuatnya mudah dipahami di mana keterbatasannya dan apa saja kemungkinan untuk mengatasinya – bersama dokter atau fisioterapis Anda.",
+    groups: {"kauf":"Pembelian dan harga","bedienung":"Penggunaan","daten":"Data dan cadangan","steckbrief":"Entri dan ringkasan","gesundheit":"Kesehatan dan konten","geraete":"Perangkat dan bahasa"},
+    cost: [
+      "Berapa harga Posturo?",
+      "Unduhannya gratis. Tanpa pembelian Anda dapat memakai model 3D, semua gangguan postur, tulang belakang secara rinci, dan latihan pertama di setiap area. Versi lengkap adalah pembelian sekali tanpa langganan. Versi ini membuka entri sendiri, perbandingan, ringkasan sebagai PDF, semua latihan dan latihan sendiri, jadwal latihan, dan beberapa orang. Harganya €9,99. Di negara dengan mata uang lain, App Store mengonversi harga dan menampilkannya sebelum Anda membeli.",
+    ],
+    update: [
+      "Apakah data saya hilang saat pembaruan?",
+      "Tidak. Pembaruan dari App Store hanya mengganti aplikasinya; entri, orang, latihan, dan versi lengkap tetap ada. Jika pembaruan mengubah cara penyimpanan, aplikasi memindahkan data Anda sendiri saat pertama kali dibuka.",
+    ],
+    values: [
+      "Bisakah saya memasukkan nilai dari hasil pemeriksaan saya?",
+      "Bisa. Pada kerangka Anda mengatur apa yang Anda ketahui – misalnya sudut Cobb skoliosis, sudut kifosis toraks dan lordosis lumbal, kemiringan panggul, atau perbedaan panjang kaki, bila ingin dengan keterangan apakah anatomis atau fungsional. Semua itu disimpan sebagai entri bertanggal. Aplikasi tidak mengukur atau menilai apa pun.",
+    ],
+    share: [
+      "Bagaimana cara memberikan informasi saya kepada fisioterapis atau dokter?",
+      "Di {entries}, buka sebuah entri dan buat {sheet} sebagai PDF, yang dapat Anda bagikan atau cetak. Isinya hanya apa yang Anda masukkan sendiri – bukan hasil pemeriksaan medis, melainkan dasar untuk berdiskusi.",
+    ],
+    child: [
+      "Bisakah saya memakai aplikasi ini untuk anak saya?",
+      "Bisa. Dalam satu aplikasi dapat dibuat beberapa orang, masing-masing dengan entrinya sendiri. Orang tua bertanggung jawab atas penggunaannya. Anak-anak dan remaja sebaiknya melakukan latihan hanya setelah berkonsultasi dengan dokter atau fisioterapis.",
+    ],
+    devices: [
+      "Di perangkat apa Posturo berjalan?",
+      "Di iPhone dan iPad dengan iOS 15 atau lebih baru. Versi Android sedang disiapkan. Aplikasi tidak memerlukan koneksi internet; hanya pembelian dan pemulihan yang melalui toko aplikasi.",
+    ],
+    gestures: [
+      "Bagaimana cara menggunakan model 3D?",
+      "Geser dengan satu jari untuk memutar model. Dengan dua jari Anda memperbesar, memperkecil, dan menggeser tampilan. Ketuk dua kali untuk mendekat ke suatu titik, ketuk dua kali lagi untuk kembali. Satu ketukan memilih tulang, otot, atau bagian lain. Saat pertama kali dibuka, aplikasi menampilkan gerakan ini sebentar, selanjutnya kapan saja lewat “?” di kanan atas gambar.",
+    ],
+    deleteA: "Data ikut terhapus dari perangkat bersama aplikasi. Anda hanya dapat memulihkannya dari file cadangan ({settings} › {backup}) atau dari cadangan seluruh perangkat, misalnya melalui iCloud. Karena itu, buat cadangan sebelum menghapus aplikasi.",
+    restoreA: "Buka {settings} (ikon roda gigi) lalu ketuk {restore}. Pembelian terhubung ke Apple ID yang Anda gunakan saat membeli, di Android ke akun Google Anda.",
+  },
+  fa: {
+    langLabel: "زبان",
+    avail: "برای iPhone و iPad · به‌زودی در App Store",
+    featTitle: "Posturo چه می‌کند",
+    feats: [
+      ["مدل سه‌بعدی","اسکلت، عضلات و ستون فقرات را بچرخانید، بزرگ کنید و روی بخش‌ها ضربه بزنید."],
+      ["شناخت ناهنجاری‌های قامتی","هشت ناهنجاری از اسکولیوز تا پای پرانتزی – با توضیح، علت‌های احتمالی و عضلات درگیر."],
+      ["ثبت مقادیر خودتان","مقادیر گزارش پزشکی‌تان را روی اسکلت تنظیم کنید و به‌صورت ثبتی تاریخ‌دار ذخیره کنید."],
+      ["خلاصه به‌صورت PDF","اطلاعات شما مرتب در یک برگه – برای دادن به فیزیوتراپ یا پزشک."],
+      ["تمرین‌ها","به‌صورت انیمیشن روی مدل، به‌علاوهٔ تمرین‌های خودتان از فیزیوتراپی و برنامه‌ای با یادآور."],
+      ["داده‌ها نزد شما می‌مانند","بدون حساب، بدون سرور، بدون ردیابی. همه‌چیز روی دستگاه شما می‌ماند."],
+    ],
+    founderQuote: "می‌خواهم دانش تخصصی دربارهٔ قامت را به زندگی روزمره بیاورم: روشن کنم محدودیت‌ها کجاست و چه راه‌هایی برای رسیدگی به آن‌ها وجود دارد – همراه با پزشک یا فیزیوتراپ.",
+    groups: {"kauf":"خرید و قیمت","bedienung":"کار با اپ","daten":"داده‌ها و پشتیبان","steckbrief":"ثبت‌ها و خلاصه","gesundheit":"سلامت و محتوا","geraete":"دستگاه‌ها و زبان‌ها"},
+    cost: [
+      "Posturo چقدر هزینه دارد؟",
+      "دانلود رایگان است. بدون خرید می‌توانید از مدل سه‌بعدی، همهٔ ناهنجاری‌های قامتی، ستون فقرات با جزئیات و نخستین تمرین‌های هر ناحیه استفاده کنید. نسخهٔ کامل یک خرید یک‌باره و بدون اشتراک است. ثبت‌های خودتان، مقایسه، خلاصه به‌صورت PDF، همهٔ تمرین‌ها و تمرین‌های خودتان، برنامهٔ تمرین و چند نفر را باز می‌کند. قیمت آن 9.99 یورو است. در کشورهایی با واحد پول دیگر، App Store قیمت را تبدیل می‌کند و پیش از خرید نشان می‌دهد.",
+    ],
+    update: [
+      "آیا با به‌روزرسانی داده‌هایم از بین می‌روند؟",
+      "خیر. به‌روزرسانی از App Store فقط خود اپ را جایگزین می‌کند؛ ثبت‌ها، افراد، تمرین‌ها و نسخهٔ کامل حفظ می‌شوند. اگر به‌روزرسانی شیوهٔ ذخیره‌سازی را تغییر دهد، اپ در نخستین اجرا داده‌های شما را خودش منتقل می‌کند.",
+    ],
+    values: [
+      "آیا می‌توانم مقادیر گزارش پزشکی‌ام را وارد کنم؟",
+      "بله. روی اسکلت آنچه را می‌دانید تنظیم می‌کنید – مثلاً زاویهٔ کاب در اسکولیوز، زاویه‌های کیفوز پشتی و لوردوز کمری، کجی لگن یا اختلاف طول پاها، در صورت تمایل با ذکر اینکه آناتومیک است یا عملکردی. این به‌صورت ثبتی تاریخ‌دار ذخیره می‌شود. اپ هیچ چیزی را اندازه نمی‌گیرد یا ارزیابی نمی‌کند.",
+    ],
+    share: [
+      "چطور اطلاعاتم را به فیزیوتراپ یا پزشک بدهم؟",
+      "در {entries} یک ثبت را باز کنید و از آن {sheet} را به‌صورت PDF بسازید که می‌توانید هم‌رسانی یا چاپ کنید. فقط شامل چیزهایی است که خودتان وارد کرده‌اید – گزارش پزشکی نیست، بلکه پایه‌ای برای گفت‌وگو است.",
+    ],
+    child: [
+      "آیا می‌توانم از اپ برای فرزندم استفاده کنم؟",
+      "بله. در یک اپ می‌توان چند نفر تعریف کرد، هرکدام با ثبت‌های خودش. مسئولیت استفاده با والدین است. کودکان و نوجوانان بهتر است فقط پس از مشورت با پزشک یا فیزیوتراپ تمرین کنند.",
+    ],
+    devices: [
+      "Posturo روی چه دستگاه‌هایی کار می‌کند؟",
+      "روی iPhone و iPad با iOS 15 یا جدیدتر. نسخهٔ Android در دست آماده‌سازی است. اپ به اینترنت نیاز ندارد؛ فقط خرید و بازیابی از طریق فروشگاه انجام می‌شود.",
+    ],
+    gestures: [
+      "چطور با مدل سه‌بعدی کار کنم؟",
+      "با یک انگشت بکشید تا مدل بچرخد. با دو انگشت بزرگ‌نمایی، کوچک‌نمایی و جابه‌جایی تصویر را انجام می‌دهید. دو ضربه به نقطه‌ای نزدیک می‌شود و دو ضربهٔ دوباره برمی‌گرداند. یک ضربه استخوان، عضله یا بخش دیگری را انتخاب می‌کند. بار اول اپ این حرکت‌ها را کوتاه نشان می‌دهد و بعد هر زمان از طریق «?» بالا سمت راست تصویر.",
+    ],
+    deleteA: "همراه با اپ از دستگاه حذف می‌شوند. فقط از یک فایل پشتیبان ({settings} › {backup}) یا از پشتیبان کل دستگاه، مثلاً از طریق iCloud، می‌توانید آن‌ها را برگردانید. پس پیش از حذف، پشتیبان بگیرید.",
+    restoreA: "{settings} (چرخ‌دنده) را باز کنید و روی {restore} ضربه بزنید. خرید به Apple ID ای که با آن خریده‌اید و در Android به حساب Google شما وابسته است.",
+  },
+  vi: {
+    langLabel: "Ngôn ngữ",
+    avail: "Dành cho iPhone và iPad · sắp có trên App Store",
+    featTitle: "Posturo làm được gì",
+    feats: [
+      ["Mô hình 3D","Xoay, phóng to bộ xương, cơ bắp và cột sống, chạm vào từng bộ phận."],
+      ["Hiểu các sai lệch tư thế","Tám sai lệch từ vẹo cột sống đến chân vòng kiềng – kèm giải thích, nguyên nhân có thể và các cơ liên quan."],
+      ["Ghi lại giá trị của riêng bạn","Đặt các giá trị từ kết quả khám của bạn trên bộ xương và lưu thành bản ghi có ngày."],
+      ["Bản tóm tắt dạng PDF","Thông tin của bạn gọn gàng trên một trang – để đưa cho chuyên viên vật lý trị liệu hoặc bác sĩ."],
+      ["Bài tập","Hoạt ảnh trên mô hình, cùng bài tập riêng từ vật lý trị liệu và lịch tập có lời nhắc."],
+      ["Dữ liệu ở lại với bạn","Không tài khoản, không máy chủ, không theo dõi. Mọi thứ ở lại trên thiết bị của bạn."],
+    ],
+    founderQuote: "Tôi muốn đưa kiến thức chuyên môn về tư thế vào cuộc sống hằng ngày: giúp dễ hiểu những hạn chế nằm ở đâu và có những cách nào để xử lý chúng – cùng với bác sĩ hoặc chuyên viên vật lý trị liệu.",
+    groups: {"kauf":"Mua và giá","bedienung":"Cách sử dụng","daten":"Dữ liệu và sao lưu","steckbrief":"Bản ghi và bản tóm tắt","gesundheit":"Sức khỏe và nội dung","geraete":"Thiết bị và ngôn ngữ"},
+    cost: [
+      "Posturo giá bao nhiêu?",
+      "Tải về miễn phí. Không cần mua, bạn vẫn dùng được mô hình 3D, mọi sai lệch tư thế, cột sống chi tiết và các bài tập đầu tiên của mỗi vùng. Phiên bản đầy đủ là giao dịch mua một lần, không đăng ký định kỳ. Phiên bản này mở khóa bản ghi riêng, phần so sánh, bản tóm tắt dạng PDF, tất cả bài tập và bài tập riêng, lịch tập và nhiều người. Giá 9,99 €. Ở các nước dùng tiền tệ khác, App Store quy đổi giá và hiển thị trước khi bạn mua.",
+    ],
+    update: [
+      "Dữ liệu có bị mất khi cập nhật không?",
+      "Không. Bản cập nhật từ App Store chỉ thay thế ứng dụng; bản ghi, người, bài tập và phiên bản đầy đủ vẫn được giữ. Nếu bản cập nhật thay đổi cách lưu trữ, ứng dụng tự chuyển dữ liệu của bạn trong lần mở đầu tiên.",
+    ],
+    values: [
+      "Tôi có thể nhập giá trị từ kết quả khám của mình không?",
+      "Có. Trên bộ xương, bạn đặt những gì bạn biết – ví dụ góc Cobb của vẹo cột sống, góc gù ngực và ưỡn thắt lưng, độ nghiêng khung chậu hoặc chênh lệch chiều dài chân, nếu muốn kèm ghi chú là do giải phẫu hay chức năng. Tất cả được lưu thành bản ghi có ngày. Ứng dụng không đo lường hay đánh giá gì.",
+    ],
+    share: [
+      "Làm sao để đưa thông tin cho chuyên viên vật lý trị liệu hoặc bác sĩ?",
+      "Trong {entries}, mở một bản ghi và tạo {sheet} dạng PDF để chia sẻ hoặc in. Bản này chỉ chứa những gì bạn tự nhập – không phải kết quả chẩn đoán mà là cơ sở cho cuộc trao đổi.",
+    ],
+    child: [
+      "Tôi có thể dùng ứng dụng cho con mình không?",
+      "Có. Trong một ứng dụng có thể tạo nhiều người, mỗi người có bản ghi riêng. Cha mẹ chịu trách nhiệm về việc sử dụng. Trẻ em và thanh thiếu niên chỉ nên tập sau khi đã trao đổi với bác sĩ hoặc chuyên viên vật lý trị liệu.",
+    ],
+    devices: [
+      "Posturo chạy trên thiết bị nào?",
+      "Trên iPhone và iPad chạy iOS 15 trở lên. Phiên bản Android đang được chuẩn bị. Ứng dụng không cần kết nối internet; chỉ việc mua và khôi phục đi qua cửa hàng.",
+    ],
+    gestures: [
+      "Tôi điều khiển mô hình 3D thế nào?",
+      "Vuốt bằng một ngón tay để xoay mô hình. Dùng hai ngón tay để phóng to, thu nhỏ và di chuyển khung nhìn. Chạm hai lần để phóng sát vào một điểm, chạm hai lần nữa để trở lại. Chạm một lần để chọn xương, cơ hoặc bộ phận khác. Lần đầu mở, ứng dụng hiển thị ngắn các thao tác này, sau đó bất cứ lúc nào qua nút “?” ở góc trên bên phải hình.",
+    ],
+    deleteA: "Dữ liệu bị xóa khỏi thiết bị cùng với ứng dụng. Bạn chỉ có thể lấy lại từ tệp sao lưu ({settings} › {backup}) hoặc từ bản sao lưu toàn bộ thiết bị, ví dụ qua iCloud. Vì vậy hãy sao lưu trước khi xóa ứng dụng.",
+    restoreA: "Mở {settings} (bánh răng) và chạm {restore}. Giao dịch mua gắn với Apple ID bạn đã dùng để mua, trên Android là tài khoản Google của bạn.",
+  },
+  sq: {
+    langLabel: "Gjuha",
+    avail: "Për iPhone dhe iPad · së shpejti në App Store",
+    featTitle: "Çfarë bën Posturo",
+    feats: [
+      ["Model 3D","Rrotulloni dhe zmadhoni skeletin, muskujt dhe shtyllën kurrizore dhe prekni pjesë të veçanta."],
+      ["Kuptoni devijimet e qëndrimit","Tetë devijime nga skolioza te këmbët në formë O – me shpjegim, shkaqe të mundshme dhe muskujt e përfshirë."],
+      ["Shënoni vlerat tuaja","Vendosni në skelet vlerat nga raporti juaj mjekësor dhe ruajini si regjistrim me datë."],
+      ["Fleta si PDF","Të dhënat tuaja qartë në një faqe – për t’ia dhënë fizioterapeutit ose mjekut."],
+      ["Ushtrime","Si animacion në model, plus ushtrimet tuaja nga fizioterapia dhe një plan me kujtesa."],
+      ["Të dhënat mbeten te ju","Pa llogari, pa server, pa gjurmim. Gjithçka mbetet në pajisjen tuaj."],
+    ],
+    founderQuote: "Dua ta sjell njohurinë profesionale për qëndrimin e trupit në jetën e përditshme: ta bëj të kuptueshme ku janë kufizimet dhe çfarë mundësish ka për t’i trajtuar – bashkë me mjekun ose fizioterapeutin.",
+    groups: {"kauf":"Blerja dhe çmimi","bedienung":"Përdorimi","daten":"Të dhënat dhe kopja rezervë","steckbrief":"Regjistrimet dhe fleta","gesundheit":"Shëndeti dhe përmbajtja","geraete":"Pajisjet dhe gjuhët"},
+    cost: [
+      "Sa kushton Posturo?",
+      "Shkarkimi është falas. Pa blerje mund të përdorni modelin 3D, të gjitha devijimet e qëndrimit, shtyllën kurrizore në detaje dhe ushtrimet e para në çdo zonë. Versioni i plotë është blerje e njëhershme pa abonim. Ai zhbllokon regjistrimet tuaja, krahasimin, fletën si PDF, të gjitha ushtrimet dhe ato tuajat, planin e ushtrimeve dhe disa persona. Kushton 9,99 €. Në vendet me monedhë tjetër, App Store e konverton çmimin dhe jua tregon para blerjes.",
+    ],
+    update: [
+      "A humbas të dhënat me një përditësim?",
+      "Jo. Një përditësim nga App Store zëvendëson vetëm aplikacionin; regjistrimet, personat, ushtrimet dhe versioni i plotë ruhen. Nëse një përditësim ndryshon mënyrën e ruajtjes, aplikacioni i kalon vetë të dhënat tuaja në nisjen e parë.",
+    ],
+    values: [
+      "A mund të fus vlera nga raporti im mjekësor?",
+      "Po. Në skelet vendosni atë që dini – për shembull këndin Cobb të një skolioze, këndet e kifozës torakale dhe lordozës lumbare, një pjerrësi të legenit ose një ndryshim në gjatësinë e këmbëve, sipas dëshirës me shënimin nëse është anatomik apo funksional. Ruhet si regjistrim me datë. Aplikacioni nuk mat dhe nuk vlerëson asgjë.",
+    ],
+    share: [
+      "Si t’ia jap të dhënat fizioterapeutit ose mjekut?",
+      "Te {entries} hapni një regjistrim dhe krijoni prej tij {sheet} si PDF, të cilën mund ta ndani ose ta printoni. Përmban vetëm atë që keni futur vetë – nuk është diagnozë, por bazë për bisedën.",
+    ],
+    child: [
+      "A mund ta përdor aplikacionin për fëmijën tim?",
+      "Po. Në një aplikacion mund të krijohen disa persona, secili me regjistrimet e veta. Përgjegjësia për përdorimin u takon prindërve. Fëmijët dhe adoleshentët duhet të bëjnë ushtrime vetëm pasi të jenë konsultuar me mjekun ose fizioterapeutin.",
+    ],
+    devices: [
+      "Në cilat pajisje funksionon Posturo?",
+      "Në iPhone dhe iPad me iOS 15 ose më të ri. Një version për Android është në përgatitje. Aplikacioni nuk ka nevojë për internet; vetëm blerja dhe rikthimi kalojnë përmes dyqanit.",
+    ],
+    gestures: [
+      "Si e përdor modelin 3D?",
+      "Rrëshqitni me një gisht për ta rrotulluar modelin. Me dy gishta zmadhoni, zvogëloni dhe zhvendosni pamjen. Prekja e dyfishtë ju afron te një pikë, një prekje e dyfishtë tjetër ju kthen. Një prekje zgjedh një kockë, një muskul ose një pjesë tjetër. Herën e parë aplikacioni i tregon shkurt këto gjeste, më pas kurdo nëpërmjet „?“ lart djathtas në pamje.",
+    ],
+    deleteA: "Ato fshihen nga pajisja bashkë me aplikacionin. Mund t’i ktheni vetëm nga një skedar kopjeje rezervë ({settings} › {backup}) ose nga kopja rezervë e gjithë pajisjes, për shembull përmes iCloud. Prandaj bëni një kopje rezervë para fshirjes.",
+    restoreA: "Hapni {settings} (ingranazhi) dhe prekni {restore}. Blerja lidhet me Apple ID-në me të cilën keni blerë, në Android me llogarinë tuaj Google.",
+  },
 };
 
 // Die acht bisherigen deutschen Fragen aus support.html, in der Reihenfolge von faq in
@@ -386,7 +1061,7 @@ const DE_FAQ = [
   ['Ersetzt die App einen Arztbesuch?', 'Nein. Posturo ist eine Lern- und Visualisierungs-App, kein Medizinprodukt. Sie misst nichts, stellt keine Diagnose und ersetzt keine Untersuchung, Beratung oder Therapie durch qualifiziertes Fachpersonal. Bei Beschwerden wende dich bitte an eine Ärztin, einen Arzt oder eine andere qualifizierte Fachperson.'],
   ['Ich habe die Vollversion auf einem anderen Gerät gekauft. Wie bekomme ich sie zurück?', ''],
   ['Woher stammen die Inhalte?', 'Die Beschreibungen der Fehlhaltungen wurden auf Basis öffentlich zugänglicher Fachquellen zusammengestellt, darunter das MSD Manual, das Patientenportal orthinform der Deutschen Gesellschaft für Orthopädie und Unfallchirurgie, Universitätskliniken sowie das Gesundheitsportal der AOK. Die vollständige Quellenliste findest du in der App unter {settings} › {legal} › {licenses}.'],
-  ['In welchen Sprachen gibt es die App?', 'In 14 Sprachen: Deutsch, Englisch, Spanisch, Russisch, Portugiesisch, Polnisch, Französisch, Chinesisch, Japanisch, Italienisch, Türkisch, Koreanisch, Hindi und Arabisch. Umstellen lässt sie sich jederzeit über das Zahnrad.'],
+  ['In welchen Sprachen gibt es die App?', 'In 29 Sprachen: Deutsch, Englisch, Spanisch, Russisch, Portugiesisch, Polnisch, Französisch, Chinesisch, Japanisch, Italienisch, Türkisch, Koreanisch, Hindi, Arabisch, Ukrainisch, Niederländisch, Schwedisch, Rumänisch, Griechisch, Dänisch, Norwegisch, Finnisch, Tschechisch, Ungarisch, Kroatisch, Indonesisch, Persisch, Vietnamesisch und Albanisch. Umstellen lässt sie sich jederzeit über das Zahnrad.'],
 ];
 
 // Kacheln als HTML; `esc` und `fill` kommen von der aufrufenden Seite.
