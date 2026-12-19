@@ -43,6 +43,14 @@ python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/reso
    unter dem Einleitungssatz der Link „Posturo im App Store“ (in der jeweiligen Sprache).
    (Erledigt; seit 18.12.2026 auf allen 29 Startseiten.)
 
+## Store-Abzeichen
+
+Seit 19.12.2026 stehen unter dem Einleitungssatz statt des Textlinks die offiziellen Abzeichen
+„Laden im App Store“ und „Jetzt bei Google Play“ in der Sprache der Seite (`storeLink` in
+`sprachen.js`, Dateien in `img/badges/`, Herkunft in `img/badges/LIESMICH.md`). Sie liegen auf
+der Website selbst, nichts wird von Apple oder Google nachgeladen. Eine neue Sprache braucht
+`appstore-<code>.svg`, `googleplay-<code>.svg` und eine Zeile in `PLAY_TEXT`.
+
 ## Ein neues Profil (z. B. YouTube)
 
 In `sprachen.js` unter `PROFILE` ergänzen **und** in der Datenschutzerklärung (Teil 4 in
@@ -57,7 +65,7 @@ vi, sq. Von rechts nach links: `RTL` in `sprachen.js` (ar, fa). Anrede und Begri
 Frage „Welche Sprachen?“ (`faq[7]` in `startseiten-texte.js`, Deutsch in `DE_FAQ`) - bei einer
 neuen Sprache dort nachziehen.
 
-**Eine neue Sprache:** Zeile in `LANGS`, `OG_LOCALE`, `STORE_TEXT` (`sprachen.js`); Block in
+**Eine neue Sprache:** Zeile in `LANGS`, `OG_LOCALE`, `STORE_TEXT`, `PLAY_TEXT` (`sprachen.js`), zwei Abzeichen in `img/badges/`; Block in
 `startseiten-texte.js` und `T` in `startseiten-aufbau.js`; Zeile in `S` (`rechtstexte-bauen.js`);
 Anführungszeichen in `quote` (`startseiten-bauen.js`); Sprache in `LANGS` von `bilder-bauen.py`
 (ohne Store-Bilder in `ERSATZ`, wie fa und sq mit den englischen). In der App `FAQ_LANGS`
