@@ -95,7 +95,7 @@ ${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.m
   <section class="hero">
     <h1>${esc(x.h1)}</h1>
     <p class="lead">${esc(x.lead)}</p>
-    ${APP_STORE_LIVE ? storeLink(code) : `<p class="avail">${esc(x.avail)}</p>`}
+    ${APP_STORE_LIVE ? storeLink(code, 1) : `<p class="avail">${esc(x.avail)}</p>`}
   </section>
 
   ${bilderleiste(code, 1, t)}

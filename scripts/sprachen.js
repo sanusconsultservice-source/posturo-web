@@ -3,6 +3,9 @@
 // darum keine eigenen Store-Bilder - ihre Bilderleiste zeigt die englischen (bilder-bauen.py).
 // Eine Liste fuer alle Seiten: Startseiten, Rechtstexte und die Sprachwahl im Kopf.
 // Deutsch liegt im Wurzelordner (index.html), alle anderen in einem eigenen Ordner.
+const fs = require('fs');
+const path = require('path');
+
 const LANGS = [
   ['de', '🇩🇪', 'Deutsch'],
   ['en', '🇬🇧', 'English'],
@@ -95,9 +98,13 @@ const OG_LOCALE = {
   cs: 'cs_CZ', hu: 'hu_HU', hr: 'hr_HR', id: 'id_ID', fa: 'fa_IR', vi: 'vi_VN', sq: 'sq_AL',
 };
 
-// Text des Store-Links. Bewusst ein Textlink und nicht das Apple-Abzeichen: Das Abzeichen darf
-// nur in der Originalgrafik von Apple stehen, nachgebaut waere es ein Verstoss gegen Apples
-// Markenregeln. Wer es will, legt die Grafiken aus Apples Marketing-Seite unter img/ ab.
+// Store-Abzeichen (seit 19.12.2026, Wunsch von Jan): App Store und Google Play nebeneinander,
+// je Sprache die Originalgrafik von Apple bzw. Google aus img/badges/ (nachgebaut waere ein
+// Abzeichen ein Verstoss gegen die Markenregeln beider). Herkunft und Zuordnung in
+// img/badges/LIESMICH.md. Die Grafiken liegen hier und werden nicht von Apple oder Google
+// nachgeladen, sonst ginge bei jedem Besuch die IP-Adresse dorthin. Die Texte unten sind der
+// Alternativtext der Bilder.
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=de.sanusconsult.posturo';
 const STORE_TEXT = {
   de: 'Posturo im App Store', en: 'Posturo on the App Store', es: 'Posturo en el App Store',
   ru: 'Posturo в App Store', pt: 'Posturo na App Store', pl: 'Posturo w App Store',
@@ -109,6 +116,19 @@ const STORE_TEXT = {
   nb: 'Posturo i App Store', fi: 'Posturo App Storessa', cs: 'Posturo v App Storu',
   hu: 'A Posturo az App Store-ban', hr: 'Posturo u App Storeu', id: 'Posturo di App Store',
   fa: 'Posturo در App Store', vi: 'Posturo trên App Store', sq: 'Posturo në App Store',
+};
+
+const PLAY_TEXT = {
+  de: 'Posturo bei Google Play', en: 'Posturo on Google Play', es: 'Posturo en Google Play',
+  ru: 'Posturo в Google Play', pt: 'Posturo no Google Play', pl: 'Posturo w Google Play',
+  fr: 'Posturo sur Google Play', zh: 'Google Play 上的 Posturo', ja: 'Google Play の Posturo',
+  it: 'Posturo su Google Play', tr: 'Google Play’de Posturo', ko: 'Google Play의 Posturo',
+  hi: 'Google Play पर Posturo', ar: 'Posturo على Google Play',
+  uk: 'Posturo в Google Play', nl: 'Posturo op Google Play', sv: 'Posturo på Google Play',
+  ro: 'Posturo pe Google Play', el: 'Το Posturo στο Google Play', da: 'Posturo på Google Play',
+  nb: 'Posturo på Google Play', fi: 'Posturo Google Playssa', cs: 'Posturo na Google Play',
+  hu: 'A Posturo a Google Playen', hr: 'Posturo na Google Playu', id: 'Posturo di Google Play',
+  fa: 'Posturo در Google Play', vi: 'Posturo trên Google Play', sq: 'Posturo në Google Play',
 };
 
 const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -158,10 +178,21 @@ const bilderleiste = (code, tiefe, t) => {
   return `<div class="screens" dir="ltr">\n    ${bilder}\n  </div>`;
 };
 
-const storeLink = (code) =>
-  APP_STORE_LIVE
-    ? `<p class="store"><a class="store-btn" href="${APP_STORE_URL}" rel="noopener">${STORE_TEXT[code]}</a></p>`
-    : '';
+// Breite aus der viewBox der Grafik, damit beim Laden nichts springt (Apple-Abzeichen sind je
+// Sprache verschieden breit). Hoehe 40 wie in Apples Vorgaben.
+const BADGE_H = 40;
+const badgeWidth = (datei) => {
+  const svg = fs.readFileSync(path.join(__dirname, '..', 'img', 'badges', datei), 'utf8');
+  const [, w, h] = svg.match(/viewBox="[\d.-]+ [\d.-]+ ([\d.]+) ([\d.]+)"/);
+  return Math.round((BADGE_H * Number(w)) / Number(h));
+};
+const badge = (hoch, url, datei, alt) =>
+  `<a href="${url}" rel="noopener"><img src="${hoch}img/badges/${datei}" alt="${escAttr(alt)}" width="${badgeWidth(datei)}" height="${BADGE_H}"></a>`;
+const storeLink = (code, tiefe = 0) => {
+  if (!APP_STORE_LIVE) return '';
+  const hoch = '../'.repeat(tiefe);
+  return `<p class="store">${badge(hoch, APP_STORE_URL, `appstore-${code}.svg`, STORE_TEXT[code])}${badge(hoch, PLAY_URL, `googleplay-${code}.svg`, PLAY_TEXT[code])}</p>`;
+};
 
 const profile = () =>
   `<span class="profiles">${PROFILE.map(([name, url]) => `<a href="${url}" rel="noopener">${name}</a>`).join('')}</span>`;
