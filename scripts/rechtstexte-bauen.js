@@ -20,6 +20,14 @@ const table = (name) => {
 const L = table('LEGAL_CONTENT');
 const T = table('TRANSLATIONS');
 
+// Die Lizenz der Vorlesestimmen steht in der App einmal für alle Sprachen in einer eigenen Datei und
+// kommt dort wie hier ans Ende der Lizenzen. Vor dem Auswerten fallen nur die Typangaben weg.
+const naturalVoiceLicence = vm.runInNewContext(
+  fs.readFileSync(path.join(path.dirname(appPath), 'natural-voice-licence.ts'), 'utf8')
+    .replace(/export const naturalVoiceLicence = \(language: string\): \{[^}]*\} =>/, 'const naturalVoiceLicence = (language) =>') +
+    '\nnaturalVoiceLicence;'
+);
+
 const { LANGS: LANG_LIST, RTL, startseite, sprachwahl, marke, kopf, profile } = require('./sprachen');
 const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, name]]));
 
@@ -93,8 +101,8 @@ for (const code of Object.keys(LANGS)) {
   const alternates = Object.keys(LANGS).map((c) => `<link rel="alternate" hreflang="${c}" href="${c}.html">`).join('\n');
   const toc = ORDER.map((p) => `<a href="#${p}">${esc(pageTitle(t, p))}</a>`).join('\n      ');
   const body = ORDER.map((p) => {
-    const secs = legal[p] || [];
-    if (!secs.length) throw new Error(`Abschnitt fehlt: ${code}/${p}`);
+    if (!(legal[p] || []).length) throw new Error(`Abschnitt fehlt: ${code}/${p}`);
+    const secs = p === 'lizenzen' ? [...legal[p], naturalVoiceLicence(code)] : legal[p];
     return `  <h2 id="${p}">${esc(pageTitle(t, p))}</h2>\n` +
       secs.map((x) => `  <h3>${esc(x.title)}</h3>\n  <p>${linkify(x.text, rtl)}</p>`).join('\n');
   }).join('\n\n');

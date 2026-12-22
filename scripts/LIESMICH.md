@@ -6,7 +6,7 @@ Alle Skripte laufen aus dem Ordner der Webseite. Die App liegt daneben als `../p
 | Skript | erzeugt | Quelle |
 |---|---|---|
 | `startseiten-bauen.js` | `<sprache>/index.html` (28 Sprachen neben Deutsch) | `startseiten-texte.js`, `startseiten-aufbau.js` + Beschriftungen der App |
-| `rechtstexte-bauen.js` | `recht/<sprache>.html` | `LEGAL_CONTENT` der App |
+| `rechtstexte-bauen.js` | `recht/<sprache>.html` | `LEGAL_CONTENT` der App, Lizenz der Vorlesestimmen aus `src/natural-voice-licence.ts` |
 | `gemeinsam-einsetzen.js` | Bausteine in `index.html`, `support.html`, `datenschutz.html`, `impressum.html` | `sprachen.js`, `startseiten-aufbau.js` |
 | `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder 1.6 (`store-bilder` bzw. Projektordner `store-1.6/bilder`) und `resources/icon.png` der App |
 
