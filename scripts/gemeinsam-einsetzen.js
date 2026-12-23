@@ -23,7 +23,7 @@ const t = T.de;
 
 const ROOT = path.resolve(__dirname, '..');
 const beschreibung = (html) => (html.match(/<meta name="description" content="([^"]*)">/) || [])[1] || '';
-const titel = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1] || 'Posturo';
+const titel = (html) => (html.match(/<title>([^<]*)<\/title>/) || [])[1] || 'Posmova';
 
 const SEITEN = [
   {
