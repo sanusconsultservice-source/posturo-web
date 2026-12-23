@@ -51,7 +51,7 @@ const startseite = (code, tiefe) => {
 // Sprachwahl im Kopf jeder Seite: ein kleiner Umschalter mit der aktuellen Sprache, der beim
 // Antippen die Liste aller Sprachen öffnet. Vorher standen alle vierzehn als Knöpfe über dem
 // Namen - am Rechner zwei Zeilen, am Handy drei, und das Erste, was man sah, war eine
-// Flaggenwand statt Posturo. <details> statt Skript: funktioniert ohne JavaScript und ist mit
+// Flaggenwand statt Posmova. <details> statt Skript: funktioniert ohne JavaScript und ist mit
 // Tastatur und Bildschirmleser bedienbar. `ziel(code)` liefert den Link, `label` den
 // Bildschirmleser-Namen ("Sprache" in der Seitensprache).
 const sprachwahl = (aktiv, ziel, label = 'Language') => {
@@ -63,10 +63,10 @@ const sprachwahl = (aktiv, ziel, label = 'Language') => {
   return `<details class="langs"><summary aria-label="${label}"><span class="flag">${flag}</span>${aktiv.toUpperCase()}</summary><div class="lang-menu">${links}</div></details>`;
 };
 
-// Name mit App-Symbol. Vorher nur „POSTURO“ als Schriftzug - das Symbol, das man vom
+// Name mit App-Symbol. Vorher nur „POSMOVA“ als Schriftzug - das Symbol, das man vom
 // Homescreen kennt, macht aus einer Textzeile eine Marke.
 const marke = (href, tiefe, tagline) =>
-  `<a class="brand" href="${href}"><img src="${'../'.repeat(tiefe)}img/icon-192.png" alt="" width="40" height="40"><span class="brand-text">POSTURO<span>${tagline}</span></span></a>`;
+  `<a class="brand" href="${href}"><img src="${'../'.repeat(tiefe)}img/icon-192.png" alt="" width="40" height="40"><span class="brand-text">POSMOVA<span>${tagline}</span></span></a>`;
 
 // --- Gemeinsame Bausteine aller Seiten -------------------------------------------------------
 // Die erzeugten Seiten holen sie aus den Bau-Skripten; die drei deutschen Seiten, die von Hand
@@ -85,8 +85,8 @@ const APP_STORE_URL = 'https://apps.apple.com/app/id6840151536';
 // Eigene Profile. Dieselben drei nennt die Datenschutzerklaerung (Teil 4); wer hier eines
 // ergaenzt (YouTube), muss es dort auch eintragen.
 const PROFILE = [
-  ['Instagram', 'https://www.instagram.com/posturoapp/'],
-  ['Facebook', 'https://www.facebook.com/posturoapp/'],
+  ['Instagram', 'https://www.instagram.com/posmovaapp/'],
+  ['Facebook', 'https://www.facebook.com/posmovaapp/'],
   ['TikTok', 'https://www.tiktok.com/@posturoapp'],
 ];
 
@@ -106,29 +106,29 @@ const OG_LOCALE = {
 // Alternativtext der Bilder.
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=de.sanusconsult.posturo';
 const STORE_TEXT = {
-  de: 'Posturo im App Store', en: 'Posturo on the App Store', es: 'Posturo en el App Store',
-  ru: 'Posturo в App Store', pt: 'Posturo na App Store', pl: 'Posturo w App Store',
-  fr: 'Posturo sur l’App Store', zh: 'App Store 上的 Posturo', ja: 'App Store の Posturo',
-  it: 'Posturo su App Store', tr: 'App Store’da Posturo', ko: 'App Store의 Posturo',
-  hi: 'App Store पर Posturo', ar: 'Posturo على App Store',
-  uk: 'Posturo в App Store', nl: 'Posturo in de App Store', sv: 'Posturo i App Store',
-  ro: 'Posturo în App Store', el: 'Το Posturo στο App Store', da: 'Posturo i App Store',
-  nb: 'Posturo i App Store', fi: 'Posturo App Storessa', cs: 'Posturo v App Storu',
-  hu: 'A Posturo az App Store-ban', hr: 'Posturo u App Storeu', id: 'Posturo di App Store',
-  fa: 'Posturo در App Store', vi: 'Posturo trên App Store', sq: 'Posturo në App Store',
+  de: 'Posmova im App Store', en: 'Posmova on the App Store', es: 'Posmova en el App Store',
+  ru: 'Posmova в App Store', pt: 'Posmova na App Store', pl: 'Posmova w App Store',
+  fr: 'Posmova sur l’App Store', zh: 'App Store 上的 Posmova', ja: 'App Store の Posmova',
+  it: 'Posmova su App Store', tr: 'App Store’da Posmova', ko: 'App Store의 Posmova',
+  hi: 'App Store पर Posmova', ar: 'Posmova على App Store',
+  uk: 'Posmova в App Store', nl: 'Posmova in de App Store', sv: 'Posmova i App Store',
+  ro: 'Posmova în App Store', el: 'Το Posmova στο App Store', da: 'Posmova i App Store',
+  nb: 'Posmova i App Store', fi: 'Posmova App Storessa', cs: 'Posmova v App Storu',
+  hu: 'A Posmova az App Store-ban', hr: 'Posmova u App Storeu', id: 'Posmova di App Store',
+  fa: 'Posmova در App Store', vi: 'Posmova trên App Store', sq: 'Posmova në App Store',
 };
 
 const PLAY_TEXT = {
-  de: 'Posturo bei Google Play', en: 'Posturo on Google Play', es: 'Posturo en Google Play',
-  ru: 'Posturo в Google Play', pt: 'Posturo no Google Play', pl: 'Posturo w Google Play',
-  fr: 'Posturo sur Google Play', zh: 'Google Play 上的 Posturo', ja: 'Google Play の Posturo',
-  it: 'Posturo su Google Play', tr: 'Google Play’de Posturo', ko: 'Google Play의 Posturo',
-  hi: 'Google Play पर Posturo', ar: 'Posturo على Google Play',
-  uk: 'Posturo в Google Play', nl: 'Posturo op Google Play', sv: 'Posturo på Google Play',
-  ro: 'Posturo pe Google Play', el: 'Το Posturo στο Google Play', da: 'Posturo på Google Play',
-  nb: 'Posturo på Google Play', fi: 'Posturo Google Playssa', cs: 'Posturo na Google Play',
-  hu: 'A Posturo a Google Playen', hr: 'Posturo na Google Playu', id: 'Posturo di Google Play',
-  fa: 'Posturo در Google Play', vi: 'Posturo trên Google Play', sq: 'Posturo në Google Play',
+  de: 'Posmova bei Google Play', en: 'Posmova on Google Play', es: 'Posmova en Google Play',
+  ru: 'Posmova в Google Play', pt: 'Posmova no Google Play', pl: 'Posmova w Google Play',
+  fr: 'Posmova sur Google Play', zh: 'Google Play 上的 Posmova', ja: 'Google Play の Posmova',
+  it: 'Posmova su Google Play', tr: 'Google Play’de Posmova', ko: 'Google Play의 Posmova',
+  hi: 'Google Play पर Posmova', ar: 'Posmova على Google Play',
+  uk: 'Posmova в Google Play', nl: 'Posmova op Google Play', sv: 'Posmova på Google Play',
+  ro: 'Posmova pe Google Play', el: 'Το Posmova στο Google Play', da: 'Posmova på Google Play',
+  nb: 'Posmova på Google Play', fi: 'Posmova Google Playssa', cs: 'Posmova na Google Play',
+  hu: 'A Posmova a Google Playen', hr: 'Posmova na Google Playu', id: 'Posmova di Google Play',
+  fa: 'Posmova در Google Play', vi: 'Posmova trên Google Play', sq: 'Posmova në Google Play',
 };
 
 const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -144,7 +144,7 @@ const kopf = ({ code, tiefe, titel, beschreibung, pfad }) => {
     '<meta name="theme-color" content="#0f3d33">',
     `<link rel="canonical" href="${SITE}${pfad}">`,
     '<meta property="og:type" content="website">',
-    '<meta property="og:site_name" content="Posturo">',
+    '<meta property="og:site_name" content="Posmova">',
     `<meta property="og:title" content="${escAttr(titel)}">`,
     `<meta property="og:description" content="${escAttr(beschreibung)}">`,
     `<meta property="og:url" content="${SITE}${pfad}">`,
@@ -156,11 +156,11 @@ const kopf = ({ code, tiefe, titel, beschreibung, pfad }) => {
   ].join('\n');
 };
 
-// Bilderleiste der Startseiten. Seit 18.12.2026 die Store-Bilder von Version 1.6 (vorher 1.5,
+// Bilderleiste der Startseiten. Seit 24.12.2026 die Store-Bilder von Version 1.7 (Nummern wie 1.6; 1.5 hatte eine
 // helle Ansicht und andere Nummern). Reihenfolge: Bericht zuerst, weil er wie früher der
 // Steckbrief das ist, wofuer bezahlt wird (Beschluss vom 03.12.); dann Skelett, Muskulatur,
-// Bewegungen, Uebungen (Kniebeuge). Die Nummern sind die der Store-Bilder 1.6
-// (CLAUDE.md der App, „Store-Bilder und Einreichung 1.6“). Die Bildbeschreibungen sind die
+// Bewegungen, Uebungen (Kniebeuge). Die Nummern sind die der Store-Bilder 1.7
+// (CLAUDE.md der App, „Store-Bilder und Einreichung 1.6“ und „Store-Bilder 1.7“). Die Bildbeschreibungen sind die
 // Seitennamen aus der App, damit sie genau dem entsprechen, was man auf dem Bild liest.
 const BILDER = [
   [7, 'reportTitle'],

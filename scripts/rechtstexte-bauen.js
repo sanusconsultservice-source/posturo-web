@@ -33,35 +33,35 @@ const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, n
 
 // Eigene Zeilen der Webseite. Alles andere (Überschriften, Texte) kommt aus der App.
 const S = {
-  de: { lead: 'Die Rechtstexte der App Posturo, gleichlautend mit der Fassung in der App.', lang: 'Sprache', web: 'Für diese Webseite gilt zusätzlich die Datenschutzerklärung der Webseite (auf Deutsch).', home: 'Startseite', stand: 'Stand' },
-  en: { lead: 'The legal texts of the Posturo app, identical to the version inside the app.', lang: 'Language', web: 'This website is additionally covered by the website privacy policy (in German).', home: 'Home', stand: 'Last updated' },
-  es: { lead: 'Los textos legales de la app Posturo, idénticos a la versión de la app.', lang: 'Idioma', web: 'Para este sitio web rige además la política de privacidad del sitio (en alemán).', home: 'Inicio', stand: 'Versión' },
-  ru: { lead: 'Правовые тексты приложения Posturo — в той же редакции, что и в приложении.', lang: 'Язык', web: 'Для этого сайта дополнительно действует политика конфиденциальности сайта (на немецком).', home: 'Главная', stand: 'Редакция' },
-  pt: { lead: 'Os textos legais do app Posturo, idênticos à versão do app.', lang: 'Idioma', web: 'Para este site, também se aplica a política de privacidade do site (em alemão).', home: 'Início', stand: 'Versão' },
-  pl: { lead: 'Teksty prawne aplikacji Posturo, zgodne z wersją w aplikacji.', lang: 'Język', web: 'Dla tej strony obowiązuje dodatkowo polityka prywatności strony (po niemiecku).', home: 'Strona główna', stand: 'Stan' },
-  fr: { lead: 'Les textes juridiques de l’app Posturo, identiques à la version de l’app.', lang: 'Langue', web: 'Ce site est en outre couvert par la politique de confidentialité du site (en allemand).', home: 'Accueil', stand: 'Version du' },
-  zh: { lead: 'Posturo 应用的法律文本，与应用内版本一致。', lang: '语言', web: '本网站另适用网站隐私政策（德语）。', home: '首页', stand: '版本日期' },
-  ja: { lead: 'Posturo アプリの法的文書です。アプリ内の内容と同じです。', lang: '言語', web: 'このウェブサイトには、別途ウェブサイトのプライバシーポリシー（ドイツ語）が適用されます。', home: 'ホーム', stand: '最終更新' },
-  it: { lead: 'I testi legali dell’app Posturo, identici alla versione nell’app.', lang: 'Lingua', web: 'Per questo sito vale inoltre l’informativa sulla privacy del sito (in tedesco).', home: 'Home', stand: 'Versione del' },
-  tr: { lead: 'Posturo uygulamasının yasal metinleri, uygulamadaki sürümle aynıdır.', lang: 'Dil', web: 'Bu web sitesi için ayrıca sitenin gizlilik politikası (Almanca) geçerlidir.', home: 'Ana sayfa', stand: 'Sürüm tarihi' },
-  ko: { lead: 'Posturo 앱의 법적 고지로, 앱 안의 내용과 같습니다.', lang: '언어', web: '이 웹사이트에는 별도로 웹사이트 개인정보 처리방침(독일어)이 적용됩니다.', home: '홈', stand: '기준일' },
-  hi: { lead: 'Posturo ऐप के कानूनी पाठ, ऐप में दिए गए संस्करण के समान।', lang: 'भाषा', web: 'इस वेबसाइट पर अतिरिक्त रूप से वेबसाइट की गोपनीयता नीति (जर्मन में) लागू होती है।', home: 'मुखपृष्ठ', stand: 'संस्करण' },
-  ar: { lead: 'النصوص القانونية لتطبيق Posturo، مطابقة للنسخة الموجودة في التطبيق.', lang: 'اللغة', web: 'تسري على هذا الموقع أيضًا سياسة خصوصية الموقع (باللغة الألمانية).', home: 'الرئيسية', stand: 'تاريخ النسخة' },
-  uk: { lead: "Правові тексти застосунку Posturo — у тій самій редакції, що й у застосунку.", lang: "Мова", web: "Для цього сайту додатково діє політика конфіденційності сайту (німецькою).", home: "Головна", stand: "Редакція" },
-  nl: { lead: "De juridische teksten van de app Posturo, gelijk aan de versie in de app.", lang: "Taal", web: "Voor deze website geldt daarnaast de privacyverklaring van de website (in het Duits).", home: "Start", stand: "Versie" },
-  sv: { lead: "Juridiska texter för appen Posturo, desamma som i appen.", lang: "Språk", web: "För den här webbplatsen gäller dessutom webbplatsens integritetspolicy (på tyska).", home: "Start", stand: "Version" },
-  ro: { lead: "Textele juridice ale aplicației Posturo, identice cu versiunea din aplicație.", lang: "Limbă", web: "Pentru acest site se aplică în plus politica de confidențialitate a site-ului (în germană).", home: "Acasă", stand: "Versiune" },
-  el: { lead: "Τα νομικά κείμενα της εφαρμογής Posturo, ίδια με την έκδοση μέσα στην εφαρμογή.", lang: "Γλώσσα", web: "Για αυτόν τον ιστότοπο ισχύει επιπλέον η πολιτική απορρήτου του ιστότοπου (στα γερμανικά).", home: "Αρχική", stand: "Έκδοση" },
-  da: { lead: "Juridiske tekster for appen Posturo, identiske med udgaven i appen.", lang: "Sprog", web: "For dette websted gælder desuden webstedets privatlivspolitik (på tysk).", home: "Forside", stand: "Version" },
-  nb: { lead: "Juridiske tekster for appen Posturo, like med versjonen i appen.", lang: "Språk", web: "For dette nettstedet gjelder i tillegg nettstedets personvernerklæring (på tysk).", home: "Forside", stand: "Versjon" },
-  fi: { lead: "Posturo-sovelluksen oikeudelliset tekstit, samat kuin sovelluksessa.", lang: "Kieli", web: "Tähän verkkosivustoon sovelletaan lisäksi sivuston tietosuojaselostetta (saksaksi).", home: "Etusivu", stand: "Versio" },
-  cs: { lead: "Právní texty aplikace Posturo, shodné se zněním v aplikaci.", lang: "Jazyk", web: "Pro tento web navíc platí zásady ochrany osobních údajů webu (v němčině).", home: "Úvod", stand: "Stav k" },
-  hu: { lead: "A Posturo alkalmazás jogi szövegei, az alkalmazásban szereplő változattal azonosan.", lang: "Nyelv", web: "Erre a weboldalra emellett a weboldal adatvédelmi tájékoztatója is vonatkozik (németül).", home: "Kezdőlap", stand: "Állapot" },
-  hr: { lead: "Pravni tekstovi aplikacije Posturo, jednaki verziji u aplikaciji.", lang: "Jezik", web: "Za ovu web-stranicu dodatno vrijede pravila o privatnosti web-stranice (na njemačkom).", home: "Početna", stand: "Stanje" },
-  id: { lead: "Teks hukum aplikasi Posturo, sama dengan versi di dalam aplikasi.", lang: "Bahasa", web: "Untuk situs web ini juga berlaku kebijakan privasi situs (dalam bahasa Jerman).", home: "Beranda", stand: "Versi" },
-  fa: { lead: "متن‌های حقوقی اپ Posturo، یکسان با نسخهٔ داخل اپ.", lang: "زبان", web: "برای این وب‌سایت، سیاست حریم خصوصی وب‌سایت (به آلمانی) نیز اعمال می‌شود.", home: "صفحهٔ اصلی", stand: "نسخه" },
-  vi: { lead: "Các văn bản pháp lý của ứng dụng Posturo, giống với phiên bản trong ứng dụng.", lang: "Ngôn ngữ", web: "Trang web này còn áp dụng thêm chính sách quyền riêng tư của trang web (bằng tiếng Đức).", home: "Trang chủ", stand: "Phiên bản" },
-  sq: { lead: "Tekstet ligjore të aplikacionit Posturo, të njëjta me versionin në aplikacion.", lang: "Gjuha", web: "Për këtë faqe interneti vlen gjithashtu politika e privatësisë së faqes (në gjermanisht).", home: "Kreu", stand: "Versioni" },
+  de: { lead: 'Die Rechtstexte der App Posmova, gleichlautend mit der Fassung in der App.', lang: 'Sprache', web: 'Für diese Webseite gilt zusätzlich die Datenschutzerklärung der Webseite (auf Deutsch).', home: 'Startseite', stand: 'Stand' },
+  en: { lead: 'The legal texts of the Posmova app, identical to the version inside the app.', lang: 'Language', web: 'This website is additionally covered by the website privacy policy (in German).', home: 'Home', stand: 'Last updated' },
+  es: { lead: 'Los textos legales de la app Posmova, idénticos a la versión de la app.', lang: 'Idioma', web: 'Para este sitio web rige además la política de privacidad del sitio (en alemán).', home: 'Inicio', stand: 'Versión' },
+  ru: { lead: 'Правовые тексты приложения Posmova — в той же редакции, что и в приложении.', lang: 'Язык', web: 'Для этого сайта дополнительно действует политика конфиденциальности сайта (на немецком).', home: 'Главная', stand: 'Редакция' },
+  pt: { lead: 'Os textos legais do app Posmova, idênticos à versão do app.', lang: 'Idioma', web: 'Para este site, também se aplica a política de privacidade do site (em alemão).', home: 'Início', stand: 'Versão' },
+  pl: { lead: 'Teksty prawne aplikacji Posmova, zgodne z wersją w aplikacji.', lang: 'Język', web: 'Dla tej strony obowiązuje dodatkowo polityka prywatności strony (po niemiecku).', home: 'Strona główna', stand: 'Stan' },
+  fr: { lead: 'Les textes juridiques de l’app Posmova, identiques à la version de l’app.', lang: 'Langue', web: 'Ce site est en outre couvert par la politique de confidentialité du site (en allemand).', home: 'Accueil', stand: 'Version du' },
+  zh: { lead: 'Posmova 应用的法律文本，与应用内版本一致。', lang: '语言', web: '本网站另适用网站隐私政策（德语）。', home: '首页', stand: '版本日期' },
+  ja: { lead: 'Posmova アプリの法的文書です。アプリ内の内容と同じです。', lang: '言語', web: 'このウェブサイトには、別途ウェブサイトのプライバシーポリシー（ドイツ語）が適用されます。', home: 'ホーム', stand: '最終更新' },
+  it: { lead: 'I testi legali dell’app Posmova, identici alla versione nell’app.', lang: 'Lingua', web: 'Per questo sito vale inoltre l’informativa sulla privacy del sito (in tedesco).', home: 'Home', stand: 'Versione del' },
+  tr: { lead: 'Posmova uygulamasının yasal metinleri, uygulamadaki sürümle aynıdır.', lang: 'Dil', web: 'Bu web sitesi için ayrıca sitenin gizlilik politikası (Almanca) geçerlidir.', home: 'Ana sayfa', stand: 'Sürüm tarihi' },
+  ko: { lead: 'Posmova 앱의 법적 고지로, 앱 안의 내용과 같습니다.', lang: '언어', web: '이 웹사이트에는 별도로 웹사이트 개인정보 처리방침(독일어)이 적용됩니다.', home: '홈', stand: '기준일' },
+  hi: { lead: 'Posmova ऐप के कानूनी पाठ, ऐप में दिए गए संस्करण के समान।', lang: 'भाषा', web: 'इस वेबसाइट पर अतिरिक्त रूप से वेबसाइट की गोपनीयता नीति (जर्मन में) लागू होती है।', home: 'मुखपृष्ठ', stand: 'संस्करण' },
+  ar: { lead: 'النصوص القانونية لتطبيق Posmova، مطابقة للنسخة الموجودة في التطبيق.', lang: 'اللغة', web: 'تسري على هذا الموقع أيضًا سياسة خصوصية الموقع (باللغة الألمانية).', home: 'الرئيسية', stand: 'تاريخ النسخة' },
+  uk: { lead: "Правові тексти застосунку Posmova — у тій самій редакції, що й у застосунку.", lang: "Мова", web: "Для цього сайту додатково діє політика конфіденційності сайту (німецькою).", home: "Головна", stand: "Редакція" },
+  nl: { lead: "De juridische teksten van de app Posmova, gelijk aan de versie in de app.", lang: "Taal", web: "Voor deze website geldt daarnaast de privacyverklaring van de website (in het Duits).", home: "Start", stand: "Versie" },
+  sv: { lead: "Juridiska texter för appen Posmova, desamma som i appen.", lang: "Språk", web: "För den här webbplatsen gäller dessutom webbplatsens integritetspolicy (på tyska).", home: "Start", stand: "Version" },
+  ro: { lead: "Textele juridice ale aplicației Posmova, identice cu versiunea din aplicație.", lang: "Limbă", web: "Pentru acest site se aplică în plus politica de confidențialitate a site-ului (în germană).", home: "Acasă", stand: "Versiune" },
+  el: { lead: "Τα νομικά κείμενα της εφαρμογής Posmova, ίδια με την έκδοση μέσα στην εφαρμογή.", lang: "Γλώσσα", web: "Για αυτόν τον ιστότοπο ισχύει επιπλέον η πολιτική απορρήτου του ιστότοπου (στα γερμανικά).", home: "Αρχική", stand: "Έκδοση" },
+  da: { lead: "Juridiske tekster for appen Posmova, identiske med udgaven i appen.", lang: "Sprog", web: "For dette websted gælder desuden webstedets privatlivspolitik (på tysk).", home: "Forside", stand: "Version" },
+  nb: { lead: "Juridiske tekster for appen Posmova, like med versjonen i appen.", lang: "Språk", web: "For dette nettstedet gjelder i tillegg nettstedets personvernerklæring (på tysk).", home: "Forside", stand: "Versjon" },
+  fi: { lead: "Posmova-sovelluksen oikeudelliset tekstit, samat kuin sovelluksessa.", lang: "Kieli", web: "Tähän verkkosivustoon sovelletaan lisäksi sivuston tietosuojaselostetta (saksaksi).", home: "Etusivu", stand: "Versio" },
+  cs: { lead: "Právní texty aplikace Posmova, shodné se zněním v aplikaci.", lang: "Jazyk", web: "Pro tento web navíc platí zásady ochrany osobních údajů webu (v němčině).", home: "Úvod", stand: "Stav k" },
+  hu: { lead: "A Posmova alkalmazás jogi szövegei, az alkalmazásban szereplő változattal azonosan.", lang: "Nyelv", web: "Erre a weboldalra emellett a weboldal adatvédelmi tájékoztatója is vonatkozik (németül).", home: "Kezdőlap", stand: "Állapot" },
+  hr: { lead: "Pravni tekstovi aplikacije Posmova, jednaki verziji u aplikaciji.", lang: "Jezik", web: "Za ovu web-stranicu dodatno vrijede pravila o privatnosti web-stranice (na njemačkom).", home: "Početna", stand: "Stanje" },
+  id: { lead: "Teks hukum aplikasi Posmova, sama dengan versi di dalam aplikasi.", lang: "Bahasa", web: "Untuk situs web ini juga berlaku kebijakan privasi situs (dalam bahasa Jerman).", home: "Beranda", stand: "Versi" },
+  fa: { lead: "متن‌های حقوقی اپ Posmova، یکسان با نسخهٔ داخل اپ.", lang: "زبان", web: "برای این وب‌سایت، سیاست حریم خصوصی وب‌سایت (به آلمانی) نیز اعمال می‌شود.", home: "صفحهٔ اصلی", stand: "نسخه" },
+  vi: { lead: "Các văn bản pháp lý của ứng dụng Posmova, giống với phiên bản trong ứng dụng.", lang: "Ngôn ngữ", web: "Trang web này còn áp dụng thêm chính sách quyền riêng tư của trang web (bằng tiếng Đức).", home: "Trang chủ", stand: "Phiên bản" },
+  sq: { lead: "Tekstet ligjore të aplikacionit Posmova, të njëjta me versionin në aplikacion.", lang: "Gjuha", web: "Për këtë faqe interneti vlen gjithashtu politika e privatësisë së faqes (në gjermanisht).", home: "Kreu", stand: "Versioni" },
 };
 
 // Jede Sprache hat ihre eigene Startseite (scripts/startseiten-bauen.js).
@@ -112,10 +112,10 @@ for (const code of Object.keys(LANGS)) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(t.settingsLegal)} – Posturo</title>
+<title>${esc(t.settingsLegal)} – Posmova</title>
 <meta name="description" content="${esc(s.lead)}">
 ${alternates}
-${kopf({ code, tiefe: 1, titel: `${t.settingsLegal} – Posturo`, beschreibung: s.lead, pfad: `recht/${code}.html` })}
+${kopf({ code, tiefe: 1, titel: `${t.settingsLegal} – Posmova`, beschreibung: s.lead, pfad: `recht/${code}.html` })}
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>

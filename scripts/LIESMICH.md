@@ -8,7 +8,7 @@ Alle Skripte laufen aus dem Ordner der Webseite. Die App liegt daneben als `../p
 | `startseiten-bauen.js` | `<sprache>/index.html` (28 Sprachen neben Deutsch) | `startseiten-texte.js`, `startseiten-aufbau.js` + Beschriftungen der App |
 | `rechtstexte-bauen.js` | `recht/<sprache>.html` | `LEGAL_CONTENT` der App, Lizenz der Vorlesestimmen aus `src/natural-voice-licence.ts` |
 | `gemeinsam-einsetzen.js` | Bausteine in `index.html`, `support.html`, `datenschutz.html`, `impressum.html` | `sprachen.js`, `startseiten-aufbau.js` |
-| `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder 1.6 (`store-bilder` bzw. Projektordner `store-1.6/bilder`) und `resources/icon.png` der App |
+| `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder 1.7 (`store-bilder` bzw. Projektordner `store-1.7/bilder`) und `resources/icon.png` der App |
 
 Gemeinsame Bausteine (Symbole, Vorschau beim Teilen, Kopfzeile mit Sprachwahl, Bilderleiste,
 Store-Link, Profil-Links) stehen einmal in `sprachen.js`.
@@ -40,7 +40,7 @@ python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/reso
 
 1. In `sprachen.js` `APP_STORE_LIVE = true` setzen.
 2. Die drei Befehle unter „Alles neu bauen“ ausführen. Danach steht auf allen 14 Startseiten
-   unter dem Einleitungssatz der Link „Posturo im App Store“ (in der jeweiligen Sprache).
+   unter dem Einleitungssatz der Link „Posmova im App Store“ (in der jeweiligen Sprache).
    (Erledigt; seit 18.12.2026 auf allen 29 Startseiten.)
 
 ## Store-Abzeichen

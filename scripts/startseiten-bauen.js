@@ -67,10 +67,10 @@ for (const [code] of LANGS) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Posturo – ${esc(t.appTagline)}</title>
+<title>Posmova – ${esc(t.appTagline)}</title>
 <meta name="description" content="${esc(x.metaDesc)}">
 ${alternates}
-${kopf({ code, tiefe: 1, titel: `Posturo – ${t.appTagline}`, beschreibung: x.metaDesc, pfad: `${code}/` })}
+${kopf({ code, tiefe: 1, titel: `Posmova – ${t.appTagline}`, beschreibung: x.metaDesc, pfad: `${code}/` })}
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>

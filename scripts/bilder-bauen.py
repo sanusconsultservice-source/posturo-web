@@ -5,7 +5,7 @@ Aufruf (aus dem Ordner der Webseite; die App liegt daneben, Branch "store-bilder
 oder die Bilder sonstwie nach ../posturo/store/bildschirmfotos gelegt):
     python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/resources/icon.png
 
-Quelle seit 18.12.2026 die Store-Bilder 1.6 (<sprache>-iphone-<1..10>.jpg, 27 Sprachen). Persisch
+Quelle seit 24.12.2026 die Store-Bilder 1.7 mit dem Namen Posmova (<sprache>-iphone-<1..10>.jpg). Persisch
 und Albanisch haben keinen App-Store-Eintrag und darum keine Store-Bilder: Sie bekommen die
 englischen (ERSATZ).
 
@@ -69,7 +69,7 @@ for code in LANGS:
     sym = Image.open(icon_path).convert('RGB').resize((150, 150), Image.LANCZOS)
     og.paste(rund(sym, 34), (70, 170), rund(sym, 34))
     schrift = ImageFont.truetype(font_path, 76)
-    d.text((70, 350), 'POSTURO', font=schrift, fill=(240, 246, 244))
+    d.text((70, 350), 'POSMOVA', font=schrift, fill=(240, 246, 244))
     d.line([(74, 452), (300, 452)], fill=(95, 191, 174), width=4)
     for n, (idx, x, y) in enumerate(zip(VORSCHAU, [560, 730, 900], [70, 110, 150])):
         b = bilder[idx]
