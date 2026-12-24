@@ -1,11 +1,11 @@
-// Erzeugt die Startseiten <sprache>/index.html fuer alle Sprachen neben Deutsch (seit 18.12.: 28).
+// Erzeugt die Startseiten <sprache>/index.html fuer alle Sprachen neben Deutsch (seit 24.12.: 77).
 // Die deutsche Startseite (index.html) wird von Hand gepflegt; das deutsche Impressum steht
 // seit 06.12.2026 auf eigener Seite (impressum.html).
 //
 // Aufruf (aus dem Ordner der Webseite):
 //   node scripts/startseiten-bauen.js ../posturo/src/SkoliosePrototyp.tsx
 //
-// Texte: scripts/startseiten-texte.js. Die Namen von Menues und Knoepfen ("Einstellungen",
+// Texte: scripts/startseiten-texte.js, fuer die 49 Sprachen vom 24.12. scripts/startseiten-weitere.js. Die Namen von Menues und Knoepfen ("Einstellungen",
 // "Kauf wiederherstellen" ...) kommen aus der App selbst, damit die Anleitung auf der Webseite
 // genau die Woerter nennt, die man auf dem Bildschirm sieht - auch nach einer Umbenennung.
 const fs = require('fs');
@@ -13,33 +13,43 @@ const path = require('path');
 const { ALLE, LANGS, RTL, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
 const TEXTE = require('./startseiten-texte');
 const AUFBAU = require('./startseiten-aufbau');
+const WEITERE = require('./startseiten-weitere');
 
 const [, , appPath] = process.argv;
 const { ladeApp, kachelTexte, testphase, preistabelle } = require('./app-texte');
-const { T, O, uebungen } = ladeApp(appPath);
+const { T, O, L, SPRACHEN, uebungen } = ladeApp(appPath);
+// Eine Sprache, die nur an einer Stelle steht, faellt sonst erst jemandem auf, der sie sucht.
+const inApp = Object.keys(SPRACHEN).sort().join(' ');
+if (inApp !== ALLE.map(([c]) => c).sort().join(' ')) throw new Error('Sprachen der App und ALLE in sprachen.js weichen ab: ' + inApp);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const quote = (code, s) =>
+const quote = (code, s) => {
+  if (WEITERE.ZUSATZ[code]) return WEITERE.anfuehrung(T[code], O[code]).join(s);
+  return (
   ({ de: `„${s}“`, fr: `« ${s} »`, ru: `«${s}»`, pl: `„${s}”`, zh: `“${s}”`, ja: `「${s}」`, ko: `‘${s}’`, ar: `«${s}»`,
     uk: `«${s}»`, nl: `‘${s}’`, sv: `”${s}”`, ro: `„${s}”`, el: `«${s}»`, da: `»${s}«`, nb: `«${s}»`, fi: `”${s}”`,
-    cs: `„${s}“`, hu: `„${s}”`, hr: `„${s}“`, fa: `«${s}»`, sq: `„${s}“` })[code] || `“${s}”`;
+    cs: `„${s}“`, hu: `„${s}”`, hr: `„${s}“`, fa: `«${s}»`, sq: `„${s}“` })[code] || `“${s}”`
+  );
+};
 
 // Trenner fuer Aufzaehlungen: Chinesisch und Japanisch mit dem Aufzaehlungskomma, Arabisch mit
-// dem arabischen Komma (auch Persisch).
-const listSep = (code) => ({ zh: '、', ja: '、', ar: '، ', fa: '، ' })[code] || ', ';
+// dem arabischen Komma (auch Persisch und Urdu).
+const listSep = (code) => ({ zh: '、', 'zh-Hant': '、', ja: '、', ar: '، ', fa: '، ', ur: '، ', my: '၊ ', am: '፣ ' })[code] || ', ';
 
 const ROOT = path.resolve(__dirname, '..');
 for (const [code] of LANGS) {
   if (code === 'de') continue;
   // Neuer Aufbau (06.12.): Texte aus startseiten-aufbau.js gehen vor; die bisherigen Absätze p1-p5
   // sind dort durch die Funktionskacheln ersetzt.
-  const x = { ...TEXTE[code], ...AUFBAU.T[code] };
   const t = T[code];
-  if (!x || !t) throw new Error('Sprache unvollstaendig: ' + code);
+  const x = WEITERE.texte(code, t, O[code], L[code], esc) || { ...TEXTE[code], ...AUFBAU.T[code] };
+  if (x.standWort) x.stand = `${x.standWort}: ${WEITERE.datum(t.dateLocale, WEITERE.STAND)}`;
+  if (!x.h1 || !t) throw new Error('Sprache unvollstaendig: ' + code);
   const rtl = RTL.includes(code);
   const fill = (s) =>
     s
       .replace(/\{settings\}/g, quote(code, esc(t.settingsTitle)))
+      .replace(/\{feedback\}/g, quote(code, esc(t.settingsFeedback)))
       .replace(/\{backup\}/g, quote(code, esc(t.settingsBackup)))
       .replace(/\{restore\}/g, quote(code, esc(t.unlockRestore)))
       .replace(/\{legal\}/g, quote(code, esc(t.settingsLegal)))
@@ -58,7 +68,7 @@ for (const [code] of LANGS) {
   const ltr = (s) => (rtl ? `<bdi dir="ltr">${s}</bdi>` : s);
   // Fragen nach Themen gruppiert und aufklappbar (startseiten-aufbau.js): Bei vierzehn Fragen
   // war die Liste eine lange Textwand, und die wichtigste Frage (Preis) fehlte ganz.
-  const faq = AUFBAU.fragen(x, TEXTE[code].faq, esc, fill);
+  const faq = AUFBAU.fragen(x, (TEXTE[code] || {}).faq, esc, fill);
   const alternates = LANGS.map(([c]) => `<link rel="alternate" hreflang="${c}" href="${startseite(c, 1)}">`).join('\n');
 
   const html = `<!DOCTYPE html>
@@ -119,7 +129,7 @@ ${kopf({ code, tiefe: 1, titel: `Posmova – ${t.appTagline}`, beschreibung: x.m
       <p class="contact-line">${esc(x.emailLabel)}: ${ltr('<a href="mailto:sanusconsultservice@gmail.com">sanusconsultservice@gmail.com</a>')}</p>
     </div>
   </div>
-  <p class="contact-note">${esc(x.reply)}</p>
+  <p class="contact-note">${fill(esc(x.reply))}</p>
 
   <section class="faq" aria-labelledby="faq">
     <h2 id="faq">${esc(x.faqTitle)}</h2>
@@ -151,7 +161,7 @@ ${faq}
   ${esc(x.phoneLabel)}: ${ltr('<a href="tel:+4964713201023">+49 6471 3201023</a>')}<br>
   ${esc(x.emailLabel)}: ${ltr('<a href="mailto:sanusconsultservice@gmail.com">sanusconsultservice@gmail.com</a>')}</p>
 
-  <p><strong>${esc(x.vat)}</strong> (§ 27a UStG): ${ltr('DE456204259')}</p>
+  <p><strong>${esc(x.vat)}</strong>${x.vatVoll ? '' : ' (§ 27a UStG)'}: ${ltr('DE456204259')}</p>
 
   <p>${fill(esc(x.imprintLink))}</p>
 

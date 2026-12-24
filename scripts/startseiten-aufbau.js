@@ -848,9 +848,25 @@ ${feats
     </div>
   </section>`;
 
+const gruppenHtml = (gruppen, esc, fill) =>
+  gruppen
+    .map(
+      ([titel, paare]) =>
+        `    <h3 class="faq-group">${esc(titel)}</h3>\n` +
+        paare
+          .map(
+            ([q, a]) =>
+              `    <details class="faq-item">\n      <summary>${esc(q)}</summary>\n      <p>${fill(esc(a)).replace(/\n/g, '<br>')}</p>\n    </details>`
+          )
+          .join('\n')
+    )
+    .join('\n');
+
 // Fragen nach Themen, je Frage ein aufklappbares <details>. `alt` ist die bisherige Liste aus
 // startseiten-texte.js (acht Paare in fester Reihenfolge), `x` die Texte dieses Moduls.
+// Sprachen aus startseiten-weitere.js bringen ihre Gruppen fertig mit (`x.fragen`).
 const fragen = (x, alt, esc, fill) => {
+  if (x.fragen) return gruppenHtml(x.fragen, esc, fill);
   const paar = (ref) => {
     if (typeof ref === 'number') {
       const [q, a] = alt[ref];
@@ -861,14 +877,7 @@ const fragen = (x, alt, esc, fill) => {
     }
     return x[ref];
   };
-  return FAQ_GRUPPEN.map(
-    ([gruppe, refs]) =>
-      `    <h3 class="faq-group">${esc(x.groups[gruppe])}</h3>\n` +
-      refs
-        .map(paar)
-        .map(([q, a]) => `    <details class="faq-item">\n      <summary>${esc(q)}</summary>\n      <p>${fill(esc(a))}</p>\n    </details>`)
-        .join('\n')
-  ).join('\n');
+  return gruppenHtml(FAQ_GRUPPEN.map(([gruppe, refs]) => [x.groups[gruppe], refs.map(paar)]), esc, fill);
 };
 
 module.exports = { T, DE_FAQ, FAQ_GRUPPEN, kacheln, fragen };

@@ -85,9 +85,15 @@ const ALLE = [
   ['lo', '🇱🇦', 'ລາວ'],
 ];
 
-// Sprachen, die auf der Webseite schon eigene Seiten haben.
-const FERTIG = 'de en es ru pt pl fr zh ja it tr ko hi ar uk nl sv ro el da nb fi cs hu hr id fa vi sq'.split(' ');
-const LANGS = ALLE.filter(([c]) => FERTIG.includes(c));
+// Seit 24.12.2026 hat jede Sprache der App ihre eigenen Seiten.
+const LANGS = ALLE;
+
+// Reihenfolge in der Sprachwahl: lateinische Schrift nach Alphabet, danach die anderen Schriften. In der Reihenfolge
+// der App findet man unter 78 Namen keinen wieder.
+const lateinisch = (name) => /^\p{Script=Latin}/u.test(name);
+const AUSWAHL = [...LANGS].sort(
+  ([, , a], [, , b]) => lateinisch(b) - lateinisch(a) || a.localeCompare(b, 'en')
+);
 
 // Sprachen, die von rechts nach links laufen.
 const RTL = ['ar', 'fa', 'he', 'ur'];
@@ -107,7 +113,7 @@ const startseite = (code, tiefe) => {
 // Bildschirmleser-Namen ("Sprache" in der Seitensprache).
 const sprachwahl = (aktiv, ziel, label = 'Language') => {
   const [, flag] = LANGS.find(([c]) => c === aktiv) || LANGS[0];
-  const links = LANGS.map(
+  const links = AUSWAHL.map(
     ([c, f, name]) =>
       `<a href="${ziel(c)}" lang="${c}" hreflang="${c}"${c === aktiv ? ' aria-current="true"' : ''}><span class="flag">${f}</span>${name}</a>`
   ).join('');
@@ -147,6 +153,13 @@ const OG_LOCALE = {
   zh: 'zh_CN', ja: 'ja_JP', it: 'it_IT', tr: 'tr_TR', ko: 'ko_KR', hi: 'hi_IN', ar: 'ar_AR',
   uk: 'uk_UA', nl: 'nl_NL', sv: 'sv_SE', ro: 'ro_RO', el: 'el_GR', da: 'da_DK', nb: 'nb_NO', fi: 'fi_FI',
   cs: 'cs_CZ', hu: 'hu_HU', hr: 'hr_HR', id: 'id_ID', fa: 'fa_IR', vi: 'vi_VN', sq: 'sq_AL',
+  'zh-Hant': 'zh_TW', bn: 'bn_IN', sr: 'sr_RS', bg: 'bg_BG', sl: 'sl_SI', sw: 'sw_KE', sk: 'sk_SK', ca: 'ca_ES',
+  he: 'he_IL', ur: 'ur_PK', th: 'th_TH', ms: 'ms_MY', fil: 'tl_PH', lt: 'lt_LT', lv: 'lv_LV', et: 'et_EE',
+  is: 'is_IS', ga: 'ga_IE', uz: 'uz_UZ', ta: 'ta_IN', te: 'te_IN', kn: 'kn_IN', mr: 'mr_IN', gu: 'gu_IN',
+  pa: 'pa_IN', az: 'az_AZ', kk: 'kk_KZ', ha: 'ha_NG', yo: 'yo_NG', ml: 'ml_IN', or: 'or_IN', am: 'am_ET',
+  bs: 'bs_BA', gl: 'gl_ES', eu: 'eu_ES', af: 'af_ZA', hy: 'hy_AM', ka: 'ka_GE', zu: 'zu_ZA', be: 'be_BY',
+  mk: 'mk_MK', ky: 'ky_KG', mn: 'mn_MN', ne: 'ne_NP', si: 'si_LK', as: 'as_IN', my: 'my_MM', km: 'km_KH',
+  lo: 'lo_LA',
 };
 
 // Store-Abzeichen (seit 19.12.2026, Wunsch von Jan): App Store und Google Play nebeneinander,
@@ -154,7 +167,7 @@ const OG_LOCALE = {
 // Abzeichen ein Verstoss gegen die Markenregeln beider). Herkunft und Zuordnung in
 // img/badges/LIESMICH.md. Die Grafiken liegen hier und werden nicht von Apple oder Google
 // nachgeladen, sonst ginge bei jedem Besuch die IP-Adresse dorthin. Die Texte unten sind der
-// Alternativtext der Bilder.
+// Alternativtext der Bilder; Sprachen ohne Eintrag bekommen nur die beiden Namen.
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=de.sanusconsult.posturo';
 const STORE_TEXT = {
   de: 'Posmova im App Store', en: 'Posmova on the App Store', es: 'Posmova en el App Store',
@@ -242,7 +255,7 @@ const badge = (hoch, url, datei, alt) =>
 const storeLink = (code, tiefe = 0) => {
   if (!APP_STORE_LIVE) return '';
   const hoch = '../'.repeat(tiefe);
-  return `<p class="store">${badge(hoch, APP_STORE_URL, `appstore-${code}.svg`, STORE_TEXT[code])}${badge(hoch, PLAY_URL, `googleplay-${code}.svg`, PLAY_TEXT[code])}</p>`;
+  return `<p class="store">${badge(hoch, APP_STORE_URL, `appstore-${code}.svg`, STORE_TEXT[code] || 'Posmova – App Store')}${badge(hoch, PLAY_URL, `googleplay-${code}.svg`, PLAY_TEXT[code] || 'Posmova – Google Play')}</p>`;
 };
 
 const profile = () =>

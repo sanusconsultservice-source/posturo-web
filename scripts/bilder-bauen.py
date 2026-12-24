@@ -5,9 +5,12 @@ Aufruf (aus dem Ordner der Webseite; die App liegt daneben, Branch "store-bilder
 oder die Bilder sonstwie nach ../posturo/store/bildschirmfotos gelegt):
     python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/resources/icon.png
 
-Quelle seit 24.12.2026 die Store-Bilder 1.7 mit dem Namen Posmova (<sprache>-iphone-<1..10>.jpg). Persisch
-und Albanisch haben keinen App-Store-Eintrag und darum keine Store-Bilder: Sie bekommen die
-englischen (ERSATZ).
+Mehrere Bilderordner mit Komma, danach wahlweise nur einzelne Sprachen (ebenfalls mit Komma):
+    python3 scripts/bilder-bauen.py store-1.7/bilder,store-1.7/play-quellen ../posturo/resources/icon.png fa,sq
+
+Quelle seit 24.12.2026 die Store-Bilder 1.7 mit dem Namen Posmova (<sprache>-iphone-<nr>.jpg): App-Store-Sprachen
+in store-1.7/bilder, reine Google-Play-Sprachen in store-1.7/play-quellen (gleiche Nummern). Sieben Sprachen haben
+gar keine Store-Bilder und bekommen die englischen (ERSATZ).
 
 Erzeugt:
   img/screens/<sprache>-<nr>.jpg     Bildschirme fuer die Bilderleiste der Startseiten, 400 px breit
@@ -29,14 +32,19 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 LANGS = ['de', 'en', 'es', 'ru', 'pt', 'pl', 'fr', 'zh', 'ja', 'it', 'tr', 'ko', 'hi', 'ar',
-         'uk', 'nl', 'sv', 'ro', 'el', 'da', 'nb', 'fi', 'cs', 'hu', 'hr', 'id', 'fa', 'vi', 'sq']
-ERSATZ = {'fa': 'en', 'sq': 'en'}
+         'uk', 'nl', 'sv', 'ro', 'el', 'da', 'nb', 'fi', 'cs', 'hu', 'hr', 'id', 'fa', 'vi', 'sq',
+         'zh-Hant', 'bn', 'sr', 'bg', 'sl', 'sw', 'sk', 'ca', 'he', 'ur', 'th', 'ms', 'fil', 'lt', 'lv',
+         'et', 'is', 'ga', 'uz', 'ta', 'te', 'kn', 'mr', 'gu', 'pa', 'az', 'kk', 'ha', 'yo', 'ml', 'or',
+         'am', 'bs', 'gl', 'eu', 'af', 'hy', 'ka', 'zu', 'be', 'mk', 'ky', 'mn', 'ne', 'si', 'as', 'my',
+         'km', 'lo']
+ERSATZ = {c: 'en' for c in ('ga', 'uz', 'ha', 'yo', 'bs', 'zu', 'as')}
 # Store-Bilder der Bilderleiste (wie BILDER in sprachen.js) und die drei des Vorschaubilds.
 LEISTE = [7, 1, 2, 5, 8]
 VORSCHAU = [1, 2, 7]
 GRUEN = (15, 61, 51)  # Hintergrund des App-Symbols
 
-src_dir, icon_path = sys.argv[1], sys.argv[2]
+src_dirs, icon_path = sys.argv[1].split(','), sys.argv[2]
+NUR = sys.argv[3].split(',') if len(sys.argv) > 3 else LANGS
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 font_path = os.path.join(os.path.dirname(icon_path), '..', 'src', 'fonts', 'fraunces-latin-600-normal.woff2')
 os.makedirs(os.path.join(root, 'img', 'screens'), exist_ok=True)
@@ -51,9 +59,13 @@ def rund(im, radius):
     return im
 
 
-for code in LANGS:
-    quelle = ERSATZ.get(code, code)
-    bilder = {i: Image.open(os.path.join(src_dir, f'{quelle}-iphone-{i}.jpg')).convert('RGB') for i in LEISTE}
+def store_bild(code, nr):
+    name = f'{ERSATZ.get(code, code)}-iphone-{nr}.jpg'
+    return next(p for p in (os.path.join(d, name) for d in src_dirs) if os.path.exists(p))
+
+
+for code in NUR:
+    bilder = {i: Image.open(store_bild(code, i)).convert('RGB') for i in LEISTE}
 
     # Bilderleiste
     for i, im in bilder.items():
@@ -89,4 +101,4 @@ icon.save(os.path.join(root, 'favicon.ico'), sizes=[(16, 16), (32, 32), (48, 48)
 icon.resize((32, 32), Image.LANCZOS).save(os.path.join(root, 'img', 'icon-32.png'), optimize=True)
 icon.resize((180, 180), Image.LANCZOS).save(os.path.join(root, 'img', 'apple-touch-icon.png'), optimize=True)
 icon.resize((192, 192), Image.LANCZOS).save(os.path.join(root, 'img', 'icon-192.png'), optimize=True)
-print('Bilder geschrieben:', len(LANGS), 'Sprachen')
+print('Bilder geschrieben:', len(NUR), 'Sprachen')
