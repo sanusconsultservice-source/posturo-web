@@ -10,16 +10,13 @@
 // genau die Woerter nennt, die man auf dem Bildschirm sieht - auch nach einer Umbenennung.
 const fs = require('fs');
 const path = require('path');
-const vm = require('vm');
-const { LANGS, RTL, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
+const { ALLE, LANGS, RTL, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
 const TEXTE = require('./startseiten-texte');
 const AUFBAU = require('./startseiten-aufbau');
 
 const [, , appPath] = process.argv;
-const src = fs.readFileSync(appPath, 'utf8');
-const start = src.indexOf('const TRANSLATIONS = {');
-if (start < 0) throw new Error('TRANSLATIONS nicht gefunden');
-const T = vm.runInNewContext('(' + src.slice(src.indexOf('{', start), src.indexOf('\n};\n', start) + 2) + ')');
+const { ladeApp, kachelTexte, testphase, preistabelle } = require('./app-texte');
+const { T, O, uebungen } = ladeApp(appPath);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const quote = (code, s) =>
@@ -51,7 +48,9 @@ for (const [code] of LANGS) {
       .replace(/\{sheet\}/g, quote(code, esc(t.steckbriefPageTitle)))
       // Sprachnamen in ihrer eigenen Schrift und Sprache, je als Insel (sonst ordnet der
       // Browser im Arabischen die lateinischen Namen samt Kommas um).
-      .replace(/\{langs\}/g, LANGS.map(([c, , name]) => `<bdi lang="${c}">${name}</bdi>`).join(listSep(code)))
+      .replace(/\{trial\}/g, esc(testphase(t)))
+      .replace(/\{anzahl\}/g, ALLE.length)
+      .replace(/\{langs\}/g, ALLE.map(([c, , name]) => `<bdi lang="${c}">${name}</bdi>`).join(listSep(code)))
       .replace(/\{appPrivacy\}/g, `<a href="../recht/${code}.html#datenschutz">${esc(t.legalDatenschutzTitle)}</a>`)
       .replace(/\{appImprint\}/g, `<a href="../recht/${code}.html#impressum">${esc(t.legalImpressum)}</a>`)
       .replace(/\{dePrivacy\}/g, '<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>');
@@ -100,7 +99,9 @@ ${kopf({ code, tiefe: 1, titel: `Posmova – ${t.appTagline}`, beschreibung: x.m
 
   ${bilderleiste(code, 1, t)}
 
-  ${AUFBAU.kacheln(x, esc)}
+  ${AUFBAU.kacheln(x, kachelTexte(t, O[code]), esc)}
+
+  ${preistabelle(t, O[code], uebungen, esc)}
 
   <div class="note">
     <strong>${esc(x.noteStrong)}</strong> ${esc(x.note)}
