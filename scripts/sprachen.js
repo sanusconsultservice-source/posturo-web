@@ -1,12 +1,10 @@
-// Die 29 Sprachen der App, in derselben Reihenfolge wie LANGUAGES in der App (Deutsch vorn).
-// Seit 18.12.2026 alle 29 (vorher 14); Persisch und Albanisch haben keinen Store-Eintrag und
-// darum keine eigenen Store-Bilder - ihre Bilderleiste zeigt die englischen (bilder-bauen.py).
-// Eine Liste fuer alle Seiten: Startseiten, Rechtstexte und die Sprachwahl im Kopf.
-// Deutsch liegt im Wurzelordner (index.html), alle anderen in einem eigenen Ordner.
+// Die 78 Sprachen der App (Stand 1.7), Name und Zeichen wie LANGUAGES dort (Deutsch vorn). Eine Liste fuer alle
+// Seiten: Startseiten, Rechtstexte und die Sprachwahl im Kopf. Deutsch liegt im Wurzelordner (index.html), alle
+// anderen in einem eigenen Ordner. zh-Hant, gl und eu haben keine Flagge, sondern ein Kuerzel wie in der App.
 const fs = require('fs');
 const path = require('path');
 
-const LANGS = [
+const ALLE = [
   ['de', '🇩🇪', 'Deutsch'],
   ['en', '🇬🇧', 'English'],
   ['es', '🇪🇸', 'Español'],
@@ -15,11 +13,13 @@ const LANGS = [
   ['pl', '🇵🇱', 'Polski'],
   ['fr', '🇫🇷', 'Français'],
   ['zh', '🇨🇳', '中文'],
+  ['zh-Hant', '繁', '中文（繁體）'],
   ['ja', '🇯🇵', '日本語'],
   ['it', '🇮🇹', 'Italiano'],
   ['tr', '🇹🇷', 'Türkçe'],
   ['ko', '🇰🇷', '한국어'],
   ['hi', '🇮🇳', 'हिन्दी'],
+  ['bn', '🇧🇩', 'বাংলা'],
   ['ar', '🇸🇦', 'العربية'],
   ['uk', '🇺🇦', 'Українська'],
   ['nl', '🇳🇱', 'Nederlands'],
@@ -32,14 +32,65 @@ const LANGS = [
   ['cs', '🇨🇿', 'Čeština'],
   ['hu', '🇭🇺', 'Magyar'],
   ['hr', '🇭🇷', 'Hrvatski'],
+  ['sr', '🇷🇸', 'Srpski'],
+  ['bg', '🇧🇬', 'Български'],
+  ['sl', '🇸🇮', 'Slovenščina'],
   ['id', '🇮🇩', 'Bahasa Indonesia'],
+  ['sw', '🇰🇪', 'Kiswahili'],
   ['fa', '🇮🇷', 'فارسی'],
   ['vi', '🇻🇳', 'Tiếng Việt'],
   ['sq', '🇦🇱', 'Shqip'],
+  ['sk', '🇸🇰', 'Slovenčina'],
+  ['ca', '🇦🇩', 'Català'],
+  ['he', '🇮🇱', 'עברית'],
+  ['ur', '🇵🇰', 'اردو'],
+  ['th', '🇹🇭', 'ไทย'],
+  ['ms', '🇲🇾', 'Bahasa Melayu'],
+  ['fil', '🇵🇭', 'Filipino'],
+  ['is', '🇮🇸', 'Íslenska'],
+  ['ga', '🇮🇪', 'Gaeilge'],
+  ['uz', '🇺🇿', 'Oʻzbekcha'],
+  ['lt', '🇱🇹', 'Lietuvių'],
+  ['lv', '🇱🇻', 'Latviešu'],
+  ['et', '🇪🇪', 'Eesti'],
+  ['mr', '🇮🇳', 'मराठी'],
+  ['gu', '🇮🇳', 'ગુજરાતી'],
+  ['pa', '🇮🇳', 'ਪੰਜਾਬੀ'],
+  ['ta', '🇮🇳', 'தமிழ்'],
+  ['te', '🇮🇳', 'తెలుగు'],
+  ['kn', '🇮🇳', 'ಕನ್ನಡ'],
+  ['az', '🇦🇿', 'Azərbaycanca'],
+  ['kk', '🇰🇿', 'Қазақша'],
+  ['ha', '🇳🇬', 'Hausa'],
+  ['yo', '🇳🇬', 'Yorùbá'],
+  ['ml', '🇮🇳', 'മലയാളം'],
+  ['or', '🇮🇳', 'ଓଡ଼ିଆ'],
+  ['am', '🇪🇹', 'አማርኛ'],
+  ['bs', '🇧🇦', 'Bosanski'],
+  ['gl', 'GL', 'Galego'],
+  ['eu', 'EU', 'Euskara'],
+  ['af', '🇿🇦', 'Afrikaans'],
+  ['hy', '🇦🇲', 'Հայերեն'],
+  ['ka', '🇬🇪', 'ქართული'],
+  ['zu', '🇿🇦', 'isiZulu'],
+  ['be', '🇧🇾', 'Беларуская'],
+  ['mk', '🇲🇰', 'Македонски'],
+  ['ky', '🇰🇬', 'Кыргызча'],
+  ['mn', '🇲🇳', 'Монгол'],
+  ['ne', '🇳🇵', 'नेपाली'],
+  ['si', '🇱🇰', 'සිංහල'],
+  ['as', '🇮🇳', 'অসমীয়া'],
+  ['my', '🇲🇲', 'မြန်မာ'],
+  ['km', '🇰🇭', 'ខ្មែរ'],
+  ['lo', '🇱🇦', 'ລາວ'],
 ];
 
+// Sprachen, die auf der Webseite schon eigene Seiten haben.
+const FERTIG = 'de en es ru pt pl fr zh ja it tr ko hi ar uk nl sv ro el da nb fi cs hu hr id fa vi sq'.split(' ');
+const LANGS = ALLE.filter(([c]) => FERTIG.includes(c));
+
 // Sprachen, die von rechts nach links laufen.
-const RTL = ['ar', 'fa'];
+const RTL = ['ar', 'fa', 'he', 'ur'];
 
 // Pfad der Startseite einer Sprache, von einer Seite aus gesehen, die `tiefe` Ordner unter der
 // Wurzel liegt (0 = Wurzel, 1 = z. B. en/ oder recht/).
@@ -198,5 +249,5 @@ const profile = () =>
   `<span class="profiles">${PROFILE.map(([name, url]) => `<a href="${url}" rel="noopener">${name}</a>`).join('')}</span>`;
 
 module.exports = {
-  LANGS, RTL, BILDER, startseite, sprachwahl, marke, SITE, APP_STORE_LIVE, kopf, bilderleiste, storeLink, profile,
+  ALLE, LANGS, RTL, BILDER, startseite, sprachwahl, marke, SITE, APP_STORE_LIVE, kopf, bilderleiste, storeLink, profile,
 };

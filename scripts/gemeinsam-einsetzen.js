@@ -10,15 +10,12 @@
 // statt still nichts zu tun.
 const fs = require('fs');
 const path = require('path');
-const vm = require('vm');
-const { LANGS, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
+const { ALLE, LANGS, startseite, sprachwahl, marke, kopf, bilderleiste, storeLink, profile, APP_STORE_LIVE } = require('./sprachen');
 const AUFBAU = require('./startseiten-aufbau');
 
 const [, , appPath] = process.argv;
-const src = fs.readFileSync(appPath, 'utf8');
-const start = src.indexOf('const TRANSLATIONS = {');
-if (start < 0) throw new Error('TRANSLATIONS nicht gefunden');
-const T = vm.runInNewContext('(' + src.slice(src.indexOf('{', start), src.indexOf('\n};\n', start) + 2) + ')');
+const { ladeApp, kachelTexte, testphase, preistabelle } = require('./app-texte');
+const { T, O, uebungen } = ladeApp(appPath);
 const t = T.de;
 
 const ROOT = path.resolve(__dirname, '..');
@@ -51,7 +48,9 @@ const fill = (x) =>
     .replace(/\{licenses\}/g, q(t.legalLizenzen))
     .replace(/\{entries\}/g, q(t.menuVerlauf))
     .replace(/\{sheet\}/g, q(t.steckbriefPageTitle))
-    .replace(/\{langs\}/g, LANGS.map(([c, , name]) => `<bdi lang="${c}">${name}</bdi>`).join(', '));
+    .replace(/\{trial\}/g, esc(testphase(t)))
+    .replace(/\{anzahl\}/g, ALLE.length)
+    .replace(/\{langs\}/g, ALLE.map(([c, , name]) => `<bdi lang="${c}">${name}</bdi>`).join(', '));
 const DE = AUFBAU.T.de;
 
 const setze = (html, name, inhalt, datei) => {
@@ -73,7 +72,10 @@ for (const s of SEITEN) {
     ].join('\n'), s.datei);
     html = setze(html, 'leiste', '  ' + bilderleiste('de', 0, t), s.datei);
   }
-  if (s.kacheln) html = setze(html, 'kacheln', '  ' + AUFBAU.kacheln(DE, esc), s.datei);
+  if (s.kacheln) {
+    html = setze(html, 'kacheln', '  ' + AUFBAU.kacheln(DE, kachelTexte(t, O.de), esc), s.datei);
+    html = setze(html, 'preise', '  ' + preistabelle(t, O.de, uebungen, esc), s.datei);
+  }
   if (s.fragen) {
     const alt = AUFBAU.DE_FAQ;
     html = setze(html, 'fragen', AUFBAU.fragen(DE, alt, esc, fill), s.datei);
