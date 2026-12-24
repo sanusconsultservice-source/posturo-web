@@ -1,0 +1,384 @@
+## az
+Posmova – qamət, skelet və əzələlər haqqında öyrənmək və əyani görmək üçün tətbiqdir, iPhone, iPad və Android üçün.
+Qaməti üç ölçüdə anlayın
+Posmova qaməti, skeleti və əzələləri interaktiv 3D model kimi göstərir.
+Posmova nələri bacarır
+Dəstək
+Təsisçi
+Qamət haqqında mütəxəssis biliyini gündəlik həyata gətirmək istəyirəm: məhdudiyyətlərin harada olduğunu və onların üzərində işləmək üçün hansı imkanların olduğunu aydın göstərmək – həkim və ya fizioterapevtlə birlikdə.
+Bizə birbaşa tətbiqdən də yaza bilərsiniz: {settings} › {feedback}. Məxfilik və ya alışla bağlı suallara həmişə cavab veririk.
+Cihazlar və dillər
+Posmova neçəyədir?
+Yükləmək pulsuzdur. Tam versiya abunəsiz, birdəfəlik alışdır və qiyməti 9,99 €-dur. Başqa valyutası olan ölkələrdə App Store və ya Google Play qiyməti alışdan əvvəl göstərir. {trial}
+Tam versiyanı başqa cihazda almışam. Onu necə geri qaytarım?
+{settings} bölməsini açın və {restore} düyməsinə toxunun. Alış onu etdiyiniz Apple ID və ya Google hesabına bağlıdır.
+Qeydlərim harada saxlanılır?
+Yalnız cihazınızda. Nə hesab var, nə server, onları biz də görə bilmirik. Telefonun ehtiyat nüsxəsindən (iCloud və ya Google) istifadə edirsinizsə, qeydlər onun içində olur.
+Tətbiq yenilənəndə məlumatlarım itir?
+Xeyr. Yeniləmə yalnız tətbiqin özünü əvəz edir; qeydlər, şəxslər, məşqlər və tam versiya qalır.
+Məlumatlarımı yeni cihaza köçürə bilərəm?
+Bəli. Köhnə cihazda ehtiyat nüsxə faylını ixrac edin ({settings} › {backup}) və yenisində idxal edin. Faylda sağlamlıq məlumatları var – onu yalnız özünüzün daxil ola bildiyiniz yerdə saxlayın.
+Posmova hansı cihazlarda işləyir?
+iOS 15 və ya daha yeni versiyalı iPhone və iPad-də, həmçinin Android 6 və ya daha yeni versiyalı telefon və planşetlərdə. Tətbiqə internet lazım deyil; yalnız alış və onun bərpası mağaza vasitəsilə aparılır.
+Tətbiq hansı dillərdə mövcuddur?
+{anzahl} dildə: {langs}. Dili istənilən vaxt {settings} bölməsində dəyişə bilərsiniz.
+<b>Bu veb-sayt</b> GitHub Pages-də yerləşir. Onu açdığınızda GitHub server jurnallarında texniki cəhətdən zəruri məlumatları, məsələn, IP ünvanınızı emal edir. Sayt nə kuki fayllarından, nə də analitika alətlərindən istifadə edir.
+<b>Sosial media.</b> Posmova-nın Facebook, Instagram və TikTok-da profilləri var. Onlara daxil olduqda müvafiq platforma məlumatlarınızı öz məxfilik siyasətinə uyğun emal edir.
+Tətbiqin məxfilik siyasəti: {appPrivacy}. Bu saytın və sosial media profillərimizin məxfilik siyasəti alman dilindədir: {dePrivacy}.
+Tam nəşr məlumatı: {appImprint}.
+Yenilənib
+Posmova tətbiqinin hüquqi mətnləri, tətbiqdəki versiya ilə eynidir.
+Bu sayta əlavə olaraq saytın məxfilik siyasəti (alman dilində) də aiddir.
+Ana səhifə
+## kk
+Posmova – дене қалпы, қаңқа және бұлшықеттер туралы үйренуге және көрнекі түсінуге арналған қолданба, iPhone, iPad және Android үшін.
+Дене қалпын үш өлшемде түсініңіз
+Posmova дене қалпын, қаңқаны және бұлшықеттерді интерактивті 3D модель түрінде көрсетеді.
+Posmova не істей алады
+Қолдау
+Негізін қалаушы
+Дене қалпы туралы мамандар білімін күнделікті өмірге жеткізгім келеді: шектеулер қайда екенін және олармен жұмыс істеудің қандай мүмкіндіктері бар екенін түсінікті ету – дәрігермен немесе физиотерапевтпен бірге.
+Бізге тікелей қолданбадан да жаза аласыз: {settings} › {feedback}. Құпиялылық немесе сатып алу туралы сұрақтарға әрқашан жауап береміз.
+Құрылғылар мен тілдер
+Posmova қанша тұрады?
+Жүктеп алу тегін. Толық нұсқа – жазылымсыз бір реттік сатып алу, бағасы 9,99 €. Валютасы басқа елдерде App Store немесе Google Play бағаны сатып алғанға дейін көрсетеді. {trial}
+Толық нұсқаны басқа құрылғыда сатып алғанмын. Оны қалай қайтарамын?
+{settings} бөлімін ашып, {restore} түймесін түртіңіз. Сатып алу сіз пайдаланған Apple ID немесе Google есептік жазбасына байланған.
+Жазбаларым қайда сақталады?
+Тек құрылғыңызда. Есептік жазба да, сервер де жоқ, оларды біз де көре алмаймыз. Телефонның сақтық көшірмесін (iCloud немесе Google) пайдалансаңыз, жазбалар соның ішінде болады.
+Қолданба жаңартылғанда деректерім жоғала ма?
+Жоқ. Жаңарту тек қолданбаның өзін алмастырады; жазбалар, адамдар, жаттығулар және толық нұсқа сақталады.
+Деректерімді жаңа құрылғыға көшіре аламын ба?
+Иә. Ескі құрылғыда сақтық көшірме файлын экспорттап ({settings} › {backup}), жаңасында импорттаңыз. Файлда денсаулық туралы мәліметтер бар – оны тек өзіңіз кіре алатын жерде сақтаңыз.
+Posmova қандай құрылғыларда жұмыс істейді?
+iOS 15 немесе одан жаңа нұсқасы бар iPhone мен iPad-та, сондай-ақ Android 6 немесе одан жаңа нұсқасы бар телефондар мен планшеттерде. Қолданбаға интернет қажет емес; тек сатып алу мен оны қалпына келтіру дүкен арқылы жүреді.
+Қолданба қандай тілдерде бар?
+{anzahl} тілде: {langs}. Тілді {settings} бөлімінде кез келген уақытта ауыстыра аласыз.
+<b>Бұл веб-сайт</b> GitHub Pages-те орналасқан. Оны ашқанда GitHub сервер журналдарында техникалық тұрғыдан қажетті деректерді, мысалы, IP мекенжайыңызды өңдейді. Сайт cookie файлдарын да, талдау құралдарын да пайдаланбайды.
+<b>Әлеуметтік желілер.</b> Posmova-ның Facebook, Instagram және TikTok желілерінде парақшалары бар. Оларға кіргенде тиісті платформа деректеріңізді өз құпиялылық саясатына сай өңдейді.
+Қолданбаның құпиялылық саясаты: {appPrivacy}. Осы сайт пен әлеуметтік желілердегі парақшаларымыздың құпиялылық саясаты неміс тілінде: {dePrivacy}.
+Толық баспа деректері: {appImprint}.
+Жаңартылған күні
+Posmova қолданбасының заңды мәтіндері, қолданбадағы нұсқамен бірдей.
+Бұл сайтқа қосымша сайттың құпиялылық саясаты (неміс тілінде) қолданылады.
+Басты бет
+## ha
+Posmova manhaja ce ta koyo da nuna yadda tsayuwar jiki, ƙwarangwal da tsokoki suke, don iPhone, iPad da Android.
+Ku fahimci tsayuwar jiki ta fuska uku
+Posmova tana nuna tsayuwar jiki, ƙwarangwal da tsokoki a matsayin samfurin 3D mai motsi da hannu.
+Abin da Posmova take iya yi
+Taimako
+Wanda ya kafa
+Ina so in kawo ilimin ƙwararru game da tsayuwar jiki zuwa rayuwar yau da kullum: a fahimci inda iyakokin suke da kuma hanyoyin da ake da su na aiki a kansu – tare da likitanku ko mai aikin gashin jiki.
+Kuna iya rubuto mana kai tsaye daga manhajar ma: {settings} › {feedback}. Kullum muna amsa tambayoyi game da sirri ko saya.
+Na’urori da harsuna
+Nawa ne kuɗin Posmova?
+Saukewa kyauta ne. Cikakkiyar sigar ana sayenta sau ɗaya ne ba tare da biyan kuɗin wata-wata ba, kuma kuɗinta €9.99 ne. A ƙasashen da suke amfani da wani kuɗi, App Store ko Google Play yana nuna farashin kafin ku saya. {trial}
+Na sayi cikakkiyar sigar a wata na’ura. Yaya zan dawo da ita?
+Ku buɗe {settings} ku taɓa {restore}. Sayen yana haɗe da Apple ID ko asusun Google da kuka saya da shi.
+A ina ake ajiye shigarwoyina?
+A na’urarku kawai. Babu asusu, babu sabar, mu ma ba ma iya ganinsu. Idan kuna amfani da ajiyar waya (iCloud ko Google), shigarwoyin suna cikinta.
+Shin bayanaina za su ɓace idan aka sabunta manhajar?
+A’a. Sabuntawa tana canja manhajar ne kawai; shigarwoyi, mutane, atisaye da cikakkiyar sigar suna nan.
+Zan iya mayar da bayanaina zuwa sabuwar na’ura?
+I. Ku fitar da fayil ɗin ajiya a tsohuwar na’urar ({settings} › {backup}), sannan ku shigar da shi a sabuwar. Fayil ɗin yana ɗauke da bayanan lafiya – ku ajiye shi inda ku kaɗai kuke iya shiga.
+A waɗanne na’urori Posmova take aiki?
+A iPhone da iPad masu iOS 15 ko sabo da haka, da kuma wayoyi da allunan kwamfuta masu Android 6 ko sabo da haka. Manhajar ba ta buƙatar intanet; saye da dawo da saye ne kawai suke bi ta kantin.
+A waɗanne harsuna ake samun manhajar?
+A harsuna {anzahl}: {langs}. Kuna iya canja harshe a kowane lokaci a {settings}.
+<b>Wannan shafin yanar gizo</b> yana kan GitHub Pages. Idan kuka buɗe shi, GitHub yana sarrafa bayanan da ake buƙata don aikin fasaha, kamar adireshin IP ɗinku, a rajistar sabarsa. Shafin ba ya amfani da kukis ko kayan nazari.
+<b>Kafofin sada zumunta.</b> Posmova tana da shafuka a Facebook, Instagram da TikTok. Idan kuka ziyarce su, kowane dandali yana sarrafa bayananku bisa manufar sirrinsa.
+Manufar sirrin manhajar: {appPrivacy}. Manufar sirrin wannan shafi da na shafukanmu na sada zumunta tana cikin Jamusanci: {dePrivacy}.
+Cikakken bayanin mai wallafa: {appImprint}.
+An sabunta
+Rubuce-rubucen shari’a na manhajar Posmova, daidai da waɗanda suke cikin manhajar.
+Ga wannan shafi, manufar sirrin shafin (cikin Jamusanci) ma tana aiki.
+Shafin farko
+## yo
+Posmova jẹ́ áàpù ẹ̀kọ́ àti ìfihàn nípa ìdúró ara, egungun àti iṣan, fún iPhone, iPad àti Android.
+Lóye ìdúró ara ní ìwọ̀n mẹ́ta
+Posmova ń fi ìdúró ara, egungun àti iṣan hàn gẹ́gẹ́ bí àwòṣe 3D tí o lè yí.
+Ohun tí Posmova lè ṣe
+Ìrànlọ́wọ́
+Olùdásílẹ̀
+Mo fẹ́ mú ìmọ̀ àwọn amọ̀ṣẹ́ nípa ìdúró ara wá sínú ìgbésí ayé ojoojúmọ́: kí ó yé ènìyàn ibi tí ààlà wà àti àwọn ọ̀nà tí ó wà láti ṣiṣẹ́ lé e lórí – pẹ̀lú dókítà tàbí oníṣẹ́ ìtọ́jú ara rẹ.
+O tún lè kọ̀wé sí wa tààrà láti inú áàpù: {settings} › {feedback}. A máa ń dáhùn ìbéèrè nípa ìpamọ́ tàbí ríra nígbà gbogbo.
+Ẹ̀rọ àti èdè
+Èló ni Posmova?
+Gbígbà á sílẹ̀ jẹ́ ọ̀fẹ́. Ẹ̀yà kíkún jẹ́ ríra lẹ́ẹ̀kan ṣoṣo láìsí owó oṣooṣù, iye rẹ̀ sì jẹ́ €9.99. Ní àwọn orílẹ̀-èdè tí owó wọn yàtọ̀, App Store tàbí Google Play máa ń fi iye owó hàn kí o tó rà á. {trial}
+Mo ra ẹ̀yà kíkún lórí ẹ̀rọ mìíràn. Báwo ni mo ṣe lè gbà á padà?
+Ṣí {settings} kí o sì tẹ {restore}. Ríra náà so mọ́ Apple ID tàbí àkáǹtì Google tí o fi rà á.
+Níbo ni àwọn àkọsílẹ̀ mi wà?
+Lórí ẹ̀rọ rẹ nìkan. Kò sí àkáǹtì, kò sí sáfà, àwa náà kò sì lè rí wọn. Bí o bá ń lo àfipamọ́ fóònù (iCloud tàbí Google), àwọn àkọsílẹ̀ wà nínú rẹ̀.
+Ṣé àwọn dátà mi á sọnù bí a bá ṣe ìmúdójúìwọ̀n áàpù?
+Rárá. Ìmúdójúìwọ̀n ń rọ́pò áàpù fúnra rẹ̀ nìkan; àwọn àkọsílẹ̀, ènìyàn, eré ìdárayá àti ẹ̀yà kíkún kò ní yí padà.
+Ṣé mo lè gbé dátà mi lọ sí ẹ̀rọ tuntun?
+Bẹ́ẹ̀ ni. Kó fáìlì àfipamọ́ jáde lórí ẹ̀rọ àtijọ́ ({settings} › {backup}), kí o sì kó o wọlé lórí èyí tuntun. Fáìlì náà ní ìsọfúnni ìlera nínú – fi í sí ibi tí ìwọ nìkan lè dé.
+Àwọn ẹ̀rọ wo ni Posmova ń ṣiṣẹ́ lórí?
+Lórí iPhone àti iPad tí ó ní iOS 15 tàbí èyí tó tuntun jù ú lọ, àti lórí fóònù àti tábúlẹ́ẹ̀tì tí ó ní Android 6 tàbí èyí tó tuntun jù ú lọ. Áàpù kò nílò íńtánẹ́ẹ̀tì; ríra àti gbígba ríra padà nìkan ló ń gba ọ̀dọ̀ ilé ìtajà.
+Èdè wo ni áàpù wà?
+Ní èdè {anzahl}: {langs}. O lè yí èdè padà nígbàkúgbà ní {settings}.
+<b>Ojú òpó wẹ́ẹ̀bù yìí</b> wà lórí GitHub Pages. Bí o bá ṣí i, GitHub máa ń lo dátà tí ó pọndandan fún iṣẹ́ rẹ̀, bí àdírẹ́sì IP rẹ, nínú àkọsílẹ̀ sáfà rẹ̀. Ojú òpó yìí kì í lo kúkì tàbí irinṣẹ́ ìtúpalẹ̀.
+<b>Ìkànnì àjọlò.</b> Posmova ní ojú ìwé lórí Facebook, Instagram àti TikTok. Bí o bá lọ síbẹ̀, ìkànnì náà máa ń lo dátà rẹ gẹ́gẹ́ bí ìlànà ìpamọ́ tirẹ̀.
+Ìlànà ìpamọ́ áàpù: {appPrivacy}. Ìlànà ìpamọ́ ojú òpó yìí àti ti àwọn ojú ìwé wa lórí ìkànnì àjọlò wà ní èdè Jámánì: {dePrivacy}.
+Àlàyé kíkún nípa olùtẹ̀jáde: {appImprint}.
+Ìmúdójúìwọ̀n
+Àwọn ọ̀rọ̀ òfin áàpù Posmova, bákan náà pẹ̀lú èyí tó wà nínú áàpù.
+Ní àfikún, ìlànà ìpamọ́ ojú òpó (ní èdè Jámánì) kan ojú òpó yìí.
+Ojú ìwé àkọ́kọ́
+## ml
+ശരീരനില, അസ്ഥികൂടം, പേശികൾ എന്നിവയെക്കുറിച്ച് പഠിക്കാനും കണ്ടു മനസ്സിലാക്കാനുമുള്ള ആപ്പാണ് Posmova, iPhone, iPad, Android എന്നിവയ്ക്ക്.
+ശരീരനില ത്രിമാനത്തിൽ മനസ്സിലാക്കൂ
+Posmova ശരീരനിലയും അസ്ഥികൂടവും പേശികളും ഇന്ററാക്ടീവ് 3D മോഡലായി കാണിക്കുന്നു.
+Posmovaയ്ക്ക് എന്തെല്ലാം ചെയ്യാനാകും
+സഹായം
+സ്ഥാപകൻ
+ശരീരനിലയെക്കുറിച്ചുള്ള വിദഗ്ധരുടെ അറിവ് ദൈനംദിന ജീവിതത്തിലേക്ക് എത്തിക്കാനാണ് എന്റെ ആഗ്രഹം: പരിമിതികൾ എവിടെയാണെന്നും അവയിൽ പ്രവർത്തിക്കാൻ എന്തെല്ലാം വഴികളുണ്ടെന്നും വ്യക്തമാക്കുക – നിങ്ങളുടെ ഡോക്ടറോടോ ഫിസിയോതെറാപ്പിസ്റ്റിനോടോ ചേർന്ന്.
+ആപ്പിൽ നിന്ന് നേരിട്ടും നിങ്ങൾക്ക് ഞങ്ങൾക്ക് എഴുതാം: {settings} › {feedback}. സ്വകാര്യതയെയോ വാങ്ങലിനെയോ കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് ഞങ്ങൾ എപ്പോഴും മറുപടി നൽകും.
+ഉപകരണങ്ങളും ഭാഷകളും
+Posmovaയുടെ വില എത്രയാണ്?
+ഡൗൺലോഡ് സൗജന്യമാണ്. പൂർണ്ണ പതിപ്പ് സബ്സ്ക്രിപ്ഷനില്ലാത്ത ഒറ്റത്തവണ വാങ്ങലാണ്; വില €9.99. മറ്റു കറൻസികളുള്ള രാജ്യങ്ങളിൽ App Store അല്ലെങ്കിൽ Google Play വാങ്ങുന്നതിനു മുമ്പ് വില കാണിക്കും. {trial}
+പൂർണ്ണ പതിപ്പ് മറ്റൊരു ഉപകരണത്തിലാണ് വാങ്ങിയത്. അത് എങ്ങനെ തിരികെ കിട്ടും?
+{settings} തുറന്ന് {restore} ടാപ്പ് ചെയ്യുക. നിങ്ങൾ വാങ്ങാൻ ഉപയോഗിച്ച Apple ID-യുമായോ Google അക്കൗണ്ടുമായോ വാങ്ങൽ ബന്ധിപ്പിച്ചിരിക്കുന്നു.
+എന്റെ എൻട്രികൾ എവിടെയാണ് സൂക്ഷിക്കുന്നത്?
+നിങ്ങളുടെ ഉപകരണത്തിൽ മാത്രം. അക്കൗണ്ടോ സെർവറോ ഇല്ല, ഞങ്ങൾക്കും അവ കാണാനാവില്ല. ഫോണിന്റെ ബാക്കപ്പ് (iCloud അല്ലെങ്കിൽ Google) ഉപയോഗിക്കുന്നുണ്ടെങ്കിൽ എൻട്രികൾ അതിൽ ഉണ്ടാകും.
+ആപ്പ് അപ്ഡേറ്റ് ചെയ്യുമ്പോൾ എന്റെ ഡാറ്റ നഷ്ടപ്പെടുമോ?
+ഇല്ല. അപ്ഡേറ്റ് ആപ്പിനെ മാത്രമാണ് മാറ്റുന്നത്; എൻട്രികളും വ്യക്തികളും വ്യായാമങ്ങളും പൂർണ്ണ പതിപ്പും അതേപടി തുടരും.
+എന്റെ ഡാറ്റ പുതിയ ഉപകരണത്തിലേക്ക് മാറ്റാനാകുമോ?
+ഉവ്വ്. പഴയ ഉപകരണത്തിൽ ബാക്കപ്പ് ഫയൽ എക്സ്പോർട്ട് ചെയ്ത് ({settings} › {backup}) പുതിയതിൽ ഇംപോർട്ട് ചെയ്യുക. ഫയലിൽ ആരോഗ്യവിവരങ്ങളുണ്ട് – നിങ്ങൾക്കു മാത്രം തുറക്കാനാകുന്ന സ്ഥലത്ത് സൂക്ഷിക്കുക.
+Posmova ഏതെല്ലാം ഉപകരണങ്ങളിൽ പ്രവർത്തിക്കും?
+iOS 15 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പുള്ള iPhone, iPad എന്നിവയിലും Android 6 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പുള്ള ഫോണുകളിലും ടാബ്ലെറ്റുകളിലും. ആപ്പിന് ഇന്റർനെറ്റ് ആവശ്യമില്ല; വാങ്ങലും അത് വീണ്ടെടുക്കലും മാത്രമേ സ്റ്റോർ വഴി നടക്കൂ.
+ആപ്പ് ഏതെല്ലാം ഭാഷകളിൽ ലഭ്യമാണ്?
+{anzahl} ഭാഷകളിൽ: {langs}. {settings} എന്നതിൽ എപ്പോൾ വേണമെങ്കിലും ഭാഷ മാറ്റാം.
+<b>ഈ വെബ്സൈറ്റ്</b> GitHub Pages-ലാണുള്ളത്. നിങ്ങൾ ഇത് തുറക്കുമ്പോൾ, നിങ്ങളുടെ IP വിലാസം പോലുള്ള സാങ്കേതികമായി ആവശ്യമായ ഡാറ്റ GitHub അതിന്റെ സെർവർ ലോഗുകളിൽ പ്രോസസ്സ് ചെയ്യുന്നു. ഈ വെബ്സൈറ്റ് കുക്കികളോ വിശകലന ഉപകരണങ്ങളോ ഉപയോഗിക്കുന്നില്ല.
+<b>സോഷ്യൽ മീഡിയ.</b> Facebook, Instagram, TikTok എന്നിവയിൽ Posmovaയ്ക്ക് പ്രൊഫൈലുകളുണ്ട്. നിങ്ങൾ അവ സന്ദർശിക്കുമ്പോൾ, അതത് പ്ലാറ്റ്ഫോം സ്വന്തം സ്വകാര്യതാ നയമനുസരിച്ച് നിങ്ങളുടെ ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്നു.
+ആപ്പിന്റെ സ്വകാര്യതാ നയം: {appPrivacy}. ഈ വെബ്സൈറ്റിന്റെയും ഞങ്ങളുടെ സോഷ്യൽ മീഡിയ പ്രൊഫൈലുകളുടെയും സ്വകാര്യതാ നയം ജർമൻ ഭാഷയിലാണ്: {dePrivacy}.
+പ്രസാധകന്റെ പൂർണ്ണ വിവരങ്ങൾ: {appImprint}.
+അവസാനം പുതുക്കിയത്
+Posmova ആപ്പിന്റെ നിയമപരമായ പാഠങ്ങൾ, ആപ്പിലുള്ള പതിപ്പിനു സമാനം.
+ഈ വെബ്സൈറ്റിന് വെബ്സൈറ്റിന്റെ സ്വകാര്യതാ നയവും (ജർമൻ ഭാഷയിൽ) ബാധകമാണ്.
+ഹോം
+## or
+Posmova ହେଉଛି ଶରୀର ଭଙ୍ଗୀ, କଙ୍କାଳ ଓ ମାଂସପେଶୀ ବିଷୟରେ ଶିଖିବା ଏବଂ ଦେଖି ବୁଝିବା ପାଇଁ ଏକ ଆପ୍, iPhone, iPad ଓ Android ପାଇଁ।
+ଶରୀର ଭଙ୍ଗୀକୁ ତିନି ମାତ୍ରାରେ ବୁଝନ୍ତୁ
+Posmova ଶରୀର ଭଙ୍ଗୀ, କଙ୍କାଳ ଓ ମାଂସପେଶୀକୁ ଇଣ୍ଟରାକ୍ଟିଭ୍ 3D ମଡେଲ ଭାବେ ଦେଖାଏ।
+Posmova କ’ଣ କରିପାରେ
+ସହାୟତା
+ପ୍ରତିଷ୍ଠାତା
+ଶରୀର ଭଙ୍ଗୀ ବିଷୟରେ ବିଶେଷଜ୍ଞଙ୍କ ଜ୍ଞାନକୁ ଦୈନନ୍ଦିନ ଜୀବନକୁ ଆଣିବାକୁ ମୁଁ ଚାହେଁ: ସୀମା କେଉଁଠି ଅଛି ଏବଂ ତାହା ଉପରେ କାମ କରିବାର କେଉଁ ଉପାୟ ଅଛି, ତାହା ସ୍ପଷ୍ଟ କରିବା – ଆପଣଙ୍କ ଡାକ୍ତର କିମ୍ବା ଫିଜିଓଥେରାପିଷ୍ଟଙ୍କ ସହ ମିଶି।
+ଆପଣ ସିଧା ଆପ୍‌ରୁ ମଧ୍ୟ ଆମକୁ ଲେଖିପାରିବେ: {settings} › {feedback}। ଗୋପନୀୟତା କିମ୍ବା କ୍ରୟ ବିଷୟକ ପ୍ରଶ୍ନର ଉତ୍ତର ଆମେ ସବୁବେଳେ ଦେଉ।
+ଡିଭାଇସ୍ ଓ ଭାଷା
+Posmovaର ମୂଲ୍ୟ କେତେ?
+ଡାଉନଲୋଡ୍ ମାଗଣା। ସମ୍ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ବିନା ସବସ୍କ୍ରିପସନରେ ଥରଟିଏର କ୍ରୟ ଏବଂ ଏହାର ମୂଲ୍ୟ €9.99। ଅନ୍ୟ ମୁଦ୍ରା ଥିବା ଦେଶରେ App Store କିମ୍ବା Google Play କ୍ରୟ ପୂର୍ବରୁ ମୂଲ୍ୟ ଦେଖାଏ। {trial}
+ମୁଁ ସମ୍ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ଅନ୍ୟ ଏକ ଡିଭାଇସରେ କିଣିଛି। ଏହାକୁ କିପରି ଫେରି ପାଇବି?
+{settings} ଖୋଲନ୍ତୁ ଏବଂ {restore} ଟ୍ୟାପ୍ କରନ୍ତୁ। ଆପଣ ଯେଉଁ Apple ID କିମ୍ବା Google ଖାତାରେ କିଣିଥିଲେ, କ୍ରୟ ତାହା ସହ ଯୋଡ଼ା ଅଛି।
+ମୋର ଏଣ୍ଟ୍ରି କେଉଁଠି ସଞ୍ଚିତ ହୁଏ?
+କେବଳ ଆପଣଙ୍କ ଡିଭାଇସରେ। କୌଣସି ଖାତା ନାହିଁ, କୌଣସି ସର୍ଭର ନାହିଁ, ଆମେ ମଧ୍ୟ ତାହା ଦେଖିପାରୁ ନାହୁଁ। ଆପଣ ଫୋନର ବ୍ୟାକଅପ୍ (iCloud କିମ୍ବା Google) ବ୍ୟବହାର କଲେ, ଏଣ୍ଟ୍ରି ସେଥିରେ ଥାଏ।
+ଆପ୍ ଅପଡେଟ୍ ହେଲେ ମୋର ଡାଟା ଚାଲିଯିବ କି?
+ନା। ଅପଡେଟ୍ କେବଳ ଆପ୍‌କୁ ବଦଳାଏ; ଏଣ୍ଟ୍ରି, ବ୍ୟକ୍ତି, ବ୍ୟାୟାମ ଓ ସମ୍ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ରହିଥାଏ।
+ମୋର ଡାଟା ନୂଆ ଡିଭାଇସକୁ ନେଇହେବ କି?
+ହଁ। ପୁରୁଣା ଡିଭାଇସରେ ବ୍ୟାକଅପ୍ ଫାଇଲ୍ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ ({settings} › {backup}) ଏବଂ ନୂଆଟିରେ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ। ଫାଇଲରେ ସ୍ୱାସ୍ଥ୍ୟ ସମ୍ବନ୍ଧୀୟ ସୂଚନା ଥାଏ – ଏହାକୁ ଏପରି ସ୍ଥାନରେ ରଖନ୍ତୁ ଯେଉଁଠି କେବଳ ଆପଣ ଖୋଲିପାରିବେ।
+Posmova କେଉଁ ଡିଭାଇସରେ ଚାଲେ?
+iOS 15 କିମ୍ବା ତା’ପର ସଂସ୍କରଣ ଥିବା iPhone ଓ iPadରେ, ଏବଂ Android 6 କିମ୍ବା ତା’ପର ସଂସ୍କରଣ ଥିବା ଫୋନ ଓ ଟାବଲେଟରେ। ଆପ୍‌କୁ ଇଣ୍ଟରନେଟ୍ ଦରକାର ନାହିଁ; କେବଳ କ୍ରୟ ଓ ତାହାର ପୁନରୁଦ୍ଧାର ଷ୍ଟୋର୍ ମାଧ୍ୟମରେ ହୁଏ।
+ଆପ୍ କେଉଁ ଭାଷାରେ ଉପଲବ୍ଧ?
+{anzahl}ଟି ଭାଷାରେ: {langs}। ଆପଣ {settings}ରେ ଯେକୌଣସି ସମୟରେ ଭାଷା ବଦଳାଇପାରିବେ।
+<b>ଏହି ୱେବସାଇଟ୍</b> GitHub Pagesରେ ଅଛି। ଆପଣ ଏହାକୁ ଖୋଲିଲେ, GitHub ଆପଣଙ୍କ IP ଠିକଣା ଭଳି ବୈଷୟିକ ଭାବେ ଆବଶ୍ୟକ ଡାଟା ନିଜ ସର୍ଭର ଲଗରେ ପ୍ରକ୍ରିୟାକରଣ କରେ। ଏହି ୱେବସାଇଟ୍ କୁକି କିମ୍ବା ବିଶ୍ଳେଷଣ ଉପକରଣ ବ୍ୟବହାର କରେ ନାହିଁ।
+<b>ସୋସିଆଲ୍ ମିଡିଆ।</b> Facebook, Instagram ଓ TikTokରେ Posmovaର ପ୍ରୋଫାଇଲ୍ ଅଛି। ଆପଣ ସେଗୁଡ଼ିକୁ ଦେଖିଲେ, ସମ୍ପୃକ୍ତ ପ୍ଲାଟଫର୍ମ ନିଜର ଗୋପନୀୟତା ନୀତି ଅନୁସାରେ ଆପଣଙ୍କ ଡାଟା ପ୍ରକ୍ରିୟାକରଣ କରେ।
+ଆପ୍‌ର ଗୋପନୀୟତା ନୀତି: {appPrivacy}। ଏହି ୱେବସାଇଟ୍ ଏବଂ ଆମ ସୋସିଆଲ୍ ମିଡିଆ ପ୍ରୋଫାଇଲର ଗୋପନୀୟତା ନୀତି ଜର୍ମାନ ଭାଷାରେ ଅଛି: {dePrivacy}।
+ପ୍ରକାଶକଙ୍କ ସମ୍ପୂର୍ଣ୍ଣ ସୂଚନା: {appImprint}।
+ଶେଷ ଅପଡେଟ୍
+Posmova ଆପ୍‌ର ଆଇନଗତ ଲେଖା, ଆପରେ ଥିବା ସଂସ୍କରଣ ସହ ସମାନ।
+ଏହି ୱେବସାଇଟ୍ ପାଇଁ ଅତିରିକ୍ତ ଭାବେ ୱେବସାଇଟର ଗୋପନୀୟତା ନୀତି (ଜର୍ମାନ ଭାଷାରେ) ଲାଗୁ ହୁଏ।
+ମୂଳ ପୃଷ୍ଠା
+## am
+Posmova ስለ ሰውነት አቋም፣ አጽም እና ጡንቻዎች ለመማርና በምስል ለመረዳት የሚያግዝ መተግበሪያ ነው፣ ለiPhone፣ iPad እና Android።
+የሰውነት አቋምን በሦስት ልኬት ይረዱ
+Posmova የሰውነት አቋምን፣ አጽምን እና ጡንቻዎችን በይነተገናኝ 3D ሞዴል ያሳያል።
+Posmova ምን ማድረግ ይችላል
+ድጋፍ
+መስራች
+ስለ ሰውነት አቋም ያለውን የባለሙያዎች እውቀት ወደ ዕለት ተዕለት ሕይወት ማምጣት እፈልጋለሁ፦ ገደቦቹ የት እንዳሉና በእነሱ ላይ ለመሥራት ምን አማራጮች እንዳሉ ግልጽ ማድረግ – ከሐኪምዎ ወይም ከፊዚዮቴራፒስትዎ ጋር በመሆን።
+በቀጥታ ከመተግበሪያው ሊጽፉልንም ይችላሉ፦ {settings} › {feedback}። ስለ ግላዊነት ወይም ስለ ግዢ ለሚነሱ ጥያቄዎች ሁልጊዜ መልስ እንሰጣለን።
+መሣሪያዎች እና ቋንቋዎች
+Posmova ዋጋው ስንት ነው?
+ማውረድ ነጻ ነው። ሙሉ ስሪቱ ያለ ደንበኝነት ምዝገባ የአንድ ጊዜ ግዢ ሲሆን ዋጋው €9.99 ነው። ሌላ ገንዘብ በሚጠቀሙ አገሮች App Store ወይም Google Play ዋጋውን ከግዢው በፊት ያሳያል። {trial}
+ሙሉ ስሪቱን በሌላ መሣሪያ ገዝቻለሁ። እንዴት መልሼ አገኘዋለሁ?
+{settings} ከፍተው {restore} የሚለውን ይንኩ። ግዢው ከገዙበት Apple ID ወይም Google መለያ ጋር የተገናኘ ነው።
+መዝገቦቼ የት ይቀመጣሉ?
+በመሣሪያዎ ላይ ብቻ። መለያም አገልጋይም የለም፣ እኛም ልናያቸው አንችልም። የስልኩን ምትኬ (iCloud ወይም Google) የሚጠቀሙ ከሆነ መዝገቦቹ በውስጡ ይካተታሉ።
+መተግበሪያው ሲዘመን ውሂቤ ይጠፋል?
+አይጠፋም። ማዘመን መተግበሪያውን ብቻ ይተካል፤ መዝገቦች፣ ሰዎች፣ ልምምዶች እና ሙሉ ስሪቱ እንዳሉ ይቆያሉ።
+ውሂቤን ወደ አዲስ መሣሪያ ማዛወር እችላለሁ?
+አዎ። በአሮጌው መሣሪያ ላይ የምትኬ ፋይሉን ወደ ውጭ ይላኩ ({settings} › {backup}) እና በአዲሱ ላይ ያስገቡት። ፋይሉ የጤና መረጃ ይዟል – እርስዎ ብቻ ሊደርሱበት በሚችሉት ቦታ ያስቀምጡት።
+Posmova በየትኞቹ መሣሪያዎች ላይ ይሠራል?
+iOS 15 ወይም ከዚያ በኋላ ባላቸው iPhone እና iPad፣ እንዲሁም Android 6 ወይም ከዚያ በኋላ ባላቸው ስልኮችና ታብሌቶች ላይ። መተግበሪያው ኢንተርኔት አያስፈልገውም፤ ግዢና ግዢን መመለስ ብቻ በመደብሩ በኩል ይከናወናሉ።
+መተግበሪያው በየትኞቹ ቋንቋዎች ይገኛል?
+በ{anzahl} ቋንቋዎች፦ {langs}። ቋንቋውን በማንኛውም ጊዜ በ{settings} ውስጥ መቀየር ይችላሉ።
+<b>ይህ ድረ-ገጽ</b> በGitHub Pages ላይ ይገኛል። ሲከፍቱት GitHub እንደ IP አድራሻዎ ያለ በቴክኒክ አስፈላጊ የሆነ ውሂብ በአገልጋይ መዝገቦቹ ውስጥ ያስኬዳል። ድረ-ገጹ ኩኪዎችንም ሆነ የትንታኔ መሣሪያዎችን አይጠቀምም።
+<b>ማኅበራዊ ሚዲያ።</b> Posmova በFacebook፣ Instagram እና TikTok ላይ ገጾች አሉት። ሲጎበኟቸው የሚመለከተው መድረክ ውሂብዎን በራሱ የግላዊነት መመሪያ መሠረት ያስኬዳል።
+የመተግበሪያው የግላዊነት መመሪያ፦ {appPrivacy}። የዚህ ድረ-ገጽና የማኅበራዊ ሚዲያ ገጾቻችን የግላዊነት መመሪያ በጀርመንኛ ነው፦ {dePrivacy}።
+የአሳታሚው ሙሉ መረጃ፦ {appImprint}።
+የተዘመነው
+የPosmova መተግበሪያ ሕጋዊ ጽሑፎች፣ በመተግበሪያው ውስጥ ካለው ስሪት ጋር አንድ ዓይነት ናቸው።
+ለዚህ ድረ-ገጽ በተጨማሪ የድረ-ገጹ የግላዊነት መመሪያ (በጀርመንኛ) ይሠራል።
+መነሻ
+## bs
+Posmova je aplikacija za učenje i vizualizaciju držanja, skeleta i mišića, za iPhone, iPad i Android.
+Razumite držanje, u tri dimenzije
+Posmova prikazuje držanje, skelet i mišiće kao interaktivni 3D model.
+Šta Posmova može
+Podrška
+Osnivač
+Želim stručno znanje o držanju prenijeti u svakodnevni život: učiniti razumljivim gdje su ograničenja i koje mogućnosti postoje da se na njima radi – zajedno s ljekarom ili fizioterapeutom.
+Možete nam pisati i direktno iz aplikacije: {settings} › {feedback}. Na pitanja o privatnosti ili kupovini uvijek odgovaramo.
+Uređaji i jezici
+Koliko košta Posmova?
+Preuzimanje je besplatno. Puna verzija je jednokratna kupovina bez pretplate i košta 9,99 €. U zemljama s drugom valutom App Store ili Google Play prikazuje cijenu prije kupovine. {trial}
+Puna verzija je kupljena na drugom uređaju. Kako da je vratim?
+Otvorite {settings} i dodirnite {restore}. Kupovina je vezana za Apple ID ili Google račun kojim je obavljena.
+Gdje se čuvaju moji zapisi?
+Samo na vašem uređaju. Nema ni računa ni servera, a ne možemo ih vidjeti ni mi. Ako koristite sigurnosnu kopiju telefona (iCloud ili Google), zapisi su u njoj.
+Hoću li izgubiti podatke kada se aplikacija ažurira?
+Ne. Ažuriranje zamjenjuje samo aplikaciju; zapisi, osobe, vježbe i puna verzija ostaju.
+Mogu li prenijeti podatke na novi uređaj?
+Da. Na starom uređaju izvezite datoteku sigurnosne kopije ({settings} › {backup}) i uvezite je na novom. Datoteka sadrži zdravstvene podatke – čuvajte je tamo gdje samo vi imate pristup.
+Na kojim uređajima radi Posmova?
+Na iPhoneu i iPadu sa sistemom iOS 15 ili novijim te na telefonima i tabletima sa sistemom Android 6 ili novijim. Aplikaciji ne treba internet; samo kupovina i njeno vraćanje idu preko prodavnice.
+Na kojim jezicima je aplikacija dostupna?
+Broj jezika: {anzahl} ({langs}). Jezik možete promijeniti u svakom trenutku pod {settings}.
+<b>Ova web stranica</b> nalazi se na GitHub Pages. Kada je otvorite, GitHub u zapisnicima servera obrađuje tehnički potrebne podatke, kao što je vaša IP adresa. Stranica ne koristi kolačiće ni alate za analizu.
+<b>Društvene mreže.</b> Posmova ima profile na Facebooku, Instagramu i TikToku. Kada ih posjetite, dotična platforma obrađuje vaše podatke prema vlastitim pravilima privatnosti.
+Pravila privatnosti aplikacije: {appPrivacy}. Pravila privatnosti za ovu stranicu i naše profile na društvenim mrežama dostupna su na njemačkom: {dePrivacy}.
+Potpuni podaci o izdavaču: {appImprint}.
+Ažurirano
+Pravni tekstovi aplikacije Posmova, istovjetni verziji u aplikaciji.
+Za ovu web stranicu dodatno vrijede pravila privatnosti stranice (na njemačkom).
+Početna
+## gl
+Posmova é unha aplicación para aprender e visualizar a postura, o esqueleto e os músculos, para iPhone, iPad e Android.
+Entende a postura, en tres dimensións
+Posmova amosa a postura, o esqueleto e os músculos como un modelo 3D interactivo.
+Que pode facer Posmova
+Axuda
+Fundador
+Quero levar o coñecemento especializado sobre a postura á vida cotiá: facer comprensible onde están as limitacións e que opcións hai para traballar nelas, xunto co teu médico ou fisioterapeuta.
+Tamén podes escribirnos directamente desde a aplicación: {settings} › {feedback}. Sempre respondemos as preguntas sobre a privacidade ou unha compra.
+Dispositivos e idiomas
+Canto custa Posmova?
+A descarga é de balde. A versión completa é unha compra única, sen subscrición, e custa 9,99 €. Nos países con outra moeda, App Store ou Google Play amosa o prezo antes da compra. {trial}
+Merquei a versión completa noutro dispositivo. Como a recupero?
+Abre {settings} e toca {restore}. A compra está vinculada ao Apple ID ou á conta de Google coa que a fixeches.
+Onde se gardan os meus rexistros?
+Só no teu dispositivo. Non hai conta nin servidor, e nós tampouco podemos velos. Se usas a copia de seguranza do teléfono (iCloud ou Google), os rexistros forman parte dela.
+Perderei os meus datos cando se actualice a aplicación?
+Non. Unha actualización só substitúe a propia aplicación; os rexistros, as persoas, os exercicios e a versión completa consérvanse.
+Podo pasar os meus datos a un dispositivo novo?
+Si. Exporta un ficheiro de copia de seguranza no dispositivo antigo ({settings} › {backup}) e impórtao no novo. O ficheiro contén información sobre a saúde: gárdao nun lugar ao que só ti teñas acceso.
+En que dispositivos funciona Posmova?
+En iPhone e iPad con iOS 15 ou posterior, e en teléfonos e tabletas con Android 6 ou posterior. A aplicación non precisa internet; só a compra e a súa restauración pasan pola tenda.
+En que idiomas está dispoñible a aplicación?
+En {anzahl} idiomas: {langs}. Podes cambiar o idioma en calquera momento en {settings}.
+<b>Este sitio web</b> está aloxado en GitHub Pages. Cando o abres, GitHub trata nos rexistros do seu servidor datos tecnicamente necesarios, como o teu enderezo IP. O sitio non usa cookies nin ferramentas de análise.
+<b>Redes sociais.</b> Posmova ten perfís en Facebook, Instagram e TikTok. Cando os visitas, a plataforma correspondente trata os teus datos segundo a súa propia política de privacidade.
+Política de privacidade da aplicación: {appPrivacy}. A política de privacidade deste sitio e dos nosos perfís nas redes sociais está en alemán: {dePrivacy}.
+Aviso legal completo: {appImprint}.
+Actualizado
+Textos legais da aplicación Posmova, idénticos á versión que hai na aplicación.
+A este sitio web aplícaselle ademais a política de privacidade do sitio (en alemán).
+Inicio
+## eu
+Posmova gorputz-jarrerari, hezurdurari eta muskuluei buruz ikasteko eta horiek ikusteko aplikazioa da, iPhone, iPad eta Android gailuetarako.
+Ulertu gorputz-jarrera, hiru dimentsiotan
+Posmovak gorputz-jarrera, hezurdura eta muskuluak 3D eredu interaktibo gisa erakusten ditu.
+Zer egin dezakeen Posmovak
+Laguntza
+Sortzailea
+Gorputz-jarrerari buruzko adituen ezagutza eguneroko bizitzara ekarri nahi dut: ulergarri egitea non dauden mugak eta zer aukera dauden horiek lantzeko, medikuarekin edo fisioterapeutarekin batera.
+Aplikaziotik zuzenean ere idatz diezagukezu: {settings} › {feedback}. Pribatutasunari edo erosketa bati buruzko galderei beti erantzuten diegu.
+Gailuak eta hizkuntzak
+Zenbat balio du Posmovak?
+Deskarga doakoa da. Bertsio osoa behin bakarrik erosten da, harpidetzarik gabe, eta 9,99 € balio du. Beste moneta bat duten herrialdeetan, App Store edo Google Play dendak erosi aurretik erakusten du prezioa. {trial}
+Beste gailu batean erosi nuen bertsio osoa. Nola berreskuratuko dut?
+Ireki {settings} eta sakatu {restore}. Erosketa hura egiteko erabili zenuen Apple IDari edo Google kontuari lotuta dago.
+Non gordetzen dira nire erregistroak?
+Zure gailuan bakarrik. Ez dago konturik, ez zerbitzaririk, eta guk ere ezin ditugu ikusi. Telefonoaren babeskopia (iCloud edo Google) erabiltzen baduzu, erregistroak haren barruan daude.
+Nire datuak galduko dira aplikazioa eguneratzean?
+Ez. Eguneratzeak aplikazioa bera bakarrik ordezten du; erregistroak, pertsonak, ariketak eta bertsio osoa gorde egiten dira.
+Eraman ditzaket datuak gailu berri batera?
+Bai. Esportatu babeskopia-fitxategia gailu zaharrean ({settings} › {backup}) eta inportatu berrian. Fitxategiak osasun-informazioa dauka: gorde zuk bakarrik atzi dezakezun leku batean.
+Zer gailutan dabil Posmova?
+iOS 15 edo berriagoa duten iPhone eta iPad gailuetan, eta Android 6 edo berriagoa duten telefono eta tabletetan. Aplikazioak ez du internetik behar; erosketa eta haren berreskurapena bakarrik egiten dira dendaren bidez.
+Zer hizkuntzatan dago aplikazioa?
+{anzahl} hizkuntzatan: {langs}. Hizkuntza edozein unetan alda dezakezu, {settings} atalean.
+<b>Webgune hau</b> GitHub Pages zerbitzuan dago. Irekitzen duzunean, GitHubek teknikoki beharrezkoak diren datuak tratatzen ditu bere zerbitzariaren erregistroetan, hala nola zure IP helbidea. Webguneak ez du cookierik ez analisi-tresnarik erabiltzen.
+<b>Sare sozialak.</b> Posmovak profilak ditu Facebooken, Instagramen eta TikToken. Horiek bisitatzen dituzunean, dagokion plataformak bere pribatutasun-politikaren arabera tratatzen ditu zure datuak.
+Aplikazioaren pribatutasun-politika: {appPrivacy}. Webgune honen eta sare sozialetako gure profilen pribatutasun-politika alemanez dago: {dePrivacy}.
+Lege-ohar osoa: {appImprint}.
+Eguneratze-data
+Posmova aplikazioaren lege-testuak, aplikazioko bertsioaren berdinak.
+Webgune honi, gainera, webgunearen pribatutasun-politika (alemanez) aplikatzen zaio.
+Hasiera
+## af
+Posmova is ’n leer- en visualiseringsapp oor liggaamshouding, skelet en spiere, vir iPhone, iPad en Android.
+Verstaan liggaamshouding, in drie dimensies
+Posmova wys liggaamshouding, skelet en spiere as ’n interaktiewe 3D-model.
+Wat Posmova kan doen
+Hulp
+Stigter
+Ek wil vakkennis oor liggaamshouding na die alledaagse lewe bring: verstaanbaar maak waar die beperkings lê en watter moontlikhede daar is om daaraan te werk – saam met jou dokter of fisioterapeut.
+Jy kan ook direk uit die app aan ons skryf: {settings} › {feedback}. Vrae oor privaatheid of ’n aankoop beantwoord ons altyd.
+Toestelle en tale
+Wat kos Posmova?
+Die aflaai is gratis. Die volledige weergawe is ’n eenmalige aankoop sonder intekening en kos €9,99. In lande met ’n ander geldeenheid wys die App Store of Google Play die prys voordat jy koop. {trial}
+Ek het die volledige weergawe op ’n ander toestel gekoop. Hoe kry ek dit terug?
+Maak {settings} oop en tik op {restore}. Die aankoop is gekoppel aan die Apple ID of Google-rekening waarmee jy gekoop het.
+Waar word my inskrywings gestoor?
+Slegs op jou toestel. Daar is geen rekening en geen bediener nie, en ons kan dit ook nie sien nie. As jy jou foon se rugsteun (iCloud of Google) gebruik, is die inskrywings deel daarvan.
+Verloor ek my data wanneer die app bygewerk word?
+Nee. ’n Bywerking vervang net die app self; inskrywings, persone, oefeninge en die volledige weergawe bly behoue.
+Kan ek my data na ’n nuwe toestel oordra?
+Ja. Voer ’n rugsteunlêer op die ou toestel uit ({settings} › {backup}) en voer dit op die nuwe een in. Die lêer bevat gesondheidsinligting – bewaar dit waar net jy toegang het.
+Op watter toestelle werk Posmova?
+Op iPhone en iPad met iOS 15 of later, en op fone en tablette met Android 6 of later. Die app het nie internet nodig nie; net die aankoop en die herstel daarvan loop deur die winkel.
+In watter tale is die app beskikbaar?
+In {anzahl} tale: {langs}. Jy kan die taal enige tyd onder {settings} verander.
+<b>Hierdie webwerf</b> word op GitHub Pages gehuisves. Wanneer jy dit oopmaak, verwerk GitHub tegnies noodsaaklike data, soos jou IP-adres, in sy bedienerlogs. Die webwerf gebruik geen koekies en geen ontledingsnutsmiddels nie.
+<b>Sosiale media.</b> Posmova het profiele op Facebook, Instagram en TikTok. Wanneer jy dit besoek, verwerk die betrokke platform jou data volgens sy eie privaatheidsbeleid.
+Privaatheidsbeleid van die app: {appPrivacy}. Die privaatheidsbeleid van hierdie webwerf en ons profiele op sosiale media is in Duits: {dePrivacy}.
+Volledige uitgewersinligting: {appImprint}.
+Bygewerk
+Regstekste van die app Posmova, identies aan die weergawe in die app.
+Vir hierdie webwerf geld ook die webwerf se privaatheidsbeleid (in Duits).
+Tuis
+## hy
+Posmova-ն կեցվածքի, կմախքի և մկանների մասին սովորելու և տեսողաբար հասկանալու հավելված է՝ iPhone-ի, iPad-ի և Android-ի համար։
+Հասկացեք կեցվածքը երեք չափումով
+Posmova-ն կեցվածքը, կմախքը և մկանները ցույց է տալիս որպես ինտերակտիվ 3D մոդել։
+Ինչ կարող է Posmova-ն
+Աջակցություն
+Հիմնադիր
+Ուզում եմ կեցվածքի մասին մասնագիտական գիտելիքը բերել առօրյա կյանք՝ հասկանալի դարձնել, թե որտեղ են սահմանափակումները և ինչ հնարավորություններ կան դրանց վրա աշխատելու՝ բժշկի կամ ֆիզիոթերապևտի հետ միասին։
+Կարող եք մեզ գրել նաև անմիջապես հավելվածից՝ {settings} › {feedback}։ Գաղտնիության կամ գնման վերաբերյալ հարցերին միշտ պատասխանում ենք։
+Սարքեր և լեզուներ
+Որքա՞ն արժե Posmova-ն։
+Ներբեռնումն անվճար է։ Լրիվ տարբերակը միանվագ գնում է՝ առանց բաժանորդագրության, և արժե 9,99 €։ Այլ արժույթ ունեցող երկրներում App Store-ը կամ Google Play-ը գինը ցույց է տալիս գնումից առաջ։ {trial}
+Լրիվ տարբերակը գնել եմ մեկ այլ սարքում։ Ինչպե՞ս վերականգնեմ այն։
+Բացեք {settings} բաժինը և հպեք {restore} կոճակին։ Գնումը կապված է այն Apple ID-ի կամ Google հաշվի հետ, որով կատարել եք այն։
+Որտե՞ղ են պահվում իմ գրառումները։
+Միայն Ձեր սարքում։ Չկա ո՛չ հաշիվ, ո՛չ սերվեր, և մենք նույնպես չենք կարող տեսնել դրանք։ Եթե օգտվում եք հեռախոսի պահուստային պատճենից (iCloud կամ Google), գրառումները դրա մեջ են։
+Հավելվածը թարմացնելիս իմ տվյալները կկորչե՞ն։
+Ոչ։ Թարմացումը փոխարինում է միայն բուն հավելվածը. գրառումները, անձինք, վարժությունները և լրիվ տարբերակը մնում են։
+Կարո՞ղ եմ տվյալներս տեղափոխել նոր սարք։
+Այո։ Հին սարքում արտահանեք պահուստային պատճենի ֆայլը ({settings} › {backup}) և ներմուծեք այն նորում։ Ֆայլը պարունակում է առողջական տվյալներ. պահեք այն այնտեղ, որտեղ միայն Դուք մուտք ունեք։
+Ո՞ր սարքերում է աշխատում Posmova-ն։
+iOS 15 կամ ավելի նոր տարբերակով iPhone-ում և iPad-ում, ինչպես նաև Android 6 կամ ավելի նոր տարբերակով հեռախոսներում և պլանշետներում։ Հավելվածին ինտերնետ պետք չէ. միայն գնումն ու դրա վերականգնումն են կատարվում խանութի միջոցով։
+Ի՞նչ լեզուներով է հասանելի հավելվածը։
+{anzahl} լեզվով՝ {langs}։ Լեզուն կարող եք ցանկացած պահի փոխել {settings} բաժնում։
+<b>Այս կայքը</b> տեղակայված է GitHub Pages-ում։ Երբ բացում եք այն, GitHub-ն իր սերվերի մատյաններում մշակում է տեխնիկապես անհրաժեշտ տվյալներ, օրինակ՝ Ձեր IP հասցեն։ Կայքը չի օգտագործում ո՛չ քուքիներ, ո՛չ վերլուծական գործիքներ։
+<b>Սոցիալական ցանցեր։</b> Posmova-ն էջեր ունի Facebook-ում, Instagram-ում և TikTok-ում։ Երբ այցելում եք դրանք, համապատասխան հարթակը Ձեր տվյալները մշակում է ըստ իր գաղտնիության քաղաքականության։
+Հավելվածի գաղտնիության քաղաքականությունը՝ {appPrivacy}։ Այս կայքի և սոցիալական ցանցերի մեր էջերի գաղտնիության քաղաքականությունը գերմաներեն է՝ {dePrivacy}։
+Հրատարակչի ամբողջական տվյալները՝ {appImprint}։
+Թարմացվել է
+Posmova հավելվածի իրավական տեքստերը՝ նույնը, ինչ հավելվածում։
+Այս կայքի համար լրացուցիչ գործում է կայքի գաղտնիության քաղաքականությունը (գերմաներեն)։
+Գլխավոր

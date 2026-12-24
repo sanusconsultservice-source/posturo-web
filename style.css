@@ -279,7 +279,10 @@ footer a:hover { color: var(--accent); }
    statt einer langen Liste. */
 .lang-menu { width: min(340px, calc(100vw - 32px)); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lang-menu a { min-width: 0; }
-@media (min-width: 700px) { .lang-menu { width: 500px; grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Seit 24.12.2026 78 Sprachen: Die Liste laeuft in sich weiter, sonst ist sie am Handy laenger als der Bildschirm. */
+.lang-menu { max-height: min(70vh, 578px); overflow-y: auto; overscroll-behavior: contain; }
+.lang-menu .flag { flex: none; min-width: 20px; text-align: center; }
+@media (min-width: 700px) { .lang-menu { width: 560px; grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* --- Kontakt: wer den Support macht --- */
 /* Eine Karte mit Foto, Name, Rolle und Erreichbarkeit, deutlich abgesetzt von den Fragen
@@ -488,8 +491,9 @@ footer a:hover { color: var(--accent); }
   color: var(--ink-strong);
 }
 /* Kursiv gibt es in diesen Schriften nicht; schraeg gestellte Zeichen lesen sich schlecht. */
-:lang(zh) .founder-quote, :lang(ja) .founder-quote, :lang(ko) .founder-quote,
-:lang(hi) .founder-quote, :lang(ar) .founder-quote { font-style: normal; }
+:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi), :lang(ar), :lang(fa), :lang(he), :lang(ur), :lang(th), :lang(bn),
+:lang(as), :lang(ta), :lang(te), :lang(kn), :lang(mr), :lang(ne), :lang(gu), :lang(pa), :lang(ml), :lang(or),
+:lang(am), :lang(hy), :lang(ka), :lang(si), :lang(my), :lang(km), :lang(lo)) .founder-quote { font-style: normal; }
 
 /* --- Rechtstexte (recht/<sprache>.html, erzeugt aus der App) --- */
 

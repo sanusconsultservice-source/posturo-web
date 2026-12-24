@@ -29,6 +29,7 @@ const naturalVoiceLicence = vm.runInNewContext(
 );
 
 const { LANGS: LANG_LIST, RTL, startseite, sprachwahl, marke, kopf, profile } = require('./sprachen');
+const { ZUSATZ } = require('./startseiten-weitere');
 const LANGS = Object.fromEntries(LANG_LIST.map(([c, flag, name]) => [c, [flag, name]]));
 
 // Eigene Zeilen der Webseite. Alles andere (Überschriften, Texte) kommt aus der App.
@@ -64,6 +65,10 @@ const S = {
   sq: { lead: "Tekstet ligjore të aplikacionit Posmova, të njëjta me versionin në aplikacion.", lang: "Gjuha", web: "Për këtë faqe interneti vlen gjithashtu politika e privatësisë së faqes (në gjermanisht).", home: "Kreu", stand: "Versioni" },
 };
 
+// Die 49 Sprachen vom 24.12.2026 haben diese Zeilen in weitere/ (startseiten-weitere.js).
+for (const [code, z] of Object.entries(ZUSATZ))
+  S[code] = { lead: z.rechtLead, lang: T[code].settingsLanguage, web: z.rechtWeb, home: z.home, stand: z.standWort };
+
 // Jede Sprache hat ihre eigene Startseite (scripts/startseiten-bauen.js).
 
 const ORDER = ['impressum', 'datenschutz', 'agb', 'haftung', 'lizenzen', 'kontakt'];
@@ -71,7 +76,7 @@ const STAND = new Date(Date.UTC(2026, 11, 23));
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // E-Mail-Adressen und Webadressen anklickbar; Zeilenumbrüche aus der App bleiben erhalten.
-// Auf Arabisch werden Zeilen ohne arabische Schrift (Adresse, Name) als LTR-Insel gesetzt;
+// Auf Arabisch werden Zeilen ohne arabische oder hebraeische Schrift (Adresse, Name) als LTR-Insel gesetzt;
 // sonst ordnet der Browser "56068 Koblenz" zu "Koblenz 56068" um.
 const linkify = (s, rtl) =>
   s.split('\n')
@@ -80,7 +85,7 @@ const linkify = (s, rtl) =>
         .replace(/(https?:\/\/[^\s<)]+[^\s<).,;:])/g, '<a href="$1" rel="noopener">$1</a>')
         .replace(/([\w.+-]+@[\w-]+\.[\w.-]+\w)/g, '<a href="mailto:$1">$1</a>');
       if (!rtl) return html;
-      if (!/[\u0600-\u06FF]/.test(line)) return `<bdi dir="ltr">${html}</bdi>`;
+      if (!/[\u0590-\u06FF]/.test(line)) return `<bdi dir="ltr">${html}</bdi>`;
       // Telefonnummer in arabischer Zeile: sonst wird aus "+49 6471 …" "… 6471 49+".
       return html.replace(/(\+?\d[\d ]{3,}\d)/g, '<bdi dir="ltr">$1</bdi>');
     })
@@ -94,8 +99,7 @@ for (const code of Object.keys(LANGS)) {
   const t = T[code], s = S[code], legal = L[code];
   if (!t || !s || !legal) throw new Error('Sprache unvollständig: ' + code);
   const rtl = RTL.includes(code);
-  const loc = code === 'ar' ? 'ar-u-nu-latn' : t.dateLocale;
-  const stand = new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(STAND);
+  const stand = new Intl.DateTimeFormat(t.dateLocale, { numberingSystem: 'latn', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(STAND);
   const home = startseite(code, 1);
   const langs = sprachwahl(code, (c) => `${c}.html`, esc(s.lang));
   const alternates = Object.keys(LANGS).map((c) => `<link rel="alternate" hreflang="${c}" href="${c}.html">`).join('\n');
@@ -119,7 +123,7 @@ ${kopf({ code, tiefe: 1, titel: `${t.settingsLegal} – Posmova`, beschreibung: 
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<!-- Erzeugt aus LEGAL_CONTENT der App (Repository posturo, Branch "sprachen"). Nicht von Hand bearbeiten. -->
+<!-- Erzeugt aus LEGAL_CONTENT der App (Repository posturo). Nicht von Hand bearbeiten. -->
 
 <header>
   <div class="head-inner">
