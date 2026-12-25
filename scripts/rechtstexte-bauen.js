@@ -72,7 +72,7 @@ for (const [code, z] of Object.entries(ZUSATZ))
 // Jede Sprache hat ihre eigene Startseite (scripts/startseiten-bauen.js).
 
 const ORDER = ['impressum', 'datenschutz', 'agb', 'haftung', 'lizenzen', 'kontakt'];
-const STAND = new Date(Date.UTC(2026, 11, 23));
+const STAND = new Date(Date.UTC(2026, 11, 25));
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // E-Mail-Adressen und Webadressen anklickbar; Zeilenumbrüche aus der App bleiben erhalten.
