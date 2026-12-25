@@ -6,11 +6,13 @@ oder die Bilder sonstwie nach ../posturo/store/bildschirmfotos gelegt):
     python3 scripts/bilder-bauen.py ../posturo/store/bildschirmfotos ../posturo/resources/icon.png
 
 Mehrere Bilderordner mit Komma, danach wahlweise nur einzelne Sprachen (ebenfalls mit Komma):
-    python3 scripts/bilder-bauen.py store-1.7/bilder,store-1.7/play-quellen ../posturo/resources/icon.png fa,sq
+    python3 scripts/bilder-bauen.py store-bilder/store/bildschirmfotos,store-1.8/play-quellen,store-1.7/play-quellen ../posturo/resources/icon.png fa,sq
 
-Quelle seit 24.12.2026 die Store-Bilder 1.7 mit dem Namen Posmova (<sprache>-iphone-<nr>.jpg): App-Store-Sprachen
-in store-1.7/bilder, reine Google-Play-Sprachen in store-1.7/play-quellen (gleiche Nummern). Sieben Sprachen haben
-gar keine Store-Bilder und bekommen die englischen (ERSATZ).
+Quelle seit 25.12.2026 die Store-Bilder 1.8 mit der neuen Muskelfigur (<sprache>-iphone-<nr>.jpg): App-Store-Sprachen
+im Zweig "store-bilder", reine Google-Play-Sprachen in store-1.8/play-quellen. Dort fehlt meist Bild 1 (Skelett, seit 1.7
+unveraendert), es kommt aus store-1.7/play-quellen - die Reihenfolge der Ordner zaehlt, der neueste zuerst. Sieben Sprachen
+haben gar keine Store-Bilder und bekommen die englischen (ERSATZ). Das Symbol aus `main` nehmen, im Zweig "store-bilder"
+liegt noch das alte.
 
 Erzeugt:
   img/screens/<sprache>-<nr>.jpg     Bildschirme fuer die Bilderleiste der Startseiten, 400 px breit

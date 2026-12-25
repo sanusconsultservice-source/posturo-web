@@ -8,7 +8,7 @@ Alle Skripte laufen aus dem Ordner der Webseite. Die App liegt daneben als `../p
 | `startseiten-bauen.js` | `<sprache>/index.html` (77 Sprachen neben Deutsch) | erste 29 Sprachen: `startseiten-texte.js`, `startseiten-aufbau.js`; die 49 vom 24.12.: `startseiten-weitere.js` mit `weitere/*.txt`; für alle Kacheln, Kauftabelle, Testphase und Beschriftungen aus der App (`app-texte.js`) |
 | `rechtstexte-bauen.js` | `recht/<sprache>.html` | `LEGAL_CONTENT` der App, Lizenz der Vorlesestimmen aus `src/natural-voice-licence.ts` |
 | `gemeinsam-einsetzen.js` | Bausteine in `index.html`, `support.html`, `datenschutz.html`, `impressum.html` | `sprachen.js`, `startseiten-aufbau.js` |
-| `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder 1.7 (`store-bilder` bzw. Projektordner `store-1.7/bilder`, reine Google-Play-Sprachen `store-1.7/play-quellen`) und `resources/icon.png` der App |
+| `bilder-bauen.py` | `img/screens/`, `img/og/`, Favicon und App-Symbole | Store-Bilder 1.8 mit der neuen Muskelfigur (Zweig `store-bilder`, reine Google-Play-Sprachen Projektordner `store-1.8/play-quellen`, Bild 1 dort aus `store-1.7/play-quellen`) und `resources/icon.png` der App |
 | `pruefen.js` | nichts; meldet tote Links, Sprungmarken, vergessene Platzhalter und den alten Namen | alle Seiten |
 
 Gemeinsame Bausteine (Symbole, Vorschau beim Teilen, Kopfzeile mit Sprachwahl, Bilderleiste,
